@@ -1,0 +1,38 @@
+{
+  "unitId": 10,
+  "unitName": "10. Yüksek kaliteli veri kümeleri derlemek",
+  "questions": [
+    {
+      "id": 1,
+      "title": "Argilla'da token sınıflandırma sorusu türü",
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Soru 10.1 · Soru 2",
+      "why": "Argilla'nın soru (<code>Question</code>) türlerini ve hangi türün metin içindeki aralıkları (span) etiketlemek için kullanıldığını ayırt etmeyi gerektirir.",
+      "question": "Argilla'da kelime işaretleme (token classification) görevi için kullanılması gereken en uygun soru (\"Question\") türü hangisidir?",
+      "options": [
+        "<code>LabelQuestion</code>",
+        "<code>TextQuestion</code>",
+        "<code>RatingQuestion</code>",
+        "<code>SpanQuestion</code>"
+      ],
+      "correct": 3,
+      "explanation": "Kelime işaretlemede metnin belirli aralıkları (token'lar) etiketlendiği için aralık seçimine izin veren <code>SpanQuestion</code> kullanılmalıdır."
+    },
+    {
+      "id": 2,
+      "title": "Argilla veri setini Hub'a aktarma sırası",
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Soru 10.2 · Soru 3",
+      "why": "Argilla'dan Hugging Face Hub'a aktarımda kullanılan metot adlarını ve birbirini izleyen dönüştürme sırasını bilmeyi gerektirir.",
+      "question": "Etiketlemesi tamamlanan bir Argilla veri setini Hugging Face Hub'a yüklemek (export) için hangi metotlar sırasıyla kullanılmalıdır?",
+      "options": [
+        "Önce <code>to_datasets()</code>, sonra <code>to_hub()</code>",
+        "Önce <code>to_hub()</code>, sonra <code>to_datasets()</code>",
+        "Önce <code>push_to_hub()</code>, sonra <code>save_to_disk()</code>",
+        "Önce <code>export_data()</code>, sonra <code>upload_hub()</code>"
+      ],
+      "correct": 0,
+      "explanation": "Önce Argilla veri seti <code>to_datasets()</code> ile Hugging Face <code>Dataset</code> nesnesine dönüştürülür, ardından <code>to_hub()</code> (veya ilgili Hub'a aktarım metodu) ile yüklenir."
+    }
+  ]
+}

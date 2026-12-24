@@ -48,3 +48,21 @@ narration = json.loads((root / 'mesut_nlp_vize/narration.json').read_text(encodi
 assert len(narration['sections']) == 5
 assert all('<audio controls' in x['content'] for x in narration['sections'])
 print('NLP: 81 quiz + 6 short classics = all 87 source questions; 5 audio players valid')
+
+final_base = root / 'mesut_nlp_final'
+assert any(course['id'] == 'mesut_nlp_final' for course in courses)
+final_units = json.loads((final_base / 'units.json').read_text(encoding='utf-8'))['units']
+assert [unit['id'] for unit in final_units] == list(range(3, 13))
+final_questions = []
+for unit in final_units:
+    data = json.loads((final_base / f"unit{unit['id']}.json").read_text(encoding='utf-8'))
+    assert (data['unitId'], data['unitName']) == (unit['id'], unit['name'])
+    assert [q['id'] for q in data['questions']] == [1, 2]
+    final_questions += data['questions']
+assert all(q[field] for q in final_questions for field in ('title', 'kind', 'why', 'source', 'question', 'explanation'))
+final_tests = [q for q in final_questions if q.get('type') != 'open']
+assert ''.join('ABCD'[q['correct']] for q in final_tests) == 'BBABBBDAB'  # Answer key in the PDF.
+assert all(len(set(q['options'])) == 4 for q in final_tests)
+final_open = [q for q in final_questions if q.get('type') == 'open']
+assert len(final_open) == 11 and all(q['correct'] == 0 and len(q['options']) == 2 for q in final_open)
+print('NLP final: 10 units, 9 tests + 11 open-ended = all 20 pool questions')

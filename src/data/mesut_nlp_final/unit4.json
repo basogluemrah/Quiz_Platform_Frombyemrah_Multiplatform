@@ -1,0 +1,38 @@
+{
+  "unitId": 4,
+  "unitName": "4. Modellerin ve tokenizer'ların paylaşılması",
+  "questions": [
+    {
+      "id": 1,
+      "title": "upload_file yerine Git-LFS zorunluluğu",
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Soru 4.1 · Bizim Sorularımız, Soru 2",
+      "why": "<code>huggingface_hub</code> API'sinin sayısal sınırını ve arka plandaki aktarım mekanizmasını bilmeyi gerektirir.",
+      "question": "<code>huggingface_hub</code> kütüphanesindeki <code>upload_file</code> fonksiyonu yerine Git-LFS kullanılmasını zorunlu kılan temel teknik kısıtlama nedir?",
+      "options": [
+        "<code>upload_file</code> fonksiyonunun 5 GB'den büyük dosyaları desteklememesi.",
+        "<code>upload_file</code> yönteminin yalnızca metin (<code>.txt</code> / <code>.json</code>) dosyalarını yükleyebilmesi.",
+        "<code>upload_file</code> ile yüklenen depoların özel (private) yapılamaması.",
+        "<code>upload_file</code> fonksiyonunun yalnızca PyTorch tensörlerini kabul etmesi."
+      ],
+      "correct": 0,
+      "explanation": "<code>upload_file</code> HTTP POST istekleriyle çalışır ve yerel ortamda Git kurulumu gerektirmez; ancak 5 GB üzerindeki dosyaları işleyemez. Büyük model ağırlıkları (büyük <code>.bin</code> veya <code>.safetensors</code> dosyaları) için Git-LFS kullanımı zorunludur."
+    },
+    {
+      "id": 2,
+      "title": "Model kartındaki YAML frontmatter",
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Soru 4.2 · Bizim Sorularımız, Soru 3",
+      "why": "Hub'ın arama filtreleri ve canlı çıkarım aracının hangi dosyadaki hangi alandan beslendiğini ayırt etmeyi gerektirir.",
+      "question": "Bir modelin Hugging Face Hub üzerinde dil/görev filtrelerinde doğru indekslenmesini ve web sayfasındaki canlı test aracının (Hosted Inference API) otomatik açılmasını sağlayan yapı hangisidir?",
+      "options": [
+        "<code>config.json</code> dosyasındaki model mimari parametreleri.",
+        "<code>README.md</code> (Model Kartı) dosyasının en başındaki YAML frontmatter meta veri bloğu.",
+        "Model ağırlık dosyasının uzantısı (<code>.safetensors</code> veya <code>.bin</code>).",
+        "<code>tokenizer_config.json</code> dosyasındaki özel token haritaları."
+      ],
+      "correct": 1,
+      "explanation": "Model kartının başındaki <code>---</code> ile ayrılan YAML meta verileri (<code>language: tr</code>, <code>pipeline_tag: text-classification</code> vb.), Hub arama filtrelerini ve tarayıcıdaki canlı çıkarım widget'ını doğrudan yönetir."
+    }
+  ]
+}

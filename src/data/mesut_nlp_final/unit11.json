@@ -1,0 +1,36 @@
+{
+  "unitId": 11,
+  "unitName": "11. Büyük dil modellerinin ince ayarlanması",
+  "questions": [
+    {
+      "id": 1,
+      "title": "LoRA parametre hesabı ve mimari avantajı",
+      "kind": "Açık uçlu (hesaplama + yorum)",
+      "source": "Soru 11.1 · Özgün Mimari Soruları, Soru 1",
+      "why": "Tam ince ayar ile LoRA parametre sayılarını hesaplayıp oranı yorumlamayı; ayrıca bellek, dondurulmuş temel model ve birleştirme (<code>merge_and_unload</code>) avantajlarını açıklamayı gerektirir.",
+      "question": "LoRA yönteminde önceden eğitilmiş bir ağırlık matrisi <code>W ∈ ℝ^(d×k)</code> dondurulur ve güncelleme <code>ΔW = BA</code> biçiminde iki küçük matrisin çarpımı olarak öğrenilir (<code>B ∈ ℝ^(d×r)</code>, <code>A ∈ ℝ^(r×k)</code>, <code>r ≪ min(d,k)</code>). <code>d = k = 4096</code> ve <code>r = 8</code> için tam ince ayar ile LoRA arasındaki eğitilebilir parametre sayısını karşılaştırın ve bu yaklaşımın mimari avantajını açıklayın.",
+      "type": "open",
+      "options": [
+        "Bildim",
+        "Bilemedim"
+      ],
+      "correct": 0,
+      "explanation": "Tam ince ayarda bu tek matris için 4096 × 4096 = 16.777.216 parametre güncellenirken, LoRA'da yalnızca r(d+k) = 8 × 8192 = 65.536 parametre eğitilir. Bu, orijinal sayının yaklaşık %0,39'una denk gelir.<br><strong>Parametre hesabı:</strong> Tam ince ayar d × k parametre gerektirir. LoRA ise ΔW'yi B ve A olarak ayrıştırdığı için d × r + r × k = r(d+k) parametre eğitir. Rank r küçük tutulduğu sürece azalma çok büyüktür.<br><strong>Mimari avantaj:</strong> Temel model ağırlıkları dondurulduğu için yalnızca adaptör parametreleri (ve bunlara ait optimizer durumları) GPU belleğinde tutulur; taban model daha düşük hassasiyette yüklenebilir (QLoRA). Bu da büyük modellerin tüketici sınıfı GPU'larda ince ayarlanmasına imkân tanır.<br><strong>Çıkarım gecikmesi:</strong> Eğitim sonrasında W′ = W + ΔW işlemiyle adaptör ağırlıkları temel modele birleştirilebilir (<code>merge_and_unload()</code>). Böylece çıkarım sırasında ek gecikme oluşmaz. Birleştirilmemiş adaptörler ise <code>load_adapter()</code> / <code>set_adapter()</code> ile görevler arasında kolayca değiştirilebilir."
+    },
+    {
+      "id": 2,
+      "title": "SFT'de aşırı öğrenme (overfitting)",
+      "kind": "Açık uçlu",
+      "source": "Soru 11.2 · Özgün Mimari Soruları, Soru 2",
+      "why": "Kayıp eğrilerindeki örüntüyü teşhis edip alınacak önlemleri sıralamayı; ayrıca yalnızca kayıp değerine bakmanın neden yetersiz olduğunu nitel değerlendirmeyle gerekçelendirmeyi gerektirir.",
+      "question": "Bir SFT eğitimi sırasında eğitim kaybı sürekli azalırken doğrulama kaybı bir noktadan sonra artmaya başlamıştır. Bu durum neyi gösterir, hangi önlemler alınabilir ve yalnızca kayıp değerine bakmak neden yeterli değildir?",
+      "type": "open",
+      "options": [
+        "Bildim",
+        "Bilemedim"
+      ],
+      "correct": 0,
+      "explanation": "Bu örüntü aşırı öğrenmenin (overfitting) klasik işaretidir: Model, genellenebilir örüntüler yerine eğitim örneklerini ezberlemeye başlamıştır.<br><strong>Önlemler:</strong> Eğitim adımlarının azaltılması (<code>max_steps</code> veya <code>num_train_epochs</code> değerini düşürmek), veri setinin büyütülmesi ve veri kalitesi/çeşitliliğinin doğrulanması önerilir. LoRA kullanılıyorsa <code>lora_dropout</code> değeri düzenlileştirme için artırılabilir.<br><strong>Kayıp neden tek başına yetmez?</strong> Kayıp iyi görünürken model istenmeyen davranışlar geliştirebilir; kayıp eğrisi şablon uyumu, biçimlendirme tutarlılığı veya alan bilgisinin korunması gibi sorunları göstermez.<br><strong>Nitel değerlendirme:</strong> Modelin gerçek çıktıları düzenli olarak incelenmeli, ardından ayrılmış (held-out) test verisi ve benchmark'larla doğrulama yapılmalıdır.<br><strong>Teşhis ayrıntısı:</strong> Sağlıklı eğitimde eğitim ve doğrulama kayıpları arasındaki fark küçüktür. Doğrulama kaybının eğitim kaybına göre belirgin biçimde daha yavaş azalması veya artması overfitting'e işaret eder. Aşırı düşük kayıp değerleri ezberleme (memorization) şüphesi doğurur; model yeni ve benzer örneklerde kötü performans gösterir, çıktılarda çeşitlilik azalır ve yanıtlar eğitim örneklerine aşırı benzer."
+    }
+  ]
+}

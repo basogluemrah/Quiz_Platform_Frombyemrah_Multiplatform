@@ -1,0 +1,36 @@
+{
+  "unitId": 5,
+  "unitName": "5. Datasets kütüphanesi",
+  "questions": [
+    {
+      "id": 1,
+      "title": "return_overflowing_tokens ile sütun uyuşmazlığı",
+      "kind": "Açık uçlu",
+      "source": "Soru 5.1 · Bizim Sorularımız, 5.3 bölümü, Soru 8",
+      "why": "Hatanın nedenini veri kümesi satır sayısı ile eski/yeni sütunlar arasındaki ilişkiye dayandırmayı ve iki farklı çözümü açıklamayı gerektirir.",
+      "question": "Uzun metinleri <code>return_overflowing_tokens=True</code> ile birden fazla parçaya bölen bir fonksiyonu <code>map()</code> ile uyguladığınızda sütun uzunlukları uyuşmadığı için hata alıyorsunuz. Bu hata neden oluşur ve nasıl çözülür?",
+      "type": "open",
+      "options": [
+        "Bildim",
+        "Bilemedim"
+      ],
+      "correct": 0,
+      "explanation": "Fonksiyon bir örnekten birden fazla satır ürettiği için yeni sütunların satır sayısı eski sütunlarınkiyle uyuşmaz. En yaygın çözüm, <code>map()</code> çağrısında <code>remove_columns=dataset.column_names</code> ile eski sütunları kaldırmaktır. Alternatif olarak eski sütunlar, yeni satır sayısına uyacak şekilde çoğaltılabilir."
+    },
+    {
+      "id": 2,
+      "title": "Streaming modda shuffle nasıl çalışır?",
+      "kind": "Açık uçlu",
+      "source": "Soru 5.2 · Bizim Sorularımız, 5.4 bölümü, Soru 11",
+      "why": "Bellek eşlemeli tam karıştırma ile akış (streaming) modundaki tampon tabanlı yaklaşık karıştırmayı birbirinden ayırmayı gerektirir.",
+      "question": "Akış (streaming) modunda yüklenen bir <code>IterableDataset</code> üzerinde <code>shuffle(buffer_size=10_000, seed=42)</code> çağrıldığında karıştırma nasıl yapılır?",
+      "type": "open",
+      "options": [
+        "Bildim",
+        "Bilemedim"
+      ],
+      "correct": 0,
+      "explanation": "Veri setinin tamamı indirilip karıştırılmaz. Örnekler 10.000 elemanlık bir tampona (buffer) alınır ve sıradaki örnek bu tampondan rastgele seçilir. Yani karıştırma yaklaşık (yerel) olarak yapılır; tampon büyüdükçe karıştırma kalitesi artar."
+    }
+  ]
+}

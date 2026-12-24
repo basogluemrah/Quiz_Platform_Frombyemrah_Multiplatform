@@ -1,0 +1,37 @@
+{
+  "unitId": 12,
+  "unitName": "12. Akıl yürüten modeller inşa etmek",
+  "questions": [
+    {
+      "id": 1,
+      "title": "GRPO'da KL ıraksama cezası",
+      "kind": "Açık uçlu",
+      "source": "Soru 12.1 · Sunum Değerlendirme Soruları, Orta Soru",
+      "why": "KL cezasının referans modelle ilişkisini ve β katsayısının öğrenme hızı/kararlılık üzerindeki etkisini yorumlamayı gerektirir.",
+      "question": "GRPO'nun hedef fonksiyonunda yer alan KL ıraksama (KL divergence) cezasının görevi nedir?",
+      "type": "open",
+      "options": [
+        "Bildim",
+        "Bilemedim"
+      ],
+      "correct": 0,
+      "explanation": "Eğitilen modelin, başlangıçtaki (referans) modelden çok fazla uzaklaşmasını engeller.<br>Böylece model yeni şeyler öğrenirken anlamsız cevaplar üretmeye başlamaz ve önceden bildiklerini unutmaz.<br><strong>Ek not:</strong> Bu cezanın etkisi β katsayısıyla ayarlanır. β yüksek olursa model yavaş öğrenir; düşük olursa model kararsızlaşabilir."
+    },
+    {
+      "id": 2,
+      "title": "Tüm cevaplar doğruyken GRPO avantajı",
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Soru 12.2 · Sunum Değerlendirme Soruları, Zor Soru",
+      "why": "Avantajın mutlak değil grup içi göreceli bir ölçü olduğunu kavramayı; tüm ödüller eşitken (1 − 1 = 0) güncellemenin neden sıfırlandığını görmeyi gerektirir.",
+      "question": "GRPO ile eğitim sırasında bir soru için üretilen 8 cevabın hepsi doğru çıkmış ve hepsi aynı ödülü (1) almıştır. Bu durumda ne olur?",
+      "options": [
+        "Tüm cevapların avantajı yüksek olur ve model bu cevapları güçlü şekilde pekiştirir.",
+        "Tüm cevapların avantajı sıfır olur ve bu grup modelin güncellenmesine katkı sağlamaz.",
+        "KL ıraksama cezası devreye girer ve model referans modele geri döner.",
+        "Clip fonksiyonu olasılık oranını 1+ε değerine sabitler."
+      ],
+      "correct": 1,
+      "explanation": "GRPO'da avantaj mutlak değil, göreceli bir ölçüdür ve ödülün grup ortalamasından farkıyla hesaplanır. Tüm ödüller 1 olduğunda ortalama da 1 olur; her cevap için (1 - 1) = 0 çıkar. Cevaplar arasında fark olmadığı için model hangisinin daha iyi olduğunu öğrenemez. Bu yüzden grup içindeki cevapların çeşitli olması önemlidir."
+    }
+  ]
+}

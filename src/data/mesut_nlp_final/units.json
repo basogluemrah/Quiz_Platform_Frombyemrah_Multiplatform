@@ -1,0 +1,54 @@
+{
+  "courseId": "mesut_nlp_final",
+  "courseName": "mesut hocanın nlp 1. dönem final",
+  "specialModes": [
+    {
+      "id": "all",
+      "name": "🎯 Tüm Havuz (20 Soru)",
+      "icon": "🎯",
+      "description": "Ünite 3–12 karışık sırada: 9 test ve 11 açık uçlu soru"
+    }
+  ],
+  "units": [
+    {
+      "id": 3,
+      "name": "3. Önceden eğitilmiş bir modelin ince ayarı"
+    },
+    {
+      "id": 4,
+      "name": "4. Modellerin ve tokenizer'ların paylaşılması"
+    },
+    {
+      "id": 5,
+      "name": "5. Datasets kütüphanesi"
+    },
+    {
+      "id": 6,
+      "name": "6. Tokenizers kütüphanesi"
+    },
+    {
+      "id": 7,
+      "name": "7. Klasik NLP görevleri"
+    },
+    {
+      "id": 8,
+      "name": "8. Yardım isteme ve hata ayıklama"
+    },
+    {
+      "id": 9,
+      "name": "9. Demo oluşturma ve paylaşma"
+    },
+    {
+      "id": 10,
+      "name": "10. Yüksek kaliteli veri kümeleri derlemek"
+    },
+    {
+      "id": 11,
+      "name": "11. Büyük dil modellerinin ince ayarlanması"
+    },
+    {
+      "id": 12,
+      "name": "12. Akıl yürüten modeller inşa etmek"
+    }
+  ]
+}

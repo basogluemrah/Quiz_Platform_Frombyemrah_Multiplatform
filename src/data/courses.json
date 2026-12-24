@@ -69,6 +69,13 @@
       "icon": "🗣️",
       "color": "#2563eb",
       "description": "NLP 0–4: 81 test, kısa cevaplı 6 klasik, 5 sunum özeti ve 5 sesli anlatım"
+    },
+    {
+      "id": "mesut_nlp_final",
+      "name": "mesut hocanın nlp 1. dönem final",
+      "icon": "🎯",
+      "color": "#ea580c",
+      "description": "NLP 2026 zor soru havuzu, ünite 3–12: 9 test ve 11 açık uçlu soru, açıklamalı cevaplar"
     }
   ]
 }

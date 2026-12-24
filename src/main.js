@@ -533,6 +533,7 @@ async function startQuiz() {
   state.currentQuestionIndex = 0;
   state.answers = [];
   state.score = 0;
+  state.revealedIndex = null;
 
   // Show loading
   app.innerHTML = `
@@ -599,7 +600,16 @@ function showQuestion() {
   const selectedAnswer = state.answers[state.currentQuestionIndex];
   const isAnswered = selectedAnswer !== undefined;
 
-  const letters = ['A', 'B', 'C', 'D', 'E'];
+  // Open-ended questions reveal the model answer first, then the learner grades themselves.
+  const isOpen = question.type === 'open';
+  const isRevealed = isAnswered || state.revealedIndex === state.currentQuestionIndex;
+  const letters = isOpen ? ['✓', '✗'] : ['A', 'B', 'C', 'D', 'E'];
+  const explanation = question.explanation && isRevealed ? `
+      <section class="answer-explanation" id="answerExplanation" tabindex="-1" aria-labelledby="answerHeading">
+        <h2 id="answerHeading">${isOpen ? 'Örnek cevap' : `Doğru cevap: ${letters[question.correct]}`}</h2>
+        <div>${question.explanation}</div>
+        ${question.why ? `<p class="answer-why"><strong>Neden zor:</strong> ${question.why}</p>` : ''}
+      </section>` : '';
   const isMixed = state.selectedUnit === 'mixed' || state.selectedUnit === 'all';
 
   app.innerHTML = `
@@ -620,14 +630,21 @@ function showQuestion() {
         ${isMixed && question.unitName ? `<span class="question-unit">📚 ${question.unitName}</span>` : ''}
         <span class="question-number">Soru ${state.currentQuestionIndex + 1}</span>
         ${question.source ? `<span class="question-unit">${question.source}</span>` : ''}
+        ${question.kind ? `<p class="question-kind">${question.kind}</p>` : ''}
+        ${question.title ? `<h2 class="question-title">${question.title}</h2>` : ''}
         <p class="question-text">${question.question}</p>
       </div>
       
+      ${isOpen ? explanation : ''}
+      ${isOpen && !isRevealed ? `
+        <button class="btn btn-primary reveal-button" id="revealBtn">Cevabı göster</button>
+      ` : `
+      ${isOpen && !isAnswered ? '<p class="self-grade-label">Cevabını karşılaştır: bildin mi?</p>' : ''}
       <div class="options-list">
         ${question.options.map((option, index) => {
     let className = 'option-button';
     if (isAnswered) {
-      if (index === question.correct) {
+      if (index === question.correct && (!isOpen || index === selectedAnswer)) {
         className += ' correct';
       } else if (index === selectedAnswer && selectedAnswer !== question.correct) {
         className += ' incorrect';
@@ -644,6 +661,8 @@ function showQuestion() {
           `;
   }).join('')}
       </div>
+      `}
+      ${isOpen ? '' : explanation}
       
       <div class="quiz-actions">
         <button class="btn btn-secondary" id="prevBtn" ${state.currentQuestionIndex === 0 ? 'disabled' : ''}>
@@ -665,6 +684,12 @@ function showQuestion() {
         window.location.hash = `course/${state.selectedCourse}`;
       }
     }
+  });
+
+  document.getElementById('revealBtn')?.addEventListener('click', () => {
+    state.revealedIndex = state.currentQuestionIndex;
+    showQuestion();
+    document.getElementById('answerExplanation').focus({ preventScroll: true });
   });
 
   if (!isAnswered) {

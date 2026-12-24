@@ -1,0 +1,38 @@
+{
+  "unitId": 6,
+  "unitName": "6. Tokenizers kütüphanesi",
+  "questions": [
+    {
+      "id": 1,
+      "title": "BPE ve WordPiece: birleştirme puanı ve kodlama",
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Soru 6.1 · Bizim Sorularımız, Soru 2",
+      "why": "İki algoritmanın hem eğitim (merge) hem kodlama (encoding) davranışını birlikte karşılaştırmayı gerektirir; seçeneklerde bilinçli olarak yer değiştirilmiş ifadeler var.",
+      "question": "Byte-Pair Encoding (BPE) ve WordPiece algoritmaları arasındaki birleştirme (merge) puanı ve metin kodlama (encoding) farkı hakkında aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "BPE en yüksek puana sahip çifti birleştirirken, WordPiece yalnızca en sık görülen (frekansı en yüksek) çifti birleştirir.",
+        "WordPiece, çiftin frekansını tek tek parçaların frekans çarpımına bölerek nadir parçalara öncelik veren bir skor formülü kullanır; kodlama yaparken ise sözlüğün başından başlayan en uzun alt kelimeyi (longest subword) seçer.",
+        "BPE kodlama yaparken sözlükteki en uzun alt kelimeyi seçer; WordPiece ise öğrendiği birleştirme kurallarını sırayla uygular.",
+        "BPE bilinmeyen karakterlerde tüm kelimeyi <code>[UNK]</code> yaparken, WordPiece kelimeyi karakterlerine bölüp yalnızca bilinmeyen karakteri <code>[UNK]</code> yapar."
+      ],
+      "correct": 1,
+      "explanation": "BPE en sık görülen çifti birleştirirken WordPiece<br><code>frekans(çift) / (frekans(eleman1) × frekans(eleman2))</code><br>formülüyle, tek başına nadir olan parçaları içeren çiftlere öncelik verir. Ayrıca kodlama aşamasında BPE öğrendiği birleştirme kurallarını sırayla uygularken WordPiece, sözlüğün başından başlayarak orada yer alan en uzun alt kelimeyi seçerek ilerler."
+    },
+    {
+      "id": 2,
+      "title": "Unigram algoritmasının çalışma yönü ve kayıp mantığı",
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Soru 6.2 · Bizim Sorularımız, Soru 3",
+      "why": "Unigram'ın \"büyük sözlükten budama\" yönünü, kayıp (loss) hesabını ve Viterbi ile kodlama aşamasını birlikte kavramayı gerektirir.",
+      "question": "Unigram tokenizasyon algoritmasını BPE ve WordPiece algoritmalarından ayıran temel yönlü eğitim stratejisi nedir?",
+      "options": [
+        "Unigram, tek karakterlik küçük bir sözlükle başlayıp en sık geçen alt kelimeleri ekleyerek büyür.",
+        "Unigram, büyük bir aday sözlükle başlar ve derlem üzerindeki toplam kaybı (loss) en az artıran / kayba katkısı en düşük olan belirteçleri belirli oranlarda (%10–20) budayarak/çıkararak hedeflenen sözlük boyutuna ulaşır.",
+        "Unigram, eğitim sırasında herhangi bir kayıp (loss) hesabı yapmaz, yalnızca kelime frekanslarına bakar.",
+        "Unigram, metinleri tokenize ederken en uzun alt kelime kuralını kullanır ve Viterbi algoritmasına ihtiyaç duymaz."
+      ],
+      "correct": 1,
+      "explanation": "BPE ve WordPiece küçük sözlükle başlayıp birleştirme kuralları eklerken Unigram tam tersi yönde çalışır: Büyük bir kelime dağarcığıyla başlar ve her adımda derlem üzerindeki kaybı en az artıran (\"daha az ihtiyaç duyulan\") belirteçleri çıkararak ilerler. Metinleri bölerken ise Viterbi algoritması ile en yüksek olasılıklı segmentasyonu bulur."
+    }
+  ]
+}
