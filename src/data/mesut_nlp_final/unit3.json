@@ -1,0 +1,38 @@
+{
+  "unitId": 3,
+  "unitName": "3. Önceden eğitilmiş bir modelin ince ayarı",
+  "questions": [
+    {
+      "id": 1,
+      "title": "Adam ve AdamW arasındaki temel fark",
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Soru 3.1 · Bölüm Soruları, Soru 12",
+      "why": "Optimizasyon algoritmalarının iç işleyişine dair API ezberiyle cevaplanamayan bir ayrım ister.",
+      "question": "Adam ve AdamW optimize edicileri arasındaki temel fark nedir?",
+      "options": [
+        "AdamW farklı bir öğrenme oranı (learning rate) planlayıcısı kullanır.",
+        "AdamW, ayrıştırılmış ağırlık azaltma (decoupled weight decay) düzenlemesini (regularization) içerir.",
+        "AdamW yalnızca transformer modelleriyle çalışır.",
+        "AdamW, Adam'dan daha az bellek gerektirir."
+      ],
+      "correct": 1,
+      "explanation": "AdamW'deki \"W\", \"Weight Decay\" (ağırlık azaltma) anlamına gelir. Normal Adam algoritması, ağırlık güncellemeleri sırasında weight decay'i gradyanla karıştırır. AdamW bu düzenleme işlemini matematiksel olarak ayırarak (decoupled) overfitting'i daha başarılı biçimde engeller."
+    },
+    {
+      "id": 2,
+      "title": "Eğitim döngüsündeki işlem sırası",
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Soru 3.2 · Bölüm Soruları, Soru 13",
+      "why": "<code>optimizer.step()</code>, <code>lr_scheduler.step()</code> ve <code>zero_grad()</code> çağrılarının yeri sık karıştırılır; seçenekler birbirine çok yakın.",
+      "question": "Bir eğitim döngüsünde (training loop) işlemlerin doğru sırası nedir?",
+      "options": [
+        "İleri yayılım (Forward pass) → Geri yayılım (Backward pass) → Optimizer adımı → Gradyanları sıfırlama (Zero gradients)",
+        "İleri yayılım → Geri yayılım → Optimizer adımı → Scheduler adımı → Gradyanları sıfırlama",
+        "Gradyanları sıfırlama → İleri yayılım → Optimizer adımı → Geri yayılım",
+        "İleri yayılım → Gradyanları sıfırlama → Geri yayılım → Optimizer adımı"
+      ],
+      "correct": 1,
+      "explanation": "PyTorch ile döngü yazarken sıralama kritiktir:<br>1. Modeli veriden geçirip hatayı buluruz (forward).<br>2. Hatayı geriye yayarız (<code>loss.backward()</code>).<br>3. Optimizer ağırlıkları günceller (<code>optimizer.step()</code>).<br>4. Scheduler öğrenme oranını ayarlar (<code>lr_scheduler.step()</code>).<br>5. Bir sonraki adıma temiz başlamak için gradyanları sıfırlarız (<code>optimizer.zero_grad()</code>)."
+    }
+  ]
+}

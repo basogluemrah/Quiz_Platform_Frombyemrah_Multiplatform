@@ -1,0 +1,36 @@
+{
+  "unitId": 7,
+  "unitName": "7. Klasik NLP görevleri",
+  "questions": [
+    {
+      "id": 1,
+      "title": "-100 yerine O sınıfı vermek",
+      "kind": "Hata yorumlama / açık uçlu",
+      "source": "Soru 7.1 · Ekip sınavı, Q10",
+      "why": "<code>-100</code> yok sayılan hedef ile gerçek bir sınıf kimliği olan <code>0</code> arasındaki farkı; kayıp hesabına katılan hedef sayısını sayarak açıklamayı gerektirir.",
+      "question": "Temsili bir token sınıflandırma örneğinde loss <code>CrossEntropyLoss(ignore_index=-100)</code> ile hesaplanıyor. Beş konumlu hedef dizisi <code>[-100, 1, -100, 2, -100]</code> olsun. İlk ve son konum özel tokenlara aittir; ortadaki <code>-100</code> ise etiket verilmeyen bir alt kelime konumudur. Bu örneğin sınıf sözlüğünde <code>O</code> sınıfının kimliği <code>0</code>'dır.<br>Yalnız ilk ve son hedef yanlışlıkla <code>0</code> yapılıyor: <code>[0, 1, -100, 2, 0]</code>. Loss hesabına katılan hedef sayısı neden 2'den 4'e çıkar?<br>Hata nedir, neden olur, en küçük düzeltme ve yeniden test nedir?",
+      "type": "open",
+      "options": [
+        "Bildim",
+        "Bilemedim"
+      ],
+      "correct": 0,
+      "explanation": "<code>-100</code> uygun loss hesabında yok sayılan hedeftir; <code>0</code> ise bu örnekte gerçek <code>O</code> sınıfıdır. İki özel konum da hedefe katıldığı için loss hesabına giren hedef sayısı 2'den 4'e çıkar.<br><strong>En küçük düzeltme:</strong> Özel konumları yeniden <code>-100</code> yapmak ve aynı hedeflerle hedef sayısını ve hizalamayı yeniden kontrol etmek.<br><strong>Not:</strong> <code>O</code> sınıfının kimliği her veri sözlüğünde <code>0</code> olmak zorunda değildir. Bu soru bir <code>attention_mask</code> testi veya ölçülmüş bir loss artışı değildir."
+    },
+    {
+      "id": 2,
+      "title": "MLM değerlendirmesinde maske neden sabitlenir?",
+      "kind": "Hata yorumlama / açık uçlu (üç alt soru)",
+      "source": "Soru 7.2 · Ekip sınavı, Q12",
+      "why": "Aynı model ağırlıklarıyla bile hedef konumlar değiştiğinde ölçümün değişebileceğini görüp doğrulama maskelemesini sabitleme çözümünü ve yeniden test kontrolünü açıklamayı gerektirir.",
+      "question": "Aynı MLM modelinin ağırlıkları değiştirilmeden, aynı doğrulama metinleri iki kez değerlendiriliyor. Model <code>eval()</code> modunda; gradyan ve optimizer adımı yok. Ancak doğrulamada <code>DataCollatorForLanguageModeling</code> her seferinde farklı konumlar seçip dinamik maskeleme yapıyor. İki değerlendirmede loss ve perplexity farklı çıkıyor.<br>1. Bu fark neden tek başına modelin kötüleştiğini göstermez?<br>2. Eğitimde dinamik maskelemeyi korurken doğrulama karşılaştırmasını nasıl daha tutarlı yaparsın?<br>3. Düzeltme sonrası aynı girdide neyi kontrol edersin? <code>input_ids</code>, <code>labels</code> ve maskelenmek üzere seçilen hedef konumlarını düşün.",
+      "type": "open",
+      "options": [
+        "Bildim",
+        "Bilemedim"
+      ],
+      "correct": 0,
+      "explanation": "1. Model aynı olsa da değerlendirilen hedef konumları değiştiği için aynı tahmin problemi ölçülmemiştir; bu yüzden fark tek başına kötüleşme göstergesi değildir.<br>2. Doğrulama verisine maskelemeyi bir kez uygulayıp oluşan <code>input_ids</code>, <code>attention_mask</code> ve <code>labels</code> alanlarını saklarsın; değerlendirmede yeniden maskelemeyen bir collator (örneğin <code>default_data_collator</code>) kullanırsın. Eğitimde dinamik maskeleme devam edebilir.<br>3. Tekrar değerlendirmede aynı bozulmuş girdilerin ve hedeflerin kullanıldığını; seçilen konumların özgün token kimliklerini hedeflediğini, diğer hedeflerin <code>-100</code> ile dışlandığını kontrol edersin.<br>Bu düzeltme yalnız değişen maskeden kaynaklanan karşılaştırma sorununu giderir. Farklı donanım veya çekirdeklerin bit düzeyinde aynı sonucu vereceği ya da modelin genellemesinin kanıtlandığı söylenmez."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "unitId": 8,
+  "unitName": "8. Yardım isteme ve hata ayıklama",
+  "questions": [
+    {
+      "id": 1,
+      "title": "Forumda paylaşılması gereken bilgiler",
+      "kind": "Açık uçlu",
+      "source": "Soru 8.1 · Özgün Sorular ve Cevapları, Soru 2",
+      "why": "İyi bir hata raporunun bileşenlerini (başlık, açıklama, kod, tam hata mesajı, minimal tekrarlanabilir örnek) eksiksiz sıralamayı gerektirir.",
+      "question": "Hugging Face forumlarında bir modelin eğitimi sırasında karşılaştığınız hatayla ilgili yardım isterken hangi bilgileri paylaşmalısınız?",
+      "type": "open",
+      "options": [
+        "Bildim",
+        "Bilemedim"
+      ],
+      "correct": 0,
+      "explanation": "Sorunu açıklayan bir başlık, hatanın ne zaman oluştuğunu belirten bir açıklama, ilgili kod parçaları ve hata mesajının tamamı paylaşılmalıdır. Kod düzenli biçimde yazılmalı ve mümkünse hatanın tekrar oluşturulmasını sağlayan küçük bir örnek verilmelidir. Böylece diğer kullanıcılar sorunu daha kolay anlayıp çözüm önerebilir."
+    },
+    {
+      "id": 2,
+      "title": "Ham metin nedeniyle input_ids hatası",
+      "kind": "Açık uçlu",
+      "source": "Soru 8.2 · Özgün Sorular ve Cevapları, Soru 3",
+      "why": "Hata mesajındaki eksik alanı (<code>input_ids</code>) veri hazırlama aşamasındaki eksik tokenizasyonla ilişkilendirmeyi gerektirir.",
+      "question": "Bir Transformer modelini eğitirken <code>input_ids</code> hatası alıyorsunuz ve eğitim verilerinizin hâlâ ham metinlerden oluştuğunu fark ediyorsunuz. Bu sorunun nedeni ne olabilir ve nasıl çözülür?",
+      "type": "open",
+      "options": [
+        "Bildim",
+        "Bilemedim"
+      ],
+      "correct": 0,
+      "explanation": "Sorunun nedeni, ham metinlerin modelin beklediği sayısal token kimliklerine dönüştürülmemiş olması olabilir. Veriler uygun tokenizer kullanılarak işlenmeli ve <code>input_ids</code> gibi modelin beklediği girdiler oluşturulmalıdır. Ardından veri kümesinin doğru biçimde hazırlandığı kontrol edilmelidir."
+    }
+  ]
+}

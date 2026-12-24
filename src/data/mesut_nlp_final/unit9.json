@@ -1,0 +1,36 @@
+{
+  "unitId": 9,
+  "unitName": "9. Demo oluşturma ve paylaşma",
+  "questions": [
+    {
+      "id": 1,
+      "title": "Gradio'da oturum durumu (state) ve kısıtı",
+      "kind": "Açık uçlu",
+      "source": "Soru 9.1 · RotaNLP Takımının Özgün Soruları, Soru 3",
+      "why": "Fonksiyon imzası, dönüş değeri ve arayüz bileşenleri olmak üzere üç ayrı adımı; ayrıca durumun kullanıcılar arasında paylaşılmadığı kısıtını birlikte açıklamayı gerektirir.",
+      "question": "Gradio demolarında (örneğin bir sohbet botu uygulamasında) sayfa yüklemesi içindeki birden fazla kullanıcı gönderiminde verilerin kalıcı olmasını (hafızada tutulmasını) sağlamak için fonksiyon tasarımı ve arayüz tanımlamasında hangi adımların atılması gerekmektedir? Oturum durumunun kullanıcılar arası veri paylaşımı açısından kısıtı nedir?",
+      "type": "open",
+      "options": [
+        "Bildim",
+        "Bilemedim"
+      ],
+      "correct": 0,
+      "explanation": "1. Fonksiyona arayüzün durumunu temsil eden ek bir parametre (geçmiş/state) eklenmelidir.<br>2. Fonksiyonun sonunda güncellenmiş durum değeri ek bir dönüş değeri olarak geri döndürülmelidir.<br>3. Arayüz tanımında giriş ve çıkış bileşeni olarak <code>state</code> (durum) eklenmelidir.<br><strong>Kısıt:</strong> Oturum durumu (state), modelinizin farklı kullanıcıları arasında veri paylaşımını sağlamaz; yalnızca o anki bireysel oturumun verilerini korur."
+    },
+    {
+      "id": 2,
+      "title": "gr.Audio bileşeninde type=\"numpy\"",
+      "kind": "Açık uçlu",
+      "source": "Soru 9.2 · RotaNLP Takımının Özgün Soruları, Soru 4",
+      "why": "Gradio'nun ses verisini fonksiyona hangi veri yapısıyla ilettiğini ve fonksiyonun hangi biçimde çıktı döndürmesi gerektiğini bilmeyi gerektirir.",
+      "question": "Ses işleme fonksiyonu (örneğin sesi tersine çeviren bir uygulama) yazarken <code>gr.Audio</code> bileşeninin <code>type</code> parametresinin <code>\"numpy\"</code> olarak ayarlanması, fonksiyona iletilen verinin yapısını nasıl değiştirir ve fonksiyonun bu veriyi işleyebilmesi için hangi biçimde bir çıktı/demet döndürmesi gerekir?",
+      "type": "open",
+      "options": [
+        "Bildim",
+        "Bilemedim"
+      ],
+      "correct": 0,
+      "explanation": "<code>type=\"numpy\"</code> olarak ayarlandığında ses verisi fonksiyona (örnekleme hızı, veri) yani <code>(sr, veri)</code> biçiminde bir NumPy dizisi demeti (tuple) olarak iletilir.<br>Fonksiyonun bu veriyi işleyip oynatılabilir bir ses çıktısı verebilmesi için yine aynı formatta, yani örnekleme hızı ve NumPy veri dizisini içeren <code>(sr, ters_cevrilmis_ses)</code> biçiminde bir demet döndürmesi gerekir."
+    }
+  ]
+}
