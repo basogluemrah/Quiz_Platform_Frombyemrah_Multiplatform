@@ -1,0 +1,124 @@
+{
+  "unitId": 7,
+  "unitName": "7. NAND ve NOR ile gerçekleme",
+  "questions": [
+    {
+      "id": 64,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 64",
+      "question": "Şekildeki devre hangi kapıya eşdeğerdir?",
+      "image": {
+        "src": "mantik/soru-64.webp",
+        "alt": "A girişi NOR kapısının iki girişine birden bağlı",
+        "width": 394,
+        "height": 124
+      },
+      "options": [
+        "AND",
+        "NAND",
+        "NOT",
+        "OR"
+      ],
+      "correct": 2,
+      "explanation": "NOR kapısının iki girişi de A'dır: (A + A)' = A'. Devre NOT kapısı gibi çalışır."
+    },
+    {
+      "id": 65,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 65",
+      "question": "AND kapısı yalnız NAND ile en az kaç kapıyla kurulur?",
+      "options": [
+        "4",
+        "2",
+        "3",
+        "1"
+      ],
+      "correct": 1,
+      "explanation": "İlk NAND (AB)' üretir. İkinci NAND iki girişi birleştirilerek NOT olarak kullanılır ve AB elde edilir: 2 kapı."
+    },
+    {
+      "id": 66,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 66",
+      "question": "OR kapısı yalnız NAND ile en az kaç kapıyla kurulur?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correct": 2,
+      "explanation": "A + B = (A'·B')'. İki NAND A' ve B' için, bir NAND da son işlem için gerekir: 3 kapı."
+    },
+    {
+      "id": 67,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 67",
+      "question": "Girişleri terslenmiş AND kapısı hangi kapıya eşdeğerdir?",
+      "options": [
+        "NAND",
+        "EXOR",
+        "OR",
+        "NOR"
+      ],
+      "correct": 3,
+      "explanation": "A'·B' = (A+B)'. De Morgan'a göre bu NOR kapısıdır."
+    },
+    {
+      "id": 68,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 68",
+      "question": "SOP ifadesini NAND biçimine çevirmek için ne yapılır?",
+      "options": [
+        "İki kez değili alınır",
+        "Bir kez değili alınır",
+        "0 ile çarpılır",
+        "1 ile toplanır"
+      ],
+      "correct": 0,
+      "explanation": "İki kez değil almak ifadenin değerini değiştirmez. İçteki değile De Morgan uygulanınca ifade yalnız NAND işlemlerine dönüşür."
+    },
+    {
+      "id": 69,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 69",
+      "question": "2 girişli bir EXOR işlevi yalnız 2 girişli NAND kapılarıyla en az kaç kapıyla kurulur?",
+      "options": [
+        "6",
+        "3",
+        "5",
+        "4"
+      ],
+      "correct": 3,
+      "explanation": "N = (AB)' ortak kapıdır. (A·N)' ve (B·N)' için iki kapı, bunları birleştirmek için bir kapı daha gerekir: toplam 4 NAND."
+    },
+    {
+      "id": 70,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 70",
+      "question": "F = (A+B)(C+D) yalnız 2 girişli NOR kapılarıyla en az kaç kapıyla gerçeklenir?",
+      "options": [
+        "5",
+        "4",
+        "6",
+        "3"
+      ],
+      "correct": 3,
+      "explanation": "F = ((A+B)' + (C+D)')'. İki NOR girişlerde, bir NOR çıkışta kullanılır: toplam 3 kapı."
+    },
+    {
+      "id": 71,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 71",
+      "question": "F = A'B + (C+D)' ifadesinin yalnız NAND işlemli eşdeğeri hangisidir?",
+      "options": [
+        "((A'B)'(C'D')')'",
+        "(A'B)'(C'D')'",
+        "((A'B)'(CD)')'",
+        "((AB)'(C'D')')'"
+      ],
+      "correct": 0,
+      "explanation": "(C+D)' = C'D' olduğundan F = A'B + C'D'. İki kez değil alınıp De Morgan uygulanır: ((A'B)'(C'D')')'."
+    }
+  ]
+}

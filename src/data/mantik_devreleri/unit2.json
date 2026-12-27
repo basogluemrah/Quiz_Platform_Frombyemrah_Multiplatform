@@ -1,0 +1,122 @@
+{
+  "unitId": 2,
+  "unitName": "2. Lojik kapılar",
+  "questions": [
+    {
+      "id": 12,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 12",
+      "question": "Sembolü verilen lojik kapı hangisidir?",
+      "image": {
+        "src": "mantik/soru-12.webp",
+        "alt": "İki girişli kapı sembolü: girişinde çift kavis, çıkışında yuvarlak var",
+        "width": 366,
+        "height": 124
+      },
+      "options": [
+        "AND",
+        "EXOR",
+        "NAND",
+        "EXNOR"
+      ],
+      "correct": 3,
+      "explanation": "Girişteki çift kavis EXOR'u, çıkıştaki yuvarlak ise terslemeyi gösterir. EXOR'un değili EXNOR'dur."
+    },
+    {
+      "id": 13,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 13",
+      "question": "NOR kapısının çıkışı ne zaman 1 olur?",
+      "options": [
+        "Tüm girişler 0 ise",
+        "Tüm girişler 1 ise",
+        "Bir giriş 1 ise",
+        "Girişler farklıysa"
+      ],
+      "correct": 0,
+      "explanation": "NOR, OR'un tersidir. OR yalnız tüm girişler 0 iken 0 verir; NOR da tam bu durumda 1 olur."
+    },
+    {
+      "id": 14,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 14",
+      "question": "Doğruluk tablosu verilen kapı hangisidir?",
+      "image": {
+        "src": "mantik/soru-14.webp",
+        "alt": "Doğruluk tablosu, AB için F: 00→0, 01→1, 10→1, 11→0",
+        "width": 264,
+        "height": 222
+      },
+      "options": [
+        "EXNOR",
+        "EXOR",
+        "OR",
+        "NAND"
+      ],
+      "correct": 1,
+      "explanation": "Çıkış yalnız girişler farklıyken (01 ve 10) 1'dir. Bu EXOR kapısıdır."
+    },
+    {
+      "id": 15,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 15",
+      "question": "Doğruluk tablosu verilen kapı hangisidir?",
+      "image": {
+        "src": "mantik/soru-15.webp",
+        "alt": "Doğruluk tablosu, AB için F: 00→1, 01→0, 10→0, 11→0",
+        "width": 264,
+        "height": 222
+      },
+      "options": [
+        "EXNOR",
+        "OR",
+        "NAND",
+        "NOR"
+      ],
+      "correct": 3,
+      "explanation": "Çıkış yalnız iki giriş de 0 iken 1'dir. Bu NOR kapısıdır."
+    },
+    {
+      "id": 16,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 16",
+      "question": "Üç girişli EXOR işleminde çıkış ne zaman 1 olur?",
+      "options": [
+        "Tek sayıda giriş 1 ise",
+        "Çift sayıda giriş 1 ise",
+        "Tüm girişler 0 ise",
+        "Yalnız iki giriş 1 ise"
+      ],
+      "correct": 0,
+      "explanation": "EXOR tek sayıda 1'i algılar. Üç girişte 1 olan giriş sayısı 1 veya 3 ise çıkış 1 olur."
+    },
+    {
+      "id": 17,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 17",
+      "question": "NOT işlemi yapan entegre hangisidir?",
+      "options": [
+        "7432",
+        "7408",
+        "7404",
+        "7400"
+      ],
+      "correct": 2,
+      "explanation": "7404 içinde altı NOT kapısı bulunur. 7432 OR, 7408 AND, 7400 ise NAND entegresidir."
+    },
+    {
+      "id": 18,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 18",
+      "question": "n girişli bir devrenin doğruluk tablosunda kaç satır bulunur?",
+      "options": [
+        "2n",
+        "2ⁿ",
+        "n²",
+        "n"
+      ],
+      "correct": 1,
+      "explanation": "Her giriş 0 veya 1 olabilir. n giriş için 2·2·…·2 = 2ⁿ farklı durum, yani 2ⁿ satır vardır."
+    }
+  ]
+}

@@ -66,3 +66,22 @@ assert all(len(set(q['options'])) == 4 for q in final_tests)
 final_open = [q for q in final_questions if q.get('type') == 'open']
 assert len(final_open) == 11 and all(q['correct'] == 0 and len(q['options']) == 2 for q in final_open)
 print('NLP final: 10 units, 9 tests + 11 open-ended = all 20 pool questions')
+
+logic_base = root / 'mantik_devreleri'
+assert any(course['id'] == 'mantik_devreleri' for course in courses)
+logic_questions = []
+for unit, count in zip(json.loads((logic_base / 'units.json').read_text(encoding='utf-8'))['units'],
+                       [11, 7, 15, 9, 8, 13, 8, 9, 9, 11], strict=True):
+    data = json.loads((logic_base / f"unit{unit['id']}.json").read_text(encoding='utf-8'))
+    assert (data['unitId'], data['unitName'], len(data['questions'])) == (unit['id'], unit['name'], count)
+    logic_questions += data['questions']
+assert [q['id'] for q in logic_questions] == list(range(1, 101))
+assert ''.join('ABCD'[q['correct']] for q in logic_questions) == (  # Answer key in the PDF.
+    'CBABACCDDB' 'BDABDACBAA' 'DAABADADBD' 'BDBBCCCBDD' 'DDDCACCABC'
+    'ABBCCCADDB' 'DCBCBCDADD' 'ADBAAADACC' 'ADCBBDABAC' 'DCCCBAACBB')
+assert all(len(set(q['options'])) == 4 and q['explanation'] and q['source'] for q in logic_questions)
+figures = [q['image'] for q in logic_questions if 'image' in q]
+assert len(figures) == 35
+assert all(f['alt'] and (root.parent / 'images' / f['src']).is_file() for f in figures)
+assert all('image' in q for q in logic_questions if 'ekildeki' in q['question'] or 'aritadaki' in q['question'])
+print('Mantık devreleri: 10 units, 100 questions, 35 figures')

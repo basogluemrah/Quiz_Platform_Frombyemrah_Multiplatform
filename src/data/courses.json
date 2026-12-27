@@ -76,6 +76,13 @@
       "icon": "🎯",
       "color": "#ea580c",
       "description": "NLP 2026 zor soru havuzu, ünite 3–12: 9 test ve 11 açık uçlu soru, açıklamalı cevaplar"
+    },
+    {
+      "id": "mantik_devreleri",
+      "name": "ramazan ve melih mantık devreleri",
+      "icon": "🔌",
+      "color": "#0891b2",
+      "description": "Mantık Devreleri I çalışma soruları: 10 konu, 35 şekilli toplam 100 soru, açıklamalı cevaplar"
     }
   ]
 }

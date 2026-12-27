@@ -1,0 +1,184 @@
+{
+  "unitId": 10,
+  "unitName": "10. MUX ve DEMUX",
+  "questions": [
+    {
+      "id": 90,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 90",
+      "question": "8×1 MUX için kaç seçim ucu gerekir?",
+      "options": [
+        "8",
+        "1",
+        "3",
+        "2"
+      ],
+      "correct": 2,
+      "explanation": "8 = 2³ olduğundan 3 seçim ucu gerekir."
+    },
+    {
+      "id": 91,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 91",
+      "question": "Şekildeki MUX için A1A0=01 ise Y neye eşit olur?",
+      "image": {
+        "src": "mantik/soru-91.webp",
+        "alt": "4×1 MUX: veri girişleri I0, I1, I2, I3, seçim uçları A1 ve A0, çıkış Y",
+        "width": 478,
+        "height": 338
+      },
+      "options": [
+        "I0",
+        "I3",
+        "I2",
+        "I1"
+      ],
+      "correct": 3,
+      "explanation": "A1A0 = 01 ikilik olarak 1'dir, bu yüzden I1 girişi Y çıkışına aktarılır."
+    },
+    {
+      "id": 92,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 92",
+      "question": "Şekildeki DEMUX için S1S0=11 ise veri hangi çıkışa gider?",
+      "image": {
+        "src": "mantik/soru-92.webp",
+        "alt": "1×4 DEMUX: veri girişi I, seçim uçları S1 ve S0, çıkışlar D0, D1, D2, D3",
+        "width": 478,
+        "height": 338
+      },
+      "options": [
+        "D2",
+        "D0",
+        "D3",
+        "D1"
+      ],
+      "correct": 2,
+      "explanation": "S1S0 = 11 ikilik olarak 3'tür, bu yüzden veri D3 çıkışına gider."
+    },
+    {
+      "id": 93,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 93",
+      "question": "İki adet 4×1 MUX ve ek kapılarla hangisi kurulabilir?",
+      "options": [
+        "1×8 DEMUX",
+        "3×8 kod çözücü",
+        "8×1 MUX",
+        "16×1 MUX"
+      ],
+      "correct": 2,
+      "explanation": "İki 4×1 MUX toplam 8 veri girişi sağlar. Üçüncü seçim ucu ek kapılarla hangi MUX'un çıkışının kullanılacağını belirler: 8×1 MUX."
+    },
+    {
+      "id": 94,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 94",
+      "question": "2×1 MUX çıkış ifadesi hangisidir? (seçim ucu S)",
+      "options": [
+        "I0·I1·S",
+        "I0 + I1 + S",
+        "I0·S' + I1·S",
+        "I0·S + I1·S'"
+      ],
+      "correct": 2,
+      "explanation": "S = 0 iken I0, S = 1 iken I1 çıkışa aktarılır: I0·S' + I1·S."
+    },
+    {
+      "id": 95,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 95",
+      "question": "Şekildeki devrede F(A,B,C) fonksiyonu hangisidir?",
+      "image": {
+        "src": "mantik/soru-95.webp",
+        "alt": "4×1 MUX, seçim uçları A ve B. Yukarıdan aşağıya veri girişleri: 1, C, C', 0",
+        "width": 478,
+        "height": 338
+      },
+      "options": [
+        "Σ(1,2,6,7)",
+        "Σ(0,1,3,4)",
+        "Σ(0,4,5,7)",
+        "Σ(2,5,6,7)"
+      ],
+      "correct": 1,
+      "explanation": "AB = 00'da giriş 1: 0 ve 1. AB = 01'de C: 3. AB = 10'da C': 4. AB = 11'de 0: yok. Sonuç Σ(0,1,3,4)."
+    },
+    {
+      "id": 96,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 96",
+      "question": "Şekildeki devrede F(A,B,C) fonksiyonu hangisidir?",
+      "image": {
+        "src": "mantik/soru-96.webp",
+        "alt": "4×1 MUX, seçim uçları A ve B. Yukarıdan aşağıya veri girişleri: C', 1, 0, C",
+        "width": 478,
+        "height": 338
+      },
+      "options": [
+        "Σ(0,2,3,7)",
+        "Σ(1,4,5,6)",
+        "Σ(0,1,5,6)",
+        "Σ(3,4,6,7)"
+      ],
+      "correct": 0,
+      "explanation": "AB = 00'da giriş C': 0. AB = 01'de 1: 2 ve 3. AB = 10'da 0: yok. AB = 11'de C: 7. Sonuç Σ(0,2,3,7)."
+    },
+    {
+      "id": 97,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 97",
+      "question": "F(a,b,c) = abc + a'b' + bc' fonksiyonu seçim uçları a,b olan 4×1 MUX ile kurulursa (I0,I1,I2,I3) nedir?",
+      "options": [
+        "1, c', 0, 1",
+        "0, c', 1, 1",
+        "1, c, 0, 1",
+        "1, c', 1, 0"
+      ],
+      "correct": 0,
+      "explanation": "ab = 00: a'b' = 1, I0 = 1. ab = 01: bc' = c', I1 = c'. ab = 10: hiçbir terim yok, I2 = 0. ab = 11: c + c' = 1, I3 = 1."
+    },
+    {
+      "id": 98,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 98",
+      "question": "16×1 MUX, yalnız 4×1 MUX kullanılarak en az kaç adetle kurulur?",
+      "options": [
+        "8",
+        "4",
+        "5",
+        "6"
+      ],
+      "correct": 2,
+      "explanation": "16 giriş için ilk katta 4 adet, onların 4 çıkışını seçmek için ikinci katta 1 adet 4×1 MUX gerekir: toplam 5."
+    },
+    {
+      "id": 99,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 99",
+      "question": "1×4 DEMUX çıkışlarından D2 ifadesi hangisidir? (I veri, S1S0 seçim)",
+      "options": [
+        "I·S1·S0",
+        "I·S1·S0'",
+        "I+S1+S0'",
+        "I·S1'·S0"
+      ],
+      "correct": 1,
+      "explanation": "D2 için seçim 10 olmalıdır: S1 = 1 ve S0 = 0. Veri I ile çarpılır: I·S1·S0'."
+    },
+    {
+      "id": 100,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 100",
+      "question": "Yetki girişli 2×4 kod çözücü hangi devre olarak da kullanılabilir?",
+      "options": [
+        "Yarım toplayıcı",
+        "1×4 DEMUX",
+        "4×1 MUX",
+        "4×2 kodlayıcı"
+      ],
+      "correct": 1,
+      "explanation": "Yetki girişi veri girişi, kod girişleri seçim uçları olarak kullanılırsa 2×4 kod çözücü 1×4 DEMUX gibi çalışır."
+    }
+  ]
+}

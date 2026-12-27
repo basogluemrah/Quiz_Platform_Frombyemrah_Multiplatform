@@ -1,0 +1,60 @@
+{
+  "courseId": "mantik_devreleri",
+  "courseName": "ramazan ve melih mantık devreleri",
+  "specialModes": [
+    {
+      "id": "mixed",
+      "name": "🎲 Karışık Quiz",
+      "description": "Tüm ünitelerden rastgele 20 soru",
+      "icon": "🎲"
+    },
+    {
+      "id": "all",
+      "name": "📚 Tüm Sorular (100 Soru)",
+      "description": "Bütün soruları karışık sırada çöz",
+      "icon": "📚"
+    }
+  ],
+  "units": [
+    {
+      "id": 1,
+      "name": "1. Sayı sistemleri ve kodlar"
+    },
+    {
+      "id": 2,
+      "name": "2. Lojik kapılar"
+    },
+    {
+      "id": 3,
+      "name": "3. Devre analizi"
+    },
+    {
+      "id": 4,
+      "name": "4. Boole cebri"
+    },
+    {
+      "id": 5,
+      "name": "5. Kanonik formlar"
+    },
+    {
+      "id": 6,
+      "name": "6. Karnaugh haritası"
+    },
+    {
+      "id": 7,
+      "name": "7. NAND ve NOR ile gerçekleme"
+    },
+    {
+      "id": 8,
+      "name": "8. Toplayıcı ve karşılaştırıcılar"
+    },
+    {
+      "id": 9,
+      "name": "9. Kod çözücü ve kodlayıcı"
+    },
+    {
+      "id": 10,
+      "name": "10. MUX ve DEMUX"
+    }
+  ]
+}

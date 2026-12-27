@@ -1,0 +1,248 @@
+{
+  "unitId": 6,
+  "unitName": "6. Karnaugh haritası",
+  "questions": [
+    {
+      "id": 51,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 51",
+      "question": "Karnaugh haritasında satır ve sütunlar hangi düzende sıralanır?",
+      "options": [
+        "Gray kodu",
+        "BCD kodu",
+        "Onaltılık sıra",
+        "Düz ikilik sıra"
+      ],
+      "correct": 0,
+      "explanation": "Gray kodunda (00, 01, 11, 10) komşu hücreler arasında yalnız bir değişken değişir. Gruplama bu sayede çalışır."
+    },
+    {
+      "id": 52,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 52",
+      "question": "Karnaugh haritasında bir gruptaki hücre sayısı nasıl olmalıdır?",
+      "options": [
+        "Herhangi bir sayı",
+        "2'nin kuvveti",
+        "3 ve katları",
+        "Her zaman tek"
+      ],
+      "correct": 1,
+      "explanation": "Gruplar 1, 2, 4, 8, 16 gibi 2'nin kuvveti sayıda hücre içerir. Her ikiye katlamada bir değişken düşer."
+    },
+    {
+      "id": 53,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 53",
+      "question": "3 değişkenli haritada 4 hücrelik grup kaç değişkenli terim verir?",
+      "options": [
+        "2",
+        "1",
+        "3",
+        "4"
+      ],
+      "correct": 1,
+      "explanation": "4 = 2² hücre, 2 değişkeni düşürür. 3 − 2 = 1 değişkenli terim kalır."
+    },
+    {
+      "id": 54,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 54",
+      "question": "Karnaugh haritasının en sade ifadesi hangisidir?",
+      "image": {
+        "src": "mantik/soru-54.webp",
+        "alt": "Karnaugh haritası, sütunlar CD = 00, 01, 11, 10. AB=00: 0, 0, 0, 0. AB=01: 1, 1, 0, 0. AB=11: 1, 1, 0, 0. AB=10: 0, 0, 0, 0",
+        "width": 476,
+        "height": 297
+      },
+      "options": [
+        "F = BD",
+        "F = AC",
+        "F = BC'",
+        "F = B'C"
+      ],
+      "correct": 2,
+      "explanation": "1'ler AB = 01 ve 11 satırlarında (B = 1), CD = 00 ve 01 sütunlarındadır (C = 0). Dörtlü grup BC' verir."
+    },
+    {
+      "id": 55,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 55",
+      "question": "Haritada 1 ve X ile gösterilen hücrelerden en sade ifade nedir?",
+      "image": {
+        "src": "mantik/soru-55.webp",
+        "alt": "Karnaugh haritası, sütunlar CD = 00, 01, 11, 10. AB=00: 0, 1, X, 0. AB=01: 0, 1, X, 0. AB=11: 0, X, X, 0. AB=10: 0, 1, X, 0",
+        "width": 476,
+        "height": 297
+      },
+      "options": [
+        "F = D'",
+        "F = C",
+        "F = D",
+        "F = AD"
+      ],
+      "correct": 2,
+      "explanation": "X'ler 1 kabul edilince CD = 01 ve 11 sütunları tamamen dolar. Bu 8'li grupta sabit kalan tek değişken D = 1'dir: F = D."
+    },
+    {
+      "id": 56,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 56",
+      "question": "Haritadaki fonksiyonun en sade çarpımlar toplamı (SOP) biçimi hangisidir?",
+      "image": {
+        "src": "mantik/soru-56.webp",
+        "alt": "Karnaugh haritası, sütunlar BC = 00, 01, 11, 10. A=0: 1, 0, 1, 1. A=1: 0, 1, 1, 0",
+        "width": 478,
+        "height": 197
+      },
+      "options": [
+        "A'C+AC'+B",
+        "A'C'+AC+AB'",
+        "A'C'+AC+A'B",
+        "A'C'+AC"
+      ],
+      "correct": 2,
+      "explanation": "m0 ile m2 A'C' verir, m5 ile m7 AC verir. Kalan m3, m2 ile gruplanıp A'B verir. F = A'C' + AC + A'B."
+    },
+    {
+      "id": 57,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 57",
+      "question": "Haritadaki fonksiyonun en sade çarpımlar toplamı (SOP) biçimi hangisidir?",
+      "image": {
+        "src": "mantik/soru-57.webp",
+        "alt": "Karnaugh haritası, sütunlar BC = 00, 01, 11, 10. A=0: 0, 1, 1, 0. A=1: 1, 1, 1, 0",
+        "width": 478,
+        "height": 197
+      },
+      "options": [
+        "C+AB'",
+        "C+A'B",
+        "C+AB",
+        "A+C"
+      ],
+      "correct": 0,
+      "explanation": "C = 1 sütunlarının dördü de 1'dir: C. Kalan m4, m5 ile gruplanır: AB'. F = C + AB'."
+    },
+    {
+      "id": 58,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 58",
+      "question": "Haritadaki fonksiyonun en sade çarpımlar toplamı (SOP) biçimi hangisidir?",
+      "image": {
+        "src": "mantik/soru-58.webp",
+        "alt": "Karnaugh haritası, sütunlar CD = 00, 01, 11, 10. AB=00: 1, 0, 0, 1. AB=01: 0, 1, 1, 0. AB=11: 0, 1, 1, 0. AB=10: 1, 0, 0, 1",
+        "width": 476,
+        "height": 297
+      },
+      "options": [
+        "BD+A'C'",
+        "B'D+BD'",
+        "B+D'",
+        "BD+B'D'"
+      ],
+      "correct": 3,
+      "explanation": "Ortadaki dörtlü grupta B = 1 ve D = 1'dir: BD. Dört köşe birlikte gruplanır: B'D'. F = BD + B'D'."
+    },
+    {
+      "id": 59,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 59",
+      "question": "Haritadaki fonksiyonun en sade çarpımlar toplamı (SOP) biçimi hangisidir?",
+      "image": {
+        "src": "mantik/soru-59.webp",
+        "alt": "Karnaugh haritası, sütunlar CD = 00, 01, 11, 10. AB=00: 0, 0, 0, 0. AB=01: 1, 1, 1, 1. AB=11: 1, 1, 0, 0. AB=10: 0, 0, 0, 0",
+        "width": 476,
+        "height": 297
+      },
+      "options": [
+        "B",
+        "A'B+AC'",
+        "A'B+B'C'",
+        "A'B+BC'"
+      ],
+      "correct": 3,
+      "explanation": "AB = 01 satırı A'B verir. AB = 01 ve 11 satırlarının CD = 00 ve 01 hücreleri BC' verir. F = A'B + BC'."
+    },
+    {
+      "id": 60,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 60",
+      "question": "Haritadaki fonksiyonun en sade çarpımlar toplamı (SOP) biçimi hangisidir?",
+      "image": {
+        "src": "mantik/soru-60.webp",
+        "alt": "Karnaugh haritası, sütunlar CD = 00, 01, 11, 10. AB=00: 1, 1, 1, 1. AB=01: 0, 0, 0, 0. AB=11: 0, 0, 0, 1. AB=10: 1, 1, 1, 1",
+        "width": 476,
+        "height": 297
+      },
+      "options": [
+        "B'+CD'",
+        "B'+ACD'",
+        "B+ACD'",
+        "B'+AC'D"
+      ],
+      "correct": 1,
+      "explanation": "AB = 00 ve 10 satırları tamamen 1'dir: B'. Kalan ABCD' hücresi, altındaki AB'CD' ile gruplanır: ACD'. F = B' + ACD'."
+    },
+    {
+      "id": 61,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 61",
+      "question": "Haritadaki fonksiyonun en sade çarpımlar toplamı (SOP) biçimi hangisidir?",
+      "image": {
+        "src": "mantik/soru-61.webp",
+        "alt": "Karnaugh haritası, sütunlar CD = 00, 01, 11, 10. AB=00: 1, 1, 0, 1. AB=01: 1, 1, 0, 1. AB=11: 1, 1, 0, 1. AB=10: 1, 1, 0, 0",
+        "width": 476,
+        "height": 297
+      },
+      "options": [
+        "C+A'D'+BD'",
+        "C'+D'",
+        "C'+A'D+BD",
+        "C'+A'D'+BD'"
+      ],
+      "correct": 3,
+      "explanation": "CD = 00 ve 01 sütunları C' verir. C = 1 tarafında yalnız CD = 10 sütununda 1 vardır; ilk iki satır A'D', ortadaki iki satır BD' grubuna girer. F = C' + A'D' + BD'."
+    },
+    {
+      "id": 62,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 62",
+      "question": "Haritadaki fonksiyonun en sade çarpımlar toplamı (SOP) biçimi hangisidir? (X: önemsiz)",
+      "image": {
+        "src": "mantik/soru-62.webp",
+        "alt": "Karnaugh haritası, sütunlar CD = 00, 01, 11, 10. AB=00: 0, 1, X, X. AB=01: 0, 1, X, X. AB=11: 1, 0, X, X. AB=10: 1, 0, X, X",
+        "width": 476,
+        "height": 297
+      },
+      "options": [
+        "AD+A'D'",
+        "A⊕C",
+        "A⊕D",
+        "(A⊕D)'"
+      ],
+      "correct": 2,
+      "explanation": "X'ler uygun yerde 1 alınır. A = 0 satırlarında D = 1 sütunları A'D, A = 1 satırlarında D = 0 sütunları AD' verir. F = A'D + AD' = A⊕D."
+    },
+    {
+      "id": 63,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 63",
+      "question": "Haritadaki fonksiyonun en sade çarpımlar toplamı (SOP) biçimi hangisidir? (X: önemsiz)",
+      "image": {
+        "src": "mantik/soru-63.webp",
+        "alt": "Karnaugh haritası, sütunlar CD = 00, 01, 11, 10. AB=00: 0, 0, 0, X. AB=01: 0, 1, 1, 0. AB=11: 0, 1, 1, 0. AB=10: 1, 0, 0, 1",
+        "width": 476,
+        "height": 297
+      },
+      "options": [
+        "B'D+ABD'",
+        "BD+AB'D'",
+        "BD+AD'",
+        "BD+AB'C"
+      ],
+      "correct": 1,
+      "explanation": "Ortadaki dörtlü grup BD verir. AB = 10 satırının iki ucu AB'D' verir. Sol üst köşe 0 olduğu için X'i 1 almak daha büyük grup sağlamaz. F = BD + AB'D'."
+    }
+  ]
+}
