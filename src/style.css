@@ -1150,5 +1150,6 @@ audio::-webkit-media-controls-mute-button {
   margin: var(--spacing-md) auto 0;
   padding: var(--spacing-xs);
   background: #fff;
+  color: #111;
   border-radius: var(--radius-sm);
 }

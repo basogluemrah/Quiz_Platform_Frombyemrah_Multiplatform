@@ -82,6 +82,6 @@ assert ''.join('ABCD'[q['correct']] for q in logic_questions) == (  # Answer key
 assert all(len(set(q['options'])) == 4 and q['explanation'] and q['source'] for q in logic_questions)
 figures = [q['image'] for q in logic_questions if 'image' in q]
 assert len(figures) == 35
-assert all(f['alt'] and (root.parents[1] / 'public' / f['src'].lstrip('/')).is_file() for f in figures)
+assert all(f['alt'] and (root.parent / 'images' / f['src']).is_file() for f in figures)
 assert all('image' in q for q in logic_questions if 'ekildeki' in q['question'] or 'aritadaki' in q['question'])
 print('Mantık devreleri: 10 units, 100 questions, 35 figures')

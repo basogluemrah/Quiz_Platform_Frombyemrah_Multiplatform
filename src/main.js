@@ -3,7 +3,7 @@
 // ===================================
 
 import coursesData from './data/courses.json';
-import { getCourseData } from './course-data.js';
+import { getCourseData, getFigure } from './course-data.js';
 import { persistQuiz, restoreQuiz } from './quiz-session.js';
 
 // App State
@@ -633,7 +633,7 @@ function showQuestion() {
         ${question.kind ? `<p class="question-kind">${question.kind}</p>` : ''}
         ${question.title ? `<h2 class="question-title">${question.title}</h2>` : ''}
         <p class="question-text">${question.question}</p>
-        ${question.image ? `<img class="question-figure" src="${question.image.src}" alt="${question.image.alt}" width="${question.image.width}" height="${question.image.height}">` : ''}
+        ${question.image ? `<img class="question-figure" src="${getFigure(question.image.src)}" alt="${question.image.alt}" width="${question.image.width}" height="${question.image.height}">` : ''}
       </div>
       
       ${isOpen ? explanation : ''}

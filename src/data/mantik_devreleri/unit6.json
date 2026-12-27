@@ -50,7 +50,7 @@
       "source": "Mantık Devreleri I · Soru 54",
       "question": "Karnaugh haritasının en sade ifadesi hangisidir?",
       "image": {
-        "src": "/images/mantik/soru-54.png",
+        "src": "mantik/soru-54.webp",
         "alt": "Karnaugh haritası, sütunlar CD = 00, 01, 11, 10. AB=00: 0, 0, 0, 0. AB=01: 1, 1, 0, 0. AB=11: 1, 1, 0, 0. AB=10: 0, 0, 0, 0",
         "width": 476,
         "height": 297
@@ -70,7 +70,7 @@
       "source": "Mantık Devreleri I · Soru 55",
       "question": "Haritada 1 ve X ile gösterilen hücrelerden en sade ifade nedir?",
       "image": {
-        "src": "/images/mantik/soru-55.png",
+        "src": "mantik/soru-55.webp",
         "alt": "Karnaugh haritası, sütunlar CD = 00, 01, 11, 10. AB=00: 0, 1, X, 0. AB=01: 0, 1, X, 0. AB=11: 0, X, X, 0. AB=10: 0, 1, X, 0",
         "width": 476,
         "height": 297
@@ -90,7 +90,7 @@
       "source": "Mantık Devreleri I · Soru 56",
       "question": "Haritadaki fonksiyonun en sade çarpımlar toplamı (SOP) biçimi hangisidir?",
       "image": {
-        "src": "/images/mantik/soru-56.png",
+        "src": "mantik/soru-56.webp",
         "alt": "Karnaugh haritası, sütunlar BC = 00, 01, 11, 10. A=0: 1, 0, 1, 1. A=1: 0, 1, 1, 0",
         "width": 478,
         "height": 197
@@ -110,7 +110,7 @@
       "source": "Mantık Devreleri I · Soru 57",
       "question": "Haritadaki fonksiyonun en sade çarpımlar toplamı (SOP) biçimi hangisidir?",
       "image": {
-        "src": "/images/mantik/soru-57.png",
+        "src": "mantik/soru-57.webp",
         "alt": "Karnaugh haritası, sütunlar BC = 00, 01, 11, 10. A=0: 0, 1, 1, 0. A=1: 1, 1, 1, 0",
         "width": 478,
         "height": 197
@@ -130,7 +130,7 @@
       "source": "Mantık Devreleri I · Soru 58",
       "question": "Haritadaki fonksiyonun en sade çarpımlar toplamı (SOP) biçimi hangisidir?",
       "image": {
-        "src": "/images/mantik/soru-58.png",
+        "src": "mantik/soru-58.webp",
         "alt": "Karnaugh haritası, sütunlar CD = 00, 01, 11, 10. AB=00: 1, 0, 0, 1. AB=01: 0, 1, 1, 0. AB=11: 0, 1, 1, 0. AB=10: 1, 0, 0, 1",
         "width": 476,
         "height": 297
@@ -150,7 +150,7 @@
       "source": "Mantık Devreleri I · Soru 59",
       "question": "Haritadaki fonksiyonun en sade çarpımlar toplamı (SOP) biçimi hangisidir?",
       "image": {
-        "src": "/images/mantik/soru-59.png",
+        "src": "mantik/soru-59.webp",
         "alt": "Karnaugh haritası, sütunlar CD = 00, 01, 11, 10. AB=00: 0, 0, 0, 0. AB=01: 1, 1, 1, 1. AB=11: 1, 1, 0, 0. AB=10: 0, 0, 0, 0",
         "width": 476,
         "height": 297
@@ -170,7 +170,7 @@
       "source": "Mantık Devreleri I · Soru 60",
       "question": "Haritadaki fonksiyonun en sade çarpımlar toplamı (SOP) biçimi hangisidir?",
       "image": {
-        "src": "/images/mantik/soru-60.png",
+        "src": "mantik/soru-60.webp",
         "alt": "Karnaugh haritası, sütunlar CD = 00, 01, 11, 10. AB=00: 1, 1, 1, 1. AB=01: 0, 0, 0, 0. AB=11: 0, 0, 0, 1. AB=10: 1, 1, 1, 1",
         "width": 476,
         "height": 297
@@ -190,7 +190,7 @@
       "source": "Mantık Devreleri I · Soru 61",
       "question": "Haritadaki fonksiyonun en sade çarpımlar toplamı (SOP) biçimi hangisidir?",
       "image": {
-        "src": "/images/mantik/soru-61.png",
+        "src": "mantik/soru-61.webp",
         "alt": "Karnaugh haritası, sütunlar CD = 00, 01, 11, 10. AB=00: 1, 1, 0, 1. AB=01: 1, 1, 0, 1. AB=11: 1, 1, 0, 1. AB=10: 1, 1, 0, 0",
         "width": 476,
         "height": 297
@@ -210,7 +210,7 @@
       "source": "Mantık Devreleri I · Soru 62",
       "question": "Haritadaki fonksiyonun en sade çarpımlar toplamı (SOP) biçimi hangisidir? (X: önemsiz)",
       "image": {
-        "src": "/images/mantik/soru-62.png",
+        "src": "mantik/soru-62.webp",
         "alt": "Karnaugh haritası, sütunlar CD = 00, 01, 11, 10. AB=00: 0, 1, X, X. AB=01: 0, 1, X, X. AB=11: 1, 0, X, X. AB=10: 1, 0, X, X",
         "width": 476,
         "height": 297
@@ -230,7 +230,7 @@
       "source": "Mantık Devreleri I · Soru 63",
       "question": "Haritadaki fonksiyonun en sade çarpımlar toplamı (SOP) biçimi hangisidir? (X: önemsiz)",
       "image": {
-        "src": "/images/mantik/soru-63.png",
+        "src": "mantik/soru-63.webp",
         "alt": "Karnaugh haritası, sütunlar CD = 00, 01, 11, 10. AB=00: 0, 0, 0, X. AB=01: 0, 1, 1, 0. AB=11: 0, 1, 1, 0. AB=10: 1, 0, 0, 1",
         "width": 476,
         "height": 297

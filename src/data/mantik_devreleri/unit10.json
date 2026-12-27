@@ -22,7 +22,7 @@
       "source": "Mantık Devreleri I · Soru 91",
       "question": "Şekildeki MUX için A1A0=01 ise Y neye eşit olur?",
       "image": {
-        "src": "/images/mantik/soru-91.png",
+        "src": "mantik/soru-91.webp",
         "alt": "4×1 MUX: veri girişleri I0, I1, I2, I3, seçim uçları A1 ve A0, çıkış Y",
         "width": 478,
         "height": 338
@@ -42,7 +42,7 @@
       "source": "Mantık Devreleri I · Soru 92",
       "question": "Şekildeki DEMUX için S1S0=11 ise veri hangi çıkışa gider?",
       "image": {
-        "src": "/images/mantik/soru-92.png",
+        "src": "mantik/soru-92.webp",
         "alt": "1×4 DEMUX: veri girişi I, seçim uçları S1 ve S0, çıkışlar D0, D1, D2, D3",
         "width": 478,
         "height": 338
@@ -90,7 +90,7 @@
       "source": "Mantık Devreleri I · Soru 95",
       "question": "Şekildeki devrede F(A,B,C) fonksiyonu hangisidir?",
       "image": {
-        "src": "/images/mantik/soru-95.png",
+        "src": "mantik/soru-95.webp",
         "alt": "4×1 MUX, seçim uçları A ve B. Yukarıdan aşağıya veri girişleri: 1, C, C', 0",
         "width": 478,
         "height": 338
@@ -110,7 +110,7 @@
       "source": "Mantık Devreleri I · Soru 96",
       "question": "Şekildeki devrede F(A,B,C) fonksiyonu hangisidir?",
       "image": {
-        "src": "/images/mantik/soru-96.png",
+        "src": "mantik/soru-96.webp",
         "alt": "4×1 MUX, seçim uçları A ve B. Yukarıdan aşağıya veri girişleri: C', 1, 0, C",
         "width": 478,
         "height": 338

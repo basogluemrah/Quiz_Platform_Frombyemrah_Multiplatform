@@ -8,7 +8,7 @@
       "source": "Mantık Devreleri I · Soru 64",
       "question": "Şekildeki devre hangi kapıya eşdeğerdir?",
       "image": {
-        "src": "/images/mantik/soru-64.png",
+        "src": "mantik/soru-64.webp",
         "alt": "A girişi NOR kapısının iki girişine birden bağlı",
         "width": 394,
         "height": 124

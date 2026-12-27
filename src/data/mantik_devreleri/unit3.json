@@ -8,7 +8,7 @@
       "source": "Mantık Devreleri I · Soru 19",
       "question": "Şekildeki devrenin çıkış ifadesi hangisidir?",
       "image": {
-        "src": "/images/mantik/soru-19.png",
+        "src": "mantik/soru-19.webp",
         "alt": "A ve B OR kapısına, çıkışı C ile birlikte AND kapısına giriyor",
         "width": 587,
         "height": 213
@@ -28,7 +28,7 @@
       "source": "Mantık Devreleri I · Soru 20",
       "question": "Şekildeki devrenin çıkış ifadesi hangisidir?",
       "image": {
-        "src": "/images/mantik/soru-20.png",
+        "src": "mantik/soru-20.webp",
         "alt": "A ve B OR kapısına, C NOT kapısına, iki çıkış AND kapısına giriyor",
         "width": 587,
         "height": 213
@@ -48,7 +48,7 @@
       "source": "Mantık Devreleri I · Soru 21",
       "question": "Şekildeki devrenin çıkış ifadesi hangisidir?",
       "image": {
-        "src": "/images/mantik/soru-21.png",
+        "src": "mantik/soru-21.webp",
         "alt": "A ve B bir AND, C ve D başka bir AND kapısına, çıkışları OR kapısına giriyor",
         "width": 617,
         "height": 247
@@ -68,7 +68,7 @@
       "source": "Mantık Devreleri I · Soru 22",
       "question": "Şekildeki devrenin çıkış ifadesi hangisidir?",
       "image": {
-        "src": "/images/mantik/soru-22.png",
+        "src": "mantik/soru-22.webp",
         "alt": "A ve B bir OR, C ve D başka bir OR kapısına, çıkışları AND kapısına giriyor",
         "width": 617,
         "height": 247
@@ -88,7 +88,7 @@
       "source": "Mantık Devreleri I · Soru 23",
       "question": "Şekildeki devrede A=1, B=1, C=1 ise F kaçtır?",
       "image": {
-        "src": "/images/mantik/soru-23.png",
+        "src": "mantik/soru-23.webp",
         "alt": "A ve B NAND kapısına, çıkışı C ile birlikte OR kapısına giriyor",
         "width": 587,
         "height": 213
@@ -108,7 +108,7 @@
       "source": "Mantık Devreleri I · Soru 24",
       "question": "Şekildeki devrenin çıkışının en sade ifadesi hangisidir?",
       "image": {
-        "src": "/images/mantik/soru-24.png",
+        "src": "mantik/soru-24.webp",
         "alt": "A ve B ayrı NOT kapılarından geçip NAND kapısına giriyor",
         "width": 492,
         "height": 169
@@ -128,7 +128,7 @@
       "source": "Mantık Devreleri I · Soru 25",
       "question": "Şekildeki devrenin çıkışının en sade ifadesi hangisidir?",
       "image": {
-        "src": "/images/mantik/soru-25.png",
+        "src": "mantik/soru-25.webp",
         "alt": "A ve B ayrı NOT kapılarından geçip NOR kapısına giriyor",
         "width": 503,
         "height": 169
@@ -148,7 +148,7 @@
       "source": "Mantık Devreleri I · Soru 26",
       "question": "Şekildeki devrenin çıkışının en sade ifadesi hangisidir?",
       "image": {
-        "src": "/images/mantik/soru-26.png",
+        "src": "mantik/soru-26.webp",
         "alt": "A ve B bir OR kapısına, A ile terslenmiş B başka bir OR kapısına, çıkışları AND kapısına giriyor",
         "width": 647,
         "height": 293
@@ -168,7 +168,7 @@
       "source": "Mantık Devreleri I · Soru 27",
       "question": "Şekildeki devrenin çıkışının en sade ifadesi hangisidir?",
       "image": {
-        "src": "/images/mantik/soru-27.png",
+        "src": "mantik/soru-27.webp",
         "alt": "A ve B bir NAND, C ve D başka bir NAND kapısına, çıkışları üçüncü NAND kapısına giriyor",
         "width": 494,
         "height": 293
@@ -188,7 +188,7 @@
       "source": "Mantık Devreleri I · Soru 28",
       "question": "Şekildeki devrenin çıkışının en sade ifadesi hangisidir?",
       "image": {
-        "src": "/images/mantik/soru-28.png",
+        "src": "mantik/soru-28.webp",
         "alt": "A ve B hem AND hem NOR kapısına, bu iki çıkış da son NOR kapısına giriyor",
         "width": 503,
         "height": 292
@@ -208,7 +208,7 @@
       "source": "Mantık Devreleri I · Soru 29",
       "question": "Şekildeki devrenin çıkışının en sade ifadesi hangisidir?",
       "image": {
-        "src": "/images/mantik/soru-29.png",
+        "src": "mantik/soru-29.webp",
         "alt": "A ve B OR kapısına, çıkışı C ile birlikte NAND kapısına giriyor",
         "width": 494,
         "height": 231
@@ -228,7 +228,7 @@
       "source": "Mantık Devreleri I · Soru 30",
       "question": "Şekildeki devrenin çıkışının en sade ifadesi hangisidir?",
       "image": {
-        "src": "/images/mantik/soru-30.png",
+        "src": "mantik/soru-30.webp",
         "alt": "A ve B AND kapısına; C ile A EXOR B başka bir AND kapısına; iki çıkış OR kapısına giriyor",
         "width": 656,
         "height": 353
@@ -248,7 +248,7 @@
       "source": "Mantık Devreleri I · Soru 31",
       "question": "Şekildeki devrenin çıkışının en sade ifadesi hangisidir?",
       "image": {
-        "src": "/images/mantik/soru-31.png",
+        "src": "mantik/soru-31.webp",
         "alt": "A ve B AND kapısından, sonra NOT kapısından geçip C ile birlikte OR kapısına giriyor",
         "width": 659,
         "height": 231
@@ -268,7 +268,7 @@
       "source": "Mantık Devreleri I · Soru 32",
       "question": "Şekildeki devrenin minterm gösterimi hangisidir? (A en yüksek değerli)",
       "image": {
-        "src": "/images/mantik/soru-32.png",
+        "src": "mantik/soru-32.webp",
         "alt": "A ve B AND kapısına, C NOT kapısına, iki çıkış OR kapısına giriyor",
         "width": 484,
         "height": 231
@@ -288,7 +288,7 @@
       "source": "Mantık Devreleri I · Soru 33",
       "question": "Şekildeki devrenin minterm gösterimi hangisidir? (A en yüksek değerli)",
       "image": {
-        "src": "/images/mantik/soru-33.png",
+        "src": "mantik/soru-33.webp",
         "alt": "A ve B AND kapısına, çıkışı C ile birlikte EXOR kapısına giriyor",
         "width": 500,
         "height": 230

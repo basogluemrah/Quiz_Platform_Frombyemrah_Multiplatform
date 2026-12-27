@@ -83,7 +83,7 @@ Yerel araçtan:
 - **insan kaynakları vize:** `insankaynaklariyonetimi_compress.pdf` dosyasının PDF sayfa 1–73 aralığı; ilk iki ünitenin sonundaki soruların 20 özgün uyarlaması ve üçüncü ünitenin kapsanan kısmına yönelik 10 özgün soru. Üçüncü ünitenin sonu 73. sayfadan sonradır.
 - **mesut hoca nlp dersi vize:** 0–4 için 81 test sorusu (7 çoklu cevap grubu dahil), 6 klasik soru ve kısa cevapları, 5 sunum özeti ve bölüm içinde dinlenebilir 5 Türkçe NotebookLM sesli özeti. Kaynak: [NLP_2026](https://github.com/mesutpolatgil/NLP_2026).
 - **mesut hocanın nlp 1. dönem final:** `NLP_2026-soru-havuzu.pdf` dosyasındaki 20 sorunun tamamı (ünite 3–12, ünite başına 2 soru): 9 test ve 11 açık uçlu. Her soruda açıklamalı cevap ve "neden zor" notu var; açık uçlu sorularda cevap gösterilir, puanı öğrenci kendisi verir. Üretmek için `python scripts/generate_nlp_final.py`.
-- **ramazan ve melih mantık devreleri:** `Mantik_Devreleri_1_Calisma_Sorulari_Orta.pdf` dosyasındaki 100 sorunun tamamı, 10 konu. 35 sorunun şekli `public/images/mantik/` altındadır. Sorular ve cevap anahtarı kaynaktandır; açıklamalar bu site için yazılmıştır. Düzenlemek için `src/data/mantik_devreleri/` JSON dosyaları kullanılır.
+- **ramazan ve melih mantık devreleri:** `Mantik_Devreleri_1_Calisma_Sorulari_Orta.pdf` dosyasındaki 100 sorunun tamamı, 10 konu. 35 sorunun şekli `src/images/mantik/` altındadır. Sorular ve cevap anahtarı kaynaktandır; açıklamalar bu site için yazılmıştır. Düzenlemek için `src/data/mantik_devreleri/` JSON dosyaları kullanılır.
 
 Kaynak notebook ve PDF GitHub deposuna eklenmez. İçeriği yeniden üretmek için
 `python scripts/generate_vize_courses.py`, veri şemasını doğrulamak için
