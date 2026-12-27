@@ -14,7 +14,8 @@ const state = {
   questions: [],
   currentQuestionIndex: 0,
   answers: [],
-  score: 0
+  score: 0,
+  activeRoute: null // route of the unfinished quiz; opening it again resumes
 };
 
 // DOM Elements
@@ -88,7 +89,9 @@ function handleRoute() {
       }
       break;
     case 'results':
-      showResults();
+      // Browser back can land here while a newer quiz is still unfinished.
+      if (state.activeRoute) window.location.replace(state.activeRoute);
+      else showResults();
       break;
     default:
       showHome();
@@ -524,11 +527,11 @@ async function showPractice(file = 'practice') {
 
 // Quiz View
 async function startQuiz() {
-  if (state.questions.length && state.restoredRoute === window.location.hash) {
-    state.restoredRoute = null;
-    showQuestion();
+  if (state.questions.length && state.activeRoute === window.location.hash) {
+    goToQuestion(state.currentQuestionIndex);
     return;
   }
+  state.activeRoute = null;
   state.currentView = 'quiz';
   state.currentQuestionIndex = 0;
   state.answers = [];
@@ -578,7 +581,8 @@ async function startQuiz() {
       state.questions = questionsData.questions;
     }
 
-    showQuestion();
+    state.activeRoute = window.location.hash;
+    goToQuestion(0);
 
   } catch (error) {
     console.error('Error loading questions:', error);
@@ -589,6 +593,13 @@ async function startQuiz() {
       </div>
     `;
   }
+}
+
+// Open a question from its beginning
+function goToQuestion(index) {
+  state.currentQuestionIndex = index;
+  showQuestion();
+  window.scrollTo({ top: 0, behavior: 'instant' });
 }
 
 // Show current question
@@ -682,6 +693,8 @@ function showQuestion() {
       showResults();
     } else {
       if (confirm('Testten çıkmak istediğinize emin misiniz? İlerlemeniz kaybolacak.')) {
+        state.activeRoute = null;
+        persistQuiz(state);
         window.location.hash = `course/${state.selectedCourse}`;
       }
     }
@@ -700,22 +713,20 @@ function showQuestion() {
   }
 
   document.getElementById('prevBtn').addEventListener('click', () => {
-    if (state.currentQuestionIndex > 0) {
-      state.currentQuestionIndex--;
-      showQuestion();
-    }
+    if (state.currentQuestionIndex > 0) goToQuestion(state.currentQuestionIndex - 1);
   });
 
   document.getElementById('nextBtn').addEventListener('click', () => {
     if (state.currentQuestionIndex < state.questions.length - 1) {
-      state.currentQuestionIndex++;
-      showQuestion();
+      goToQuestion(state.currentQuestionIndex + 1);
     } else {
       if (window.location.hash === '#results') {
         showResults();
       } else {
         calculateScore();
-        window.location.hash = 'results';
+        state.activeRoute = null;
+        // Replace the quiz in the history, so browser back does not restart it.
+        window.location.replace('#results');
       }
     }
   });
@@ -807,12 +818,11 @@ function showResults() {
   `;
 
   document.getElementById('reviewBtn').addEventListener('click', () => {
-    state.currentQuestionIndex = 0;
-    showQuestion();
+    goToQuestion(0);
   });
 
   document.getElementById('retryBtn').addEventListener('click', () => {
-    window.location.hash = `quiz/${state.selectedCourse}/${state.selectedUnit}`;
+    window.location.replace(`#quiz/${state.selectedCourse}/${state.selectedUnit}`);
   });
 
   document.getElementById('backToUnitsBtn').addEventListener('click', () => {

@@ -5,6 +5,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Ders özetleri, testler, klasik sorular ve sesli anlatımlarla sınavlarına hazırlan.">
   <title>Quiz Platformu | Dersler ve Sınav Hazırlığı</title>
+  <script>
+    // Dropped connection: request the same script or stylesheet again, waiting longer each time.
+    addEventListener('error', ({ target }) => {
+      const attribute = { SCRIPT: 'src', LINK: 'href' }[target.tagName];
+      const attempt = Number(target.dataset?.attempt ?? 0) + 1;
+      if (!attribute || attempt > 5) return;
+      setTimeout(() => {
+        const copy = document.createElement(target.tagName);
+        for (const { name, value } of target.attributes) copy.setAttribute(name, value);
+        const url = new URL(target[attribute]);
+        url.searchParams.set('retry', attempt);
+        copy.setAttribute(attribute, url);
+        copy.dataset.attempt = attempt;
+        target.replaceWith(copy);
+      }, 500 * 2 ** (attempt - 1));
+    }, true);
+  </script>
   <link rel="stylesheet" href="/src/style.css">
 </head>
 <body>

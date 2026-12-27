@@ -129,7 +129,7 @@ uygulama ve ders metinlerini çevrimdışı açmayı sağlar. Sesler ilk dinleme
 Dış Google Fonts isteği kaldırılmıştır; sistem yazı tipi yedeği kullanılır.
 
 NLP içeriğini yeniden üretmek: `python scripts/generate_vize_courses.py`.
-Doğrulamak: `python scripts/validate_vize_courses.py` ve `npm run build`.
+Doğrulamak: `python scripts/validate_vize_courses.py` ve `npm run build`. Test akışı için `npm run preview` açıkken `QUIZ_TEST_URL=http://localhost:4173 node scripts/verify-quiz-flow.cjs` (Playwright gerekir).
 Sesler NotebookLM'de Türkçe Özet biçiminde üretilmiş, MP3/64 kbps olarak sıkıştırılmıştır.
 Anlatımlar yaklaşık iki dakikadır; metinler kaynaklardan derlenen çalışma özetleridir,
 sesin birebir transkripti değildir. Tam PDF/slaytlar uygulamaya eklenmez.

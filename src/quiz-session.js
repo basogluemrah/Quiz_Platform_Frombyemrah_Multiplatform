@@ -5,7 +5,7 @@ export function persistQuiz(state) {
     sessionStorage.setItem(KEY, JSON.stringify({
       course: state.selectedCourse, unit: state.selectedUnit,
       ids: state.questions.map(q => [q.unitId ?? state.selectedUnit, q.id]),
-      index: state.currentQuestionIndex, answers: state.answers
+      index: state.currentQuestionIndex, answers: state.answers, activeRoute: state.activeRoute
     }));
   } catch { /* Storage may be unavailable in private browsers. */ }
 }
@@ -25,6 +25,6 @@ export function restoreQuiz(state) {
     Object.assign(state, { selectedCourse: saved.course, selectedUnit: saved.unit, questions,
       answers, currentQuestionIndex: saved.index,
       score: questions.filter((q, i) => q.correct === answers[i]).length,
-      restoredRoute: `#quiz/${saved.course}/${saved.unit}` });
+      activeRoute: saved.activeRoute ?? null });
   } catch { /* Corrupt/stale progress cannot prevent opening the app. */ }
 }
