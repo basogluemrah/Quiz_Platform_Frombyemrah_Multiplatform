@@ -1,0 +1,306 @@
+{
+  "unitId": 3,
+  "unitName": "3. Devre analizi",
+  "questions": [
+    {
+      "id": 19,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 19",
+      "question": "Şekildeki devrenin çıkış ifadesi hangisidir?",
+      "image": {
+        "src": "/images/mantik/soru-19.png",
+        "alt": "A ve B OR kapısına, çıkışı C ile birlikte AND kapısına giriyor",
+        "width": 587,
+        "height": 213
+      },
+      "options": [
+        "(A+B)·C",
+        "(A+B)'·C",
+        "A+B+C",
+        "A·B+C"
+      ],
+      "correct": 0,
+      "explanation": "A ve B önce OR kapısına girer: A+B. Bu sonuç C ile AND kapısına girer: (A+B)·C."
+    },
+    {
+      "id": 20,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 20",
+      "question": "Şekildeki devrenin çıkış ifadesi hangisidir?",
+      "image": {
+        "src": "/images/mantik/soru-20.png",
+        "alt": "A ve B OR kapısına, C NOT kapısına, iki çıkış AND kapısına giriyor",
+        "width": 587,
+        "height": 213
+      },
+      "options": [
+        "(A+B)·C'",
+        "A·B+C'",
+        "A+B+C'",
+        "(A+B)·C"
+      ],
+      "correct": 0,
+      "explanation": "OR kapısı A+B üretir, C ise NOT kapısından C' olarak çıkar. AND kapısı ikisini çarpar: (A+B)·C'."
+    },
+    {
+      "id": 21,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 21",
+      "question": "Şekildeki devrenin çıkış ifadesi hangisidir?",
+      "image": {
+        "src": "/images/mantik/soru-21.png",
+        "alt": "A ve B bir AND, C ve D başka bir AND kapısına, çıkışları OR kapısına giriyor",
+        "width": 617,
+        "height": 247
+      },
+      "options": [
+        "A·B·C·D",
+        "(A+B)·(C+D)",
+        "A+B+C+D",
+        "A·B + C·D"
+      ],
+      "correct": 3,
+      "explanation": "Üstteki AND kapısı A·B, alttaki AND kapısı C·D üretir. OR kapısı bunları toplar: A·B + C·D."
+    },
+    {
+      "id": 22,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 22",
+      "question": "Şekildeki devrenin çıkış ifadesi hangisidir?",
+      "image": {
+        "src": "/images/mantik/soru-22.png",
+        "alt": "A ve B bir OR, C ve D başka bir OR kapısına, çıkışları AND kapısına giriyor",
+        "width": 617,
+        "height": 247
+      },
+      "options": [
+        "(A+B)·(C+D)",
+        "(A+B)'·(C+D)'",
+        "A·B + C·D",
+        "A+B+C+D"
+      ],
+      "correct": 0,
+      "explanation": "OR kapıları A+B ve C+D üretir. AND kapısı bunları çarpar: (A+B)·(C+D)."
+    },
+    {
+      "id": 23,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 23",
+      "question": "Şekildeki devrede A=1, B=1, C=1 ise F kaçtır?",
+      "image": {
+        "src": "/images/mantik/soru-23.png",
+        "alt": "A ve B NAND kapısına, çıkışı C ile birlikte OR kapısına giriyor",
+        "width": 587,
+        "height": 213
+      },
+      "options": [
+        "1",
+        "Belirsiz",
+        "0",
+        "A'"
+      ],
+      "correct": 0,
+      "explanation": "NAND çıkışı (1·1)' = 0'dır. OR kapısında 0 + C = 0 + 1 = 1 olur."
+    },
+    {
+      "id": 24,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 24",
+      "question": "Şekildeki devrenin çıkışının en sade ifadesi hangisidir?",
+      "image": {
+        "src": "/images/mantik/soru-24.png",
+        "alt": "A ve B ayrı NOT kapılarından geçip NAND kapısına giriyor",
+        "width": 492,
+        "height": 169
+      },
+      "options": [
+        "(A+B)'",
+        "A+B",
+        "AB",
+        "A'+B'"
+      ],
+      "correct": 1,
+      "explanation": "Devre (A'·B')' üretir. De Morgan ile (A'·B')' = A+B bulunur."
+    },
+    {
+      "id": 25,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 25",
+      "question": "Şekildeki devrenin çıkışının en sade ifadesi hangisidir?",
+      "image": {
+        "src": "/images/mantik/soru-25.png",
+        "alt": "A ve B ayrı NOT kapılarından geçip NOR kapısına giriyor",
+        "width": 503,
+        "height": 169
+      },
+      "options": [
+        "AB",
+        "A'B'",
+        "A+B",
+        "(AB)'"
+      ],
+      "correct": 0,
+      "explanation": "Devre (A'+B')' üretir. De Morgan ile (A'+B')' = AB bulunur."
+    },
+    {
+      "id": 26,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 26",
+      "question": "Şekildeki devrenin çıkışının en sade ifadesi hangisidir?",
+      "image": {
+        "src": "/images/mantik/soru-26.png",
+        "alt": "A ve B bir OR kapısına, A ile terslenmiş B başka bir OR kapısına, çıkışları AND kapısına giriyor",
+        "width": 647,
+        "height": 293
+      },
+      "options": [
+        "AB",
+        "A+B",
+        "B",
+        "A"
+      ],
+      "correct": 3,
+      "explanation": "F = (A+B)(A+B') = A + BB' = A + 0 = A."
+    },
+    {
+      "id": 27,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 27",
+      "question": "Şekildeki devrenin çıkışının en sade ifadesi hangisidir?",
+      "image": {
+        "src": "/images/mantik/soru-27.png",
+        "alt": "A ve B bir NAND, C ve D başka bir NAND kapısına, çıkışları üçüncü NAND kapısına giriyor",
+        "width": 494,
+        "height": 293
+      },
+      "options": [
+        "AB+CD",
+        "ABCD",
+        "(AB)'+(CD)'",
+        "(A+B)(C+D)"
+      ],
+      "correct": 0,
+      "explanation": "F = ((AB)'·(CD)')'. De Morgan ile AB + CD bulunur. İki katlı NAND devresi AND-OR devresine eşdeğerdir."
+    },
+    {
+      "id": 28,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 28",
+      "question": "Şekildeki devrenin çıkışının en sade ifadesi hangisidir?",
+      "image": {
+        "src": "/images/mantik/soru-28.png",
+        "alt": "A ve B hem AND hem NOR kapısına, bu iki çıkış da son NOR kapısına giriyor",
+        "width": 503,
+        "height": 292
+      },
+      "options": [
+        "A'+B'",
+        "AB",
+        "(A⊕B)'",
+        "A⊕B"
+      ],
+      "correct": 3,
+      "explanation": "F = (AB + (A+B)')' = (AB + A'B')'. Parantezin içi EXNOR'dur, değili A⊕B olur."
+    },
+    {
+      "id": 29,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 29",
+      "question": "Şekildeki devrenin çıkışının en sade ifadesi hangisidir?",
+      "image": {
+        "src": "/images/mantik/soru-29.png",
+        "alt": "A ve B OR kapısına, çıkışı C ile birlikte NAND kapısına giriyor",
+        "width": 494,
+        "height": 231
+      },
+      "options": [
+        "A'+B'+C'",
+        "A'B'+C'",
+        "A'B'C'",
+        "(A+B)C'"
+      ],
+      "correct": 1,
+      "explanation": "F = ((A+B)·C)' = (A+B)' + C' = A'B' + C'."
+    },
+    {
+      "id": 30,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 30",
+      "question": "Şekildeki devrenin çıkışının en sade ifadesi hangisidir?",
+      "image": {
+        "src": "/images/mantik/soru-30.png",
+        "alt": "A ve B AND kapısına; C ile A EXOR B başka bir AND kapısına; iki çıkış OR kapısına giriyor",
+        "width": 656,
+        "height": 353
+      },
+      "options": [
+        "AB+A'C",
+        "AB+C",
+        "A⊕B⊕C",
+        "AB+AC+BC"
+      ],
+      "correct": 3,
+      "explanation": "F = AB + C(A⊕B). Bu, tam toplayıcının elde ifadesidir ve AB + AC + BC'ye eşittir: en az iki giriş 1 ise çıkış 1'dir."
+    },
+    {
+      "id": 31,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 31",
+      "question": "Şekildeki devrenin çıkışının en sade ifadesi hangisidir?",
+      "image": {
+        "src": "/images/mantik/soru-31.png",
+        "alt": "A ve B AND kapısından, sonra NOT kapısından geçip C ile birlikte OR kapısına giriyor",
+        "width": 659,
+        "height": 231
+      },
+      "options": [
+        "A+B+C'",
+        "A'+B'+C",
+        "A'B'+C",
+        "(AB)'C"
+      ],
+      "correct": 1,
+      "explanation": "AND çıkışı terslenir: (AB)'. C ile toplanır: (AB)' + C = A' + B' + C."
+    },
+    {
+      "id": 32,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 32",
+      "question": "Şekildeki devrenin minterm gösterimi hangisidir? (A en yüksek değerli)",
+      "image": {
+        "src": "/images/mantik/soru-32.png",
+        "alt": "A ve B AND kapısına, C NOT kapısına, iki çıkış OR kapısına giriyor",
+        "width": 484,
+        "height": 231
+      },
+      "options": [
+        "Σ(0,2,3,4,6)",
+        "Σ(0,1,3,5,7)",
+        "Σ(1,3,5)",
+        "Σ(0,2,4,6,7)"
+      ],
+      "correct": 3,
+      "explanation": "F = AB + C'. C' = 1 olan satırlar 0, 2, 4, 6'dır. AB = 1 olan satırlar 6 ve 7'dir. Birleşimi Σ(0,2,4,6,7) olur."
+    },
+    {
+      "id": 33,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 33",
+      "question": "Şekildeki devrenin minterm gösterimi hangisidir? (A en yüksek değerli)",
+      "image": {
+        "src": "/images/mantik/soru-33.png",
+        "alt": "A ve B AND kapısına, çıkışı C ile birlikte EXOR kapısına giriyor",
+        "width": 500,
+        "height": 230
+      },
+      "options": [
+        "Σ(1,2,5,7)",
+        "Σ(1,3,5,6)",
+        "Σ(2,4,6,7)",
+        "Σ(0,2,4,7)"
+      ],
+      "correct": 1,
+      "explanation": "F = AB ⊕ C. AB = 0 iken C = 1 olmalıdır: 1, 3, 5. AB = 1 iken C = 0 olmalıdır: 6. Sonuç Σ(1,3,5,6)."
+    }
+  ]
+}

@@ -3,8 +3,11 @@ import { createHash } from 'node:crypto';
 const assets = (await readdir('dist/assets')).filter(p => /\.(js|css)$/.test(p));
 const version = createHash('sha256');
 for (const name of assets) version.update(await readFile(`dist/assets/${name}`));
+// Question figures are needed offline too; their bytes are part of the cache version.
+const images = (await readdir('dist/images', { recursive: true })).map(p => p.replaceAll('\\', '/')).filter(p => p.endsWith('.png')).sort();
+for (const name of images) version.update(await readFile(`dist/images/${name}`));
 const cache = `quiz-${version.digest('hex').slice(0, 12)}`;
-const files = ['/', '/index.html', ...assets.map(p => `/assets/${p}`)];
+const files = ['/', '/index.html', ...assets.map(p => `/assets/${p}`), ...images.map(p => `/images/${p}`)];
 await writeFile('dist/sw.js', `
 const CACHE = ${JSON.stringify(cache)};
 const FILES = ${JSON.stringify(files)};
@@ -26,4 +29,4 @@ self.addEventListener('fetch', event => {
   }
 });
 `);
-console.log(`Offline cache: ${assets.length} assets (${cache})`);
+console.log(`Offline cache: ${assets.length} assets, ${images.length} images (${cache})`);

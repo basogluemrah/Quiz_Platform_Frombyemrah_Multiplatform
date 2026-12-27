@@ -1,0 +1,144 @@
+{
+  "unitId": 9,
+  "unitName": "9. Kod çözücü ve kodlayıcı",
+  "questions": [
+    {
+      "id": 81,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 81",
+      "question": "n girişli kod çözücünün en fazla kaç çıkışı vardır?",
+      "options": [
+        "2ⁿ",
+        "2n",
+        "n",
+        "n-1"
+      ],
+      "correct": 0,
+      "explanation": "n giriş 2ⁿ farklı kombinasyon üretir ve her kombinasyona bir çıkış düşer."
+    },
+    {
+      "id": 82,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 82",
+      "question": "Kod çözücünün her çıkışı aslında neye karşılık gelir?",
+      "options": [
+        "Bir maksterme",
+        "Bir seçim ucuna",
+        "Bir elde bitine",
+        "Bir minterme"
+      ],
+      "correct": 3,
+      "explanation": "Her çıkış yalnız tek bir giriş kombinasyonunda 1 olur. Bu tam olarak bir mintermdir."
+    },
+    {
+      "id": 83,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 83",
+      "question": "2×4 kod çözücüde Y3 çıkışının ifadesi nedir?",
+      "options": [
+        "X1+X0",
+        "X1'·X0'",
+        "X1·X0",
+        "X1·X0'"
+      ],
+      "correct": 2,
+      "explanation": "Y3, girişler 11 iken etkin olur: X1 = 1 ve X0 = 1, yani X1·X0."
+    },
+    {
+      "id": 84,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 84",
+      "question": "Kod çözücüyle Σ biçimindeki fonksiyon için ek hangi kapı gerekir?",
+      "options": [
+        "AND",
+        "OR",
+        "NOT",
+        "EXOR"
+      ],
+      "correct": 1,
+      "explanation": "Kod çözücü mintermleri üretir. Σ biçimi mintermlerin toplamı olduğu için ilgili çıkışlar OR kapısıyla birleştirilir."
+    },
+    {
+      "id": 85,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 85",
+      "question": "Birden çok giriş 1 olabiliyorsa hangi devre kullanılır?",
+      "options": [
+        "Karşılaştırıcı",
+        "Öncelikli kodlayıcı",
+        "Yarım toplayıcı",
+        "Demultiplexer"
+      ],
+      "correct": 1,
+      "explanation": "Sıradan kodlayıcı aynı anda tek girişin 1 olduğunu varsayar. Öncelikli kodlayıcı ise en yüksek öncelikli girişi seçer."
+    },
+    {
+      "id": 86,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 86",
+      "question": "Şekildeki devrede F fonksiyonu hangisidir? (A en yüksek değerli giriş)",
+      "image": {
+        "src": "/images/mantik/soru-86.png",
+        "alt": "3×8 kod çözücünün 3, 5, 6 ve 7 çıkışları OR kapısına bağlı",
+        "width": 647,
+        "height": 478
+      },
+      "options": [
+        "A⊕B⊕C",
+        "A'B'+C'",
+        "AB+C",
+        "AB+AC+BC"
+      ],
+      "correct": 3,
+      "explanation": "OR kapısına 3, 5, 6 ve 7 çıkışları bağlıdır: F = Σ(3,5,6,7). En az iki girişin 1 olduğu durumlardır, yani AB + AC + BC."
+    },
+    {
+      "id": 87,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 87",
+      "question": "Şekildeki devrede F fonksiyonu hangisidir? (A en yüksek değerli giriş)",
+      "image": {
+        "src": "/images/mantik/soru-87.png",
+        "alt": "3×8 kod çözücünün 0, 3, 5 ve 6 çıkışları OR kapısına bağlı",
+        "width": 647,
+        "height": 478
+      },
+      "options": [
+        "(A⊕B⊕C)'",
+        "(A⊕B)'",
+        "AB+AC+BC",
+        "A⊕B⊕C"
+      ],
+      "correct": 0,
+      "explanation": "OR kapısına 0, 3, 5 ve 6 çıkışları bağlıdır: F = Σ(0,3,5,6). Bunlar çift sayıda 1 içeren satırlardır, yani (A⊕B⊕C)'."
+    },
+    {
+      "id": 88,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 88",
+      "question": "Önceliği D3&gt;D2&gt;D1&gt;D0 olan kodlayıcıda D0=D1=D3=1, D2=0 ise Z1Z0 nedir?",
+      "options": [
+        "01",
+        "11",
+        "10",
+        "00"
+      ],
+      "correct": 1,
+      "explanation": "En yüksek öncelikli D3 = 1 olduğu için diğer girişlere bakılmaz. Çıkış 3'ün ikilik karşılığı olan 11'dir."
+    },
+    {
+      "id": 89,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 89",
+      "question": "4×2 kodlayıcıda \"giriş yok\" (NI) çıkışı hangi kapıyla doğrudan üretilir?",
+      "options": [
+        "4 girişli NOR",
+        "4 girişli NAND",
+        "4 girişli EXOR",
+        "4 girişli OR"
+      ],
+      "correct": 0,
+      "explanation": "\"Giriş yok\" durumu bütün girişlerin 0 olmasıdır. Yalnız bu durumda 1 veren kapı 4 girişli NOR'dur."
+    }
+  ]
+}

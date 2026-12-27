@@ -633,6 +633,7 @@ function showQuestion() {
         ${question.kind ? `<p class="question-kind">${question.kind}</p>` : ''}
         ${question.title ? `<h2 class="question-title">${question.title}</h2>` : ''}
         <p class="question-text">${question.question}</p>
+        ${question.image ? `<img class="question-figure" src="${question.image.src}" alt="${question.image.alt}" width="${question.image.width}" height="${question.image.height}">` : ''}
       </div>
       
       ${isOpen ? explanation : ''}

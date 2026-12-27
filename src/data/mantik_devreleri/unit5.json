@@ -1,0 +1,118 @@
+{
+  "unitId": 5,
+  "unitName": "5. Kanonik formlar",
+  "questions": [
+    {
+      "id": 43,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 43",
+      "question": "Üç değişkende m5 mintermi hangisidir?",
+      "options": [
+        "ABC'",
+        "A'BC'",
+        "A'BC",
+        "AB'C"
+      ],
+      "correct": 3,
+      "explanation": "5 = 101 olduğundan A = 1, B = 0, C = 1. Mintermde 0 olan değişkenin değili alınır: AB'C."
+    },
+    {
+      "id": 44,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 44",
+      "question": "Üç değişkende A'BC' mintermi hangisidir?",
+      "options": [
+        "m6",
+        "m3",
+        "m2",
+        "m5"
+      ],
+      "correct": 2,
+      "explanation": "A'BC' için A = 0, B = 1, C = 0, yani 010 = 2. Bu m2'dir."
+    },
+    {
+      "id": 45,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 45",
+      "question": "f(A,B,C)=Σ(1,3,4,5,7) fonksiyonunun maksterm gösterimi hangisidir?",
+      "options": [
+        "Π(0,2,6)",
+        "Π(0,1,7)",
+        "Π(2,4,6)",
+        "Π(1,3,5)"
+      ],
+      "correct": 0,
+      "explanation": "Maksterm listesi, minterm listesinde olmayan numaralardır. 0-7 arasında eksik olanlar 0, 2 ve 6'dır: Π(0,2,6)."
+    },
+    {
+      "id": 46,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 46",
+      "question": "Standart SOP biçiminde her çarpım teriminde ne bulunur?",
+      "options": [
+        "Yalnız değiller",
+        "Yalnız bir değişken",
+        "Tüm değişkenler",
+        "En çok iki değişken"
+      ],
+      "correct": 2,
+      "explanation": "Standart (kanonik) SOP biçiminde her çarpım terimi bir mintermdir ve tüm değişkenleri düz ya da değilli olarak içerir."
+    },
+    {
+      "id": 47,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 47",
+      "question": "F(A,B,C) = AB+C fonksiyonunun minterm gösterimi hangisidir?",
+      "options": [
+        "Σ(0,1,3,5,6,7)",
+        "Σ(1,2,4,6,7)",
+        "Σ(1,3,5,6,7)",
+        "Σ(3,5,6,7)"
+      ],
+      "correct": 2,
+      "explanation": "C = 1 olan satırlar 1, 3, 5, 7'dir. AB = 1 olan satırlar 6 ve 7'dir. Birleşimi Σ(1,3,5,6,7) olur."
+    },
+    {
+      "id": 48,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 48",
+      "question": "F(A,B,C) = A'B+BC' fonksiyonunun minterm gösterimi hangisidir?",
+      "options": [
+        "Σ(2,3,6)",
+        "Σ(1,2,3)",
+        "Σ(2,3,6,7)",
+        "Σ(2,3,4)"
+      ],
+      "correct": 0,
+      "explanation": "A'B = 1 olan satırlar 2 ve 3, BC' = 1 olan satırlar 2 ve 6'dır. Birleşimi Σ(2,3,6) olur."
+    },
+    {
+      "id": 49,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 49",
+      "question": "F(A,B,C) = Σ(1,3,5) fonksiyonunun maksterm gösterimi hangisidir?",
+      "options": [
+        "Π(0,1,3,5,7)",
+        "Π(0,2,4,6,7)",
+        "Π(1,3,5)",
+        "Π(2,4,6,7)"
+      ],
+      "correct": 1,
+      "explanation": "0-7 arasında minterm listesinde olmayanlar alınır: 0, 2, 4, 6, 7."
+    },
+    {
+      "id": 50,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 50",
+      "question": "F(A,B,C,D) = Σ(0,1,4,5,9,11,15) fonksiyonunun maksterm gösterimi hangisidir?",
+      "options": [
+        "Π(3,6,7,8,10,12,13,14)",
+        "Π(0,1,4,5,9,11,15)",
+        "Π(2,3,6,7,8,10,12,13,14)",
+        "Π(1,2,3,5,7,8,9,12,13)"
+      ],
+      "correct": 2,
+      "explanation": "Dört değişkende numaralar 0-15 arasıdır. Listede olmayanlar 2, 3, 6, 7, 8, 10, 12, 13 ve 14'tür."
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "unitId": 8,
+  "unitName": "8. Toplayıcı ve karşılaştırıcılar",
+  "questions": [
+    {
+      "id": 72,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 72",
+      "question": "Tam toplayıcının yarım toplayıcıdan farkı nedir?",
+      "options": [
+        "Tek girişlidir",
+        "Elde çıkışı yoktur",
+        "Çıkarma yapamaz",
+        "Elde girişi vardır"
+      ],
+      "correct": 3,
+      "explanation": "Yarım toplayıcı yalnız iki biti toplar. Tam toplayıcıda bunlara ek olarak önceki basamaktan gelen elde girişi vardır."
+    },
+    {
+      "id": 73,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 73",
+      "question": "Tam toplayıcının toplam ifadesi hangisidir?",
+      "options": [
+        "A·B+Ci",
+        "A⊕B⊕Ci",
+        "A+B+Ci",
+        "A·B·Ci"
+      ],
+      "correct": 1,
+      "explanation": "Toplam biti, üç girişte tek sayıda 1 varsa 1 olur. Bu A⊕B⊕Ci ifadesidir."
+    },
+    {
+      "id": 74,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 74",
+      "question": "Bir tam toplayıcı kurmak için kaç yarım toplayıcı ve OR gerekir?",
+      "options": [
+        "2 yarım, 1 OR",
+        "3 yarım, 1 OR",
+        "2 yarım, 2 OR",
+        "1 yarım, 1 OR"
+      ],
+      "correct": 0,
+      "explanation": "İlk yarım toplayıcı A ile B'yi, ikincisi çıkan toplamla Ci'yi toplar. İki elde çıkışı bir OR kapısıyla birleştirilir."
+    },
+    {
+      "id": 75,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 75",
+      "question": "Paralel toplayıcıda en düşük bitin elde girişi ne alınır?",
+      "options": [
+        "0",
+        "A0",
+        "B0",
+        "1"
+      ],
+      "correct": 0,
+      "explanation": "En düşük basamağın öncesinde basamak yoktur, bu yüzden toplamada elde girişi 0 alınır."
+    },
+    {
+      "id": 76,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 76",
+      "question": "Toplayıcı devreyle çıkarma hangi yöntemle yapılır?",
+      "options": [
+        "2'ye tümleyenle",
+        "Kaydırmayla",
+        "BCD eklemeyle",
+        "Kod çözmeyle"
+      ],
+      "correct": 0,
+      "explanation": "A − B = A + (B'nin 2'ye tümleyeni). B'nin bitleri terslenir ve elde girişine 1 verilir."
+    },
+    {
+      "id": 77,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 77",
+      "question": "Tam toplayıcının toplam çıkışının minterm gösterimi hangisidir? (A,B,Ci)",
+      "options": [
+        "Σ(0,3,5,6)",
+        "Σ(1,3,5,7)",
+        "Σ(3,5,6,7)",
+        "Σ(1,2,4,7)"
+      ],
+      "correct": 3,
+      "explanation": "Toplam A⊕B⊕Ci'dir. Tek sayıda 1 içeren satırlar 001, 010, 100 ve 111'dir: Σ(1,2,4,7)."
+    },
+    {
+      "id": 78,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 78",
+      "question": "Toplayıcı-çıkarıcıda A=1001, B=0011, S=1 ise (c, T3T2T1T0) nedir?",
+      "options": [
+        "1, 0110",
+        "0, 0110",
+        "1, 1100",
+        "0, 1010"
+      ],
+      "correct": 0,
+      "explanation": "S = 1 çıkarma demektir: 9 − 3. 1001 + 1100 + 1 = 1 0110. Elde c = 1, sonuç 0110 (6) olur."
+    },
+    {
+      "id": 79,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 79",
+      "question": "Toplayıcı-çıkarıcıda A=0011, B=1000, S=0 ise (c, T3T2T1T0) nedir?",
+      "options": [
+        "0, 0101",
+        "1, 0101",
+        "0, 1011",
+        "1, 1011"
+      ],
+      "correct": 2,
+      "explanation": "S = 0 toplama demektir: 0011 + 1000 = 1011. Elde oluşmaz, c = 0."
+    },
+    {
+      "id": 80,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 80",
+      "question": "1 bitlik karşılaştırıcıda A=B çıkışının ifadesi hangisidir?",
+      "options": [
+        "A'B",
+        "AB' + A'B",
+        "AB + A'B'",
+        "A + B'"
+      ],
+      "correct": 2,
+      "explanation": "Bitler ikisi de 1 ya da ikisi de 0 iken eşittir: AB + A'B'. Bu EXNOR işlemidir."
+    }
+  ]
+}

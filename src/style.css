@@ -1141,3 +1141,14 @@ audio::-webkit-media-controls-mute-button {
   outline: 3px solid #a5b4fc;
   outline-offset: 3px;
 }
+
+/* Source figures are black line art, so they keep a white backing in the dark theme. */
+.question-figure {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: var(--spacing-md) auto 0;
+  padding: var(--spacing-xs);
+  background: #fff;
+  border-radius: var(--radius-sm);
+}

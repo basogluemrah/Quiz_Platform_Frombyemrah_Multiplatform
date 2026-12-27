@@ -1,0 +1,132 @@
+{
+  "unitId": 4,
+  "unitName": "4. Boole cebri",
+  "questions": [
+    {
+      "id": 34,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 34",
+      "question": "(A+B)' ifadesi neye eşittir?",
+      "options": [
+        "(A·B)'",
+        "A'·B'",
+        "A'+B'",
+        "A·B"
+      ],
+      "correct": 1,
+      "explanation": "De Morgan kuralı: toplamın değili, değillerin çarpımıdır. (A+B)' = A'·B'."
+    },
+    {
+      "id": 35,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 35",
+      "question": "AB + AB' ifadesinin sade biçimi nedir?",
+      "options": [
+        "AB",
+        "B",
+        "A",
+        "1"
+      ],
+      "correct": 2,
+      "explanation": "A ortak paranteze alınır: AB + AB' = A(B + B') = A·1 = A."
+    },
+    {
+      "id": 36,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 36",
+      "question": "F = A + A'B ifadesinin en sade biçimi hangisidir?",
+      "options": [
+        "A",
+        "B",
+        "A+B",
+        "A'+B"
+      ],
+      "correct": 2,
+      "explanation": "Dağılma kuralı: A + A'B = (A + A')(A + B) = 1·(A + B) = A+B."
+    },
+    {
+      "id": 37,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 37",
+      "question": "F = (A+B)(A+B') ifadesinin en sade biçimi hangisidir?",
+      "options": [
+        "B",
+        "A+B",
+        "A",
+        "AB"
+      ],
+      "correct": 2,
+      "explanation": "(A+B)(A+B') = A + B·B' = A + 0 = A."
+    },
+    {
+      "id": 38,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 38",
+      "question": "F = ABC + ABC' + AB'C + A'BC ifadesinin en sade biçimi hangisidir?",
+      "options": [
+        "A+BC",
+        "AB+AC+BC",
+        "A⊕B⊕C",
+        "AB+C"
+      ],
+      "correct": 1,
+      "explanation": "ABC terimi üç kez kullanılabilir: AB(C+C') + AC(B+B') + BC(A+A') = AB + AC + BC."
+    },
+    {
+      "id": 39,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 39",
+      "question": "F = A'B'C + A'BC + AB' ifadesinin en sade biçimi hangisidir?",
+      "options": [
+        "A'C+B'",
+        "A'B+AC",
+        "AB'+C",
+        "A'C+AB'"
+      ],
+      "correct": 3,
+      "explanation": "A'B'C + A'BC = A'C(B'+B) = A'C. AB' olduğu gibi kalır: F = A'C + AB'."
+    },
+    {
+      "id": 40,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 40",
+      "question": "F = XY + X'Z + YZ ifadesinin en sade biçimi hangisidir?",
+      "options": [
+        "X'Z+YZ",
+        "XY+YZ",
+        "XY+XZ",
+        "XY+X'Z"
+      ],
+      "correct": 3,
+      "explanation": "Konsensüs teoremi: XY + X'Z varken YZ terimi gereksizdir. F = XY + X'Z."
+    },
+    {
+      "id": 41,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 41",
+      "question": "F = (AB + C)' ifadesinin eşdeğeri hangisidir?",
+      "options": [
+        "A'B'+C'",
+        "A'B'C'",
+        "(A'+B')+C'",
+        "(A'+B')C'"
+      ],
+      "correct": 3,
+      "explanation": "De Morgan iki kez uygulanır: (AB + C)' = (AB)'·C' = (A'+B')C'."
+    },
+    {
+      "id": 42,
+      "kind": "Çoktan seçmeli (tek doğru)",
+      "source": "Mantık Devreleri I · Soru 42",
+      "question": "F = (A + B'C)' ifadesinin eşdeğeri hangisidir?",
+      "options": [
+        "A'(B'+C)",
+        "A'BC'",
+        "A'+BC'",
+        "A'(B+C')"
+      ],
+      "correct": 3,
+      "explanation": "(A + B'C)' = A'·(B'C)' = A'(B + C')."
+    }
+  ]
+}
