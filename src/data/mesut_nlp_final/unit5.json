@@ -15,7 +15,8 @@
         "Bilemedim"
       ],
       "correct": 0,
-      "explanation": "Fonksiyon bir örnekten birden fazla satır ürettiği için yeni sütunların satır sayısı eski sütunlarınkiyle uyuşmaz. En yaygın çözüm, <code>map()</code> çağrısında <code>remove_columns=dataset.column_names</code> ile eski sütunları kaldırmaktır. Alternatif olarak eski sütunlar, yeni satır sayısına uyacak şekilde çoğaltılabilir."
+      "explanation": "Fonksiyon bir örnekten birden fazla satır ürettiği için yeni sütunların satır sayısı eski sütunlarınkiyle uyuşmaz. En yaygın çözüm, <code>map()</code> çağrısında <code>remove_columns=dataset.column_names</code> ile eski sütunları kaldırmaktır. Alternatif olarak eski sütunlar, yeni satır sayısına uyacak şekilde çoğaltılabilir.",
+      "short": "Bir örnekten birden fazla satır çıkar, eski sütunların uzunluğu uymaz. Çözüm: <code>remove_columns=dataset.column_names</code> ile eski sütunları kaldırmak ya da onları yeni satır sayısına göre çoğaltmak."
     },
     {
       "id": 2,
@@ -30,7 +31,8 @@
         "Bilemedim"
       ],
       "correct": 0,
-      "explanation": "Veri setinin tamamı indirilip karıştırılmaz. Örnekler 10.000 elemanlık bir tampona (buffer) alınır ve sıradaki örnek bu tampondan rastgele seçilir. Yani karıştırma yaklaşık (yerel) olarak yapılır; tampon büyüdükçe karıştırma kalitesi artar."
+      "explanation": "Veri setinin tamamı indirilip karıştırılmaz. Örnekler 10.000 elemanlık bir tampona (buffer) alınır ve sıradaki örnek bu tampondan rastgele seçilir. Yani karıştırma yaklaşık (yerel) olarak yapılır; tampon büyüdükçe karıştırma kalitesi artar.",
+      "short": "Tüm veri karıştırılmaz: 10.000 örneklik tampondan rastgele seçilir. Karıştırma yaklaşıktır, tampon büyüdükçe iyileşir."
     }
   ]
 }

@@ -203,6 +203,22 @@ Böylece model yeni şeyler öğrenirken anlamsız cevaplar üretmeye başlamaz 
 ]
 
 
+# Condensed versions of the open-ended PDF answers above, written for this site.
+SHORT_ANSWERS = {
+    "5.1": "Bir örnekten birden fazla satır çıkar, eski sütunların uzunluğu uymaz. Çözüm: `remove_columns=dataset.column_names` ile eski sütunları kaldırmak ya da onları yeni satır sayısına göre çoğaltmak.",
+    "5.2": "Tüm veri karıştırılmaz: 10.000 örneklik tampondan rastgele seçilir. Karıştırma yaklaşıktır, tampon büyüdükçe iyileşir.",
+    "7.1": "`-100` loss'ta yok sayılır, `0` ise gerçek `O` sınıfıdır; iki özel token da hesaba girdiği için sayı 2'den 4'e çıkar. Düzeltme: özel konumları yine `-100` yapıp hedef sayısını ve hizalamayı kontrol etmek.",
+    "7.2": "1. Maskelenen konumlar değiştiği için aynı problem ölçülmemiştir; fark kötüleşmeyi göstermez.\n2. Doğrulama verisi bir kez maskelenip saklanır, yeniden maskelemeyen collator kullanılır; eğitimde dinamik maskeleme sürer.\n3. `input_ids`, `labels` ve hedef konumlarının aynı kaldığı, diğer hedeflerin `-100` olduğu kontrol edilir.",
+    "8.1": "Açıklayıcı başlık, hatanın ne zaman oluştuğu, ilgili kod, hata mesajının tamamı ve mümkünse hatayı tekrar üreten küçük bir örnek.",
+    "8.2": "Metinler token kimliklerine çevrilmemiştir. Veri uygun tokenizer'dan geçirilip `input_ids` oluşturulmalı, sonra veri kümesi kontrol edilmelidir.",
+    "9.1": "Fonksiyona state parametresi eklenir, güncel state geri döndürülür, arayüzde giriş ve çıkışa `state` yazılır. Kısıt: state kullanıcılar arasında paylaşılmaz, yalnızca o oturuma aittir.",
+    "9.2": "Ses fonksiyona `(sr, veri)` demeti olarak gelir: örnekleme hızı ve NumPy dizisi. Çıktı da aynı biçimde `(sr, yeni_veri)` olmalıdır.",
+    "11.1": "Tam ince ayar: 4096 × 4096 = 16.777.216 parametre. LoRA: r(d+k) = 8 × 8192 = 65.536, yani yaklaşık %0,39'u. Avantaj: temel model donuk kaldığı için az bellek yeter; adaptör sonradan birleştirilirse çıkarımda ek gecikme olmaz.",
+    "11.2": "Aşırı öğrenmeyi (overfitting) gösterir. Önlem: adım/epoch sayısını azaltmak, veriyi büyütüp çeşitlendirmek, `lora_dropout` değerini artırmak. Kayıp; biçim, şablon uyumu ve bilgi kaybı gibi sorunları göstermediği için gerçek çıktılar da incelenmelidir.",
+    "12.1": "Modelin referans modelden fazla uzaklaşmasını engeller. Etkisini β ayarlar: yüksekse öğrenme yavaşlar, düşükse model kararsızlaşabilir.",
+}
+
+
 def write(path, value):
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
@@ -216,6 +232,8 @@ def main():
             question = {"id": number, **row}
             for field in ("title", "why", "question", "explanation"):
                 question[field] = html(row[field])
+            if row.get("type") == "open":
+                question["short"] = html(SHORT_ANSWERS[f"{unit_id}.{number}"])
             question["options"] = [html(option) for option in row["options"]]
             question["source"] = f"Soru {unit_id}.{number} · {row['source']}"
             questions.append(question)

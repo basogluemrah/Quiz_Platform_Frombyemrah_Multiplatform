@@ -15,7 +15,8 @@
         "Bilemedim"
       ],
       "correct": 0,
-      "explanation": "1. Fonksiyona arayüzün durumunu temsil eden ek bir parametre (geçmiş/state) eklenmelidir.<br>2. Fonksiyonun sonunda güncellenmiş durum değeri ek bir dönüş değeri olarak geri döndürülmelidir.<br>3. Arayüz tanımında giriş ve çıkış bileşeni olarak <code>state</code> (durum) eklenmelidir.<br><strong>Kısıt:</strong> Oturum durumu (state), modelinizin farklı kullanıcıları arasında veri paylaşımını sağlamaz; yalnızca o anki bireysel oturumun verilerini korur."
+      "explanation": "1. Fonksiyona arayüzün durumunu temsil eden ek bir parametre (geçmiş/state) eklenmelidir.<br>2. Fonksiyonun sonunda güncellenmiş durum değeri ek bir dönüş değeri olarak geri döndürülmelidir.<br>3. Arayüz tanımında giriş ve çıkış bileşeni olarak <code>state</code> (durum) eklenmelidir.<br><strong>Kısıt:</strong> Oturum durumu (state), modelinizin farklı kullanıcıları arasında veri paylaşımını sağlamaz; yalnızca o anki bireysel oturumun verilerini korur.",
+      "short": "Fonksiyona state parametresi eklenir, güncel state geri döndürülür, arayüzde giriş ve çıkışa <code>state</code> yazılır. Kısıt: state kullanıcılar arasında paylaşılmaz, yalnızca o oturuma aittir."
     },
     {
       "id": 2,
@@ -30,7 +31,8 @@
         "Bilemedim"
       ],
       "correct": 0,
-      "explanation": "<code>type=\"numpy\"</code> olarak ayarlandığında ses verisi fonksiyona (örnekleme hızı, veri) yani <code>(sr, veri)</code> biçiminde bir NumPy dizisi demeti (tuple) olarak iletilir.<br>Fonksiyonun bu veriyi işleyip oynatılabilir bir ses çıktısı verebilmesi için yine aynı formatta, yani örnekleme hızı ve NumPy veri dizisini içeren <code>(sr, ters_cevrilmis_ses)</code> biçiminde bir demet döndürmesi gerekir."
+      "explanation": "<code>type=\"numpy\"</code> olarak ayarlandığında ses verisi fonksiyona (örnekleme hızı, veri) yani <code>(sr, veri)</code> biçiminde bir NumPy dizisi demeti (tuple) olarak iletilir.<br>Fonksiyonun bu veriyi işleyip oynatılabilir bir ses çıktısı verebilmesi için yine aynı formatta, yani örnekleme hızı ve NumPy veri dizisini içeren <code>(sr, ters_cevrilmis_ses)</code> biçiminde bir demet döndürmesi gerekir.",
+      "short": "Ses fonksiyona <code>(sr, veri)</code> demeti olarak gelir: örnekleme hızı ve NumPy dizisi. Çıktı da aynı biçimde <code>(sr, yeni_veri)</code> olmalıdır."
     }
   ]
 }

@@ -1127,6 +1127,19 @@ audio::-webkit-media-controls-mute-button {
   margin-bottom: var(--spacing-xs);
 }
 
+.answer-short {
+  margin-top: var(--spacing-md);
+  padding: var(--spacing-sm);
+  border-radius: var(--radius-sm);
+  background: var(--bg-card-hover);
+  color: var(--text-primary);
+}
+
+.answer-short h3 {
+  font-size: 1rem;
+  margin-bottom: 0.25rem;
+}
+
 .answer-why {
   margin-top: var(--spacing-sm);
   padding-top: var(--spacing-sm);

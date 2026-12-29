@@ -15,7 +15,8 @@
         "Bilemedim"
       ],
       "correct": 0,
-      "explanation": "Eğitilen modelin, başlangıçtaki (referans) modelden çok fazla uzaklaşmasını engeller.<br>Böylece model yeni şeyler öğrenirken anlamsız cevaplar üretmeye başlamaz ve önceden bildiklerini unutmaz.<br><strong>Ek not:</strong> Bu cezanın etkisi β katsayısıyla ayarlanır. β yüksek olursa model yavaş öğrenir; düşük olursa model kararsızlaşabilir."
+      "explanation": "Eğitilen modelin, başlangıçtaki (referans) modelden çok fazla uzaklaşmasını engeller.<br>Böylece model yeni şeyler öğrenirken anlamsız cevaplar üretmeye başlamaz ve önceden bildiklerini unutmaz.<br><strong>Ek not:</strong> Bu cezanın etkisi β katsayısıyla ayarlanır. β yüksek olursa model yavaş öğrenir; düşük olursa model kararsızlaşabilir.",
+      "short": "Modelin referans modelden fazla uzaklaşmasını engeller. Etkisini β ayarlar: yüksekse öğrenme yavaşlar, düşükse model kararsızlaşabilir."
     },
     {
       "id": 2,

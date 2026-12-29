@@ -65,6 +65,7 @@ assert ''.join('ABCD'[q['correct']] for q in final_tests) == 'BBABBBDAB'  # Answ
 assert all(len(set(q['options'])) == 4 for q in final_tests)
 final_open = [q for q in final_questions if q.get('type') == 'open']
 assert len(final_open) == 11 and all(q['correct'] == 0 and len(q['options']) == 2 for q in final_open)
+assert all(0 < len(q['short']) < len(q['explanation']) for q in final_open)
 print('NLP final: 10 units, 9 tests + 11 open-ended = all 20 pool questions')
 
 logic_base = root / 'mantik_devreleri'

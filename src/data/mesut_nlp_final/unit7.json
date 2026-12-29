@@ -15,7 +15,8 @@
         "Bilemedim"
       ],
       "correct": 0,
-      "explanation": "<code>-100</code> uygun loss hesabında yok sayılan hedeftir; <code>0</code> ise bu örnekte gerçek <code>O</code> sınıfıdır. İki özel konum da hedefe katıldığı için loss hesabına giren hedef sayısı 2'den 4'e çıkar.<br><strong>En küçük düzeltme:</strong> Özel konumları yeniden <code>-100</code> yapmak ve aynı hedeflerle hedef sayısını ve hizalamayı yeniden kontrol etmek.<br><strong>Not:</strong> <code>O</code> sınıfının kimliği her veri sözlüğünde <code>0</code> olmak zorunda değildir. Bu soru bir <code>attention_mask</code> testi veya ölçülmüş bir loss artışı değildir."
+      "explanation": "<code>-100</code> uygun loss hesabında yok sayılan hedeftir; <code>0</code> ise bu örnekte gerçek <code>O</code> sınıfıdır. İki özel konum da hedefe katıldığı için loss hesabına giren hedef sayısı 2'den 4'e çıkar.<br><strong>En küçük düzeltme:</strong> Özel konumları yeniden <code>-100</code> yapmak ve aynı hedeflerle hedef sayısını ve hizalamayı yeniden kontrol etmek.<br><strong>Not:</strong> <code>O</code> sınıfının kimliği her veri sözlüğünde <code>0</code> olmak zorunda değildir. Bu soru bir <code>attention_mask</code> testi veya ölçülmüş bir loss artışı değildir.",
+      "short": "<code>-100</code> loss'ta yok sayılır, <code>0</code> ise gerçek <code>O</code> sınıfıdır; iki özel token da hesaba girdiği için sayı 2'den 4'e çıkar. Düzeltme: özel konumları yine <code>-100</code> yapıp hedef sayısını ve hizalamayı kontrol etmek."
     },
     {
       "id": 2,
@@ -30,7 +31,8 @@
         "Bilemedim"
       ],
       "correct": 0,
-      "explanation": "1. Model aynı olsa da değerlendirilen hedef konumları değiştiği için aynı tahmin problemi ölçülmemiştir; bu yüzden fark tek başına kötüleşme göstergesi değildir.<br>2. Doğrulama verisine maskelemeyi bir kez uygulayıp oluşan <code>input_ids</code>, <code>attention_mask</code> ve <code>labels</code> alanlarını saklarsın; değerlendirmede yeniden maskelemeyen bir collator (örneğin <code>default_data_collator</code>) kullanırsın. Eğitimde dinamik maskeleme devam edebilir.<br>3. Tekrar değerlendirmede aynı bozulmuş girdilerin ve hedeflerin kullanıldığını; seçilen konumların özgün token kimliklerini hedeflediğini, diğer hedeflerin <code>-100</code> ile dışlandığını kontrol edersin.<br>Bu düzeltme yalnız değişen maskeden kaynaklanan karşılaştırma sorununu giderir. Farklı donanım veya çekirdeklerin bit düzeyinde aynı sonucu vereceği ya da modelin genellemesinin kanıtlandığı söylenmez."
+      "explanation": "1. Model aynı olsa da değerlendirilen hedef konumları değiştiği için aynı tahmin problemi ölçülmemiştir; bu yüzden fark tek başına kötüleşme göstergesi değildir.<br>2. Doğrulama verisine maskelemeyi bir kez uygulayıp oluşan <code>input_ids</code>, <code>attention_mask</code> ve <code>labels</code> alanlarını saklarsın; değerlendirmede yeniden maskelemeyen bir collator (örneğin <code>default_data_collator</code>) kullanırsın. Eğitimde dinamik maskeleme devam edebilir.<br>3. Tekrar değerlendirmede aynı bozulmuş girdilerin ve hedeflerin kullanıldığını; seçilen konumların özgün token kimliklerini hedeflediğini, diğer hedeflerin <code>-100</code> ile dışlandığını kontrol edersin.<br>Bu düzeltme yalnız değişen maskeden kaynaklanan karşılaştırma sorununu giderir. Farklı donanım veya çekirdeklerin bit düzeyinde aynı sonucu vereceği ya da modelin genellemesinin kanıtlandığı söylenmez.",
+      "short": "1. Maskelenen konumlar değiştiği için aynı problem ölçülmemiştir; fark kötüleşmeyi göstermez.<br>2. Doğrulama verisi bir kez maskelenip saklanır, yeniden maskelemeyen collator kullanılır; eğitimde dinamik maskeleme sürer.<br>3. <code>input_ids</code>, <code>labels</code> ve hedef konumlarının aynı kaldığı, diğer hedeflerin <code>-100</code> olduğu kontrol edilir."
     }
   ]
 }

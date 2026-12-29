@@ -15,7 +15,8 @@
         "Bilemedim"
       ],
       "correct": 0,
-      "explanation": "Sorunu açıklayan bir başlık, hatanın ne zaman oluştuğunu belirten bir açıklama, ilgili kod parçaları ve hata mesajının tamamı paylaşılmalıdır. Kod düzenli biçimde yazılmalı ve mümkünse hatanın tekrar oluşturulmasını sağlayan küçük bir örnek verilmelidir. Böylece diğer kullanıcılar sorunu daha kolay anlayıp çözüm önerebilir."
+      "explanation": "Sorunu açıklayan bir başlık, hatanın ne zaman oluştuğunu belirten bir açıklama, ilgili kod parçaları ve hata mesajının tamamı paylaşılmalıdır. Kod düzenli biçimde yazılmalı ve mümkünse hatanın tekrar oluşturulmasını sağlayan küçük bir örnek verilmelidir. Böylece diğer kullanıcılar sorunu daha kolay anlayıp çözüm önerebilir.",
+      "short": "Açıklayıcı başlık, hatanın ne zaman oluştuğu, ilgili kod, hata mesajının tamamı ve mümkünse hatayı tekrar üreten küçük bir örnek."
     },
     {
       "id": 2,
@@ -30,7 +31,8 @@
         "Bilemedim"
       ],
       "correct": 0,
-      "explanation": "Sorunun nedeni, ham metinlerin modelin beklediği sayısal token kimliklerine dönüştürülmemiş olması olabilir. Veriler uygun tokenizer kullanılarak işlenmeli ve <code>input_ids</code> gibi modelin beklediği girdiler oluşturulmalıdır. Ardından veri kümesinin doğru biçimde hazırlandığı kontrol edilmelidir."
+      "explanation": "Sorunun nedeni, ham metinlerin modelin beklediği sayısal token kimliklerine dönüştürülmemiş olması olabilir. Veriler uygun tokenizer kullanılarak işlenmeli ve <code>input_ids</code> gibi modelin beklediği girdiler oluşturulmalıdır. Ardından veri kümesinin doğru biçimde hazırlandığı kontrol edilmelidir.",
+      "short": "Metinler token kimliklerine çevrilmemiştir. Veri uygun tokenizer'dan geçirilip <code>input_ids</code> oluşturulmalı, sonra veri kümesi kontrol edilmelidir."
     }
   ]
 }

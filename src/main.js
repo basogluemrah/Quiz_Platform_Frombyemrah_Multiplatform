@@ -619,6 +619,7 @@ function showQuestion() {
       <section class="answer-explanation" id="answerExplanation" tabindex="-1" aria-labelledby="answerHeading">
         <h2 id="answerHeading">${isOpen ? 'Örnek cevap' : `Doğru cevap: ${letters[question.correct]}`}</h2>
         <div>${question.explanation}</div>
+        ${question.short ? `<div class="answer-short"><h3>Kısa cevap</h3>${question.short}</div>` : ''}
         ${question.why ? `<p class="answer-why"><strong>Neden zor:</strong> ${question.why}</p>` : ''}
       </section>` : '';
   const isMixed = state.selectedUnit === 'mixed' || state.selectedUnit === 'all';
