@@ -1,0 +1,146 @@
+{
+  "unitId": 1,
+  "unitName": "İnsan kaynakları yönetimine giriş · s. 4–28",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Hangisi başarılı örgütlerde görülen özelliklerden biri <strong>değildir</strong>?",
+      "options": [
+        "Organik bir yapı",
+        "Yeniliği daha hızlı yapabilme",
+        "Esnek insanlar istihdam etme",
+        "Dikey iletişime ağırlık verme",
+        "Çevreye duyarlı olma"
+      ],
+      "correct": 3,
+      "explanation": "Başarılı örgütler dikey değil, <strong>yatay</strong> iletişime ağırlık verir.",
+      "source": "Ünite 1 sonu, soru 1 · Konu: s. 8"
+    },
+    {
+      "id": 2,
+      "question": "Hangisi insan kaynakları uygulamaları arasında <strong>yer almaz</strong>?",
+      "options": [
+        "Eğitim ve geliştirme",
+        "Performans değerlendirme",
+        "Fiyatlandırma",
+        "Ücret ve ödüllendirme",
+        "Motivasyon"
+      ],
+      "correct": 2,
+      "explanation": "Fiyatlandırma ürünle ilgili bir pazarlama kararıdır. Diğer dördü İKY tanımında sayılan uygulamalardır.",
+      "source": "Ünite 1 sonu, soru 2 · Konu: s. 7"
+    },
+    {
+      "id": 3,
+      "question": "Hangisi İnsan Kaynakları Yönetimi'nin (İKY) bir özelliğidir?",
+      "options": [
+        "Stratejik odaklanma",
+        "Dış kontrol",
+        "Mekanik yapı",
+        "İş odaklılık",
+        "Kısa dönemli bakış"
+      ],
+      "correct": 0,
+      "explanation": "İKY stratejik, uzun dönemli ve insan odaklıdır. Kalan dört özellik personel yönetimine aittir.",
+      "source": "Ünite 1 sonu, soru 3 · Konu: s. 12"
+    },
+    {
+      "id": 4,
+      "question": "Hangisi personel yönetiminin bir özelliğidir?",
+      "options": [
+        "Yenilikçilik",
+        "Proaktiflik",
+        "Organik yapı",
+        "Öz kontrol",
+        "İş odaklılık"
+      ],
+      "correct": 4,
+      "explanation": "Personel yönetimi iş odaklıdır, İKY insan odaklıdır. Diğer şıklar İKY'nin özellikleridir.",
+      "source": "Ünite 1 sonu, soru 4 · Konu: s. 12"
+    },
+    {
+      "id": 5,
+      "question": "Hangisi İKY'nin amaçlarından biri <strong>olamaz</strong>?",
+      "options": [
+        "Örgütte verimliliği artırmak",
+        "İnsanları etik bir yaklaşımla yönetmek",
+        "İK faaliyetlerinde yasal düzenlemelerin dışına çıkabilmek",
+        "Yüksek performans kültürünün oluşmasına katkı vermek",
+        "Çalışanlara kaliteli bir çalışma yaşamı sunmak"
+      ],
+      "correct": 2,
+      "explanation": "Amaç tam tersidir: bütün İK faaliyetlerinde yasal düzenlemelere <strong>uyum</strong> sağlamak.",
+      "source": "Ünite 1 sonu, soru 5 · Konu: s. 12"
+    },
+    {
+      "id": 6,
+      "question": "Boş pozisyonlar için ihtiyaca göre en uygun adayları bulma ve seçme işi hangi İK uygulamasıdır?",
+      "options": [
+        "Performans değerlendirme",
+        "Kadrolama",
+        "Ücret ve ödüllendirme",
+        "Etkili iş ilişkileri oluşturma ve sürdürme",
+        "Değerlendirme ve kontrol"
+      ],
+      "correct": 1,
+      "explanation": "Kadrolama, tedarik ve seçme faaliyetlerinden oluşur. Temel ilke işe göre adam almaktır.",
+      "source": "Ünite 1 sonu, soru 6 · Konu: s. 13"
+    },
+    {
+      "id": 7,
+      "question": "İnsan kaynağı etkili yönetildiğinde hangisi bir çıktı olarak <strong>beklenmez</strong>?",
+      "options": [
+        "Düşük devamsızlık",
+        "Maliyetlerin artması",
+        "Uyum",
+        "İşgören tatmini",
+        "Kalite"
+      ],
+      "correct": 1,
+      "explanation": "Beklenen çıktı maliyet artışı değil, <strong>maliyet etkililiğidir</strong>.",
+      "source": "Ünite 1 sonu, soru 7 · Konu: s. 15"
+    },
+    {
+      "id": 8,
+      "question": "Hangisi İK uzmanında aranan yetkinliklerden biri <strong>değildir</strong>?",
+      "options": [
+        "Değişimi yönetebilmek",
+        "İşletme stratejisini anlamak",
+        "Kişisel güvenilirlik",
+        "İK uygulamalarında hesapsız risk almak",
+        "İK uygulamalarında iddialı olmak"
+      ],
+      "correct": 3,
+      "explanation": "Tabloda değişimi ve kültürü yönetme, güvenilirlik, iddialı olma ve stratejiyi anlama vardır. Hesapsız risk alma yoktur.",
+      "source": "Ünite 1 sonu, soru 8 · Konu: s. 18"
+    },
+    {
+      "id": 9,
+      "question": "İK sorumlusunun \"iş ortağı\" rolünü hangi ifade anlatır?",
+      "options": [
+        "Katalizör gibi davranıp değişime tavsiye ve destek verir",
+        "Örgütü daha etkili kılacak yeni süreç ve sistemler geliştirir",
+        "Örgüt amaçlarıyla uyumlu, bütünleşik İK stratejileri kurar",
+        "Başarının sorumluluğunu hat yöneticileriyle paylaşır, onlarla birlikte çalışır",
+        "Yasalara uyum, tedarik ve ücret programları gibi işleri yürütür"
+      ],
+      "correct": 3,
+      "explanation": "Sırasıyla A değişim ajanı, B yenilikçilik, C stratejik, E operasyonel rolü anlatır.",
+      "source": "Ünite 1 sonu, soru 9 · Konu: s. 18"
+    },
+    {
+      "id": 10,
+      "question": "Hangisi insan kaynakları biriminin rolleri arasında <strong>sayılmaz</strong>?",
+      "options": [
+        "İş ortağı rolü",
+        "Stratejik rol",
+        "Yönetsel rol",
+        "İşgören savunuculuğu rolü",
+        "Sendikal rol"
+      ],
+      "correct": 4,
+      "explanation": "Birim çalışanı savunur ama sendika görevi üstlenmez. Dört temel rol: yönetsel, operasyonel, stratejik ve işgören savunuculuğu.",
+      "source": "Ünite 1 sonu, soru 10 · Konu: s. 20–21"
+    }
+  ]
+}

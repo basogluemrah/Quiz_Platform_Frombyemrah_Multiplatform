@@ -1,0 +1,56 @@
+{
+  "courseId": "ik_unite_1_8",
+  "courseName": "insan kaynakları 1. dönem vize",
+  "specialModes": [
+    {
+      "id": "mixed",
+      "name": "🎲 Karışık Quiz",
+      "icon": "🎲",
+      "description": "Bütün bölümlerden rastgele 20 soru"
+    },
+    {
+      "id": "all",
+      "name": "📚 Tüm Sorular (130)",
+      "icon": "📚",
+      "description": "80 ünite sonu sorusu ve 50 ekstra soru"
+    }
+  ],
+  "units": [
+    {
+      "id": 1,
+      "name": "İnsan kaynakları yönetimine giriş · s. 4–28"
+    },
+    {
+      "id": 2,
+      "name": "İnsan kaynakları yönetimi ve çevre · s. 29–57"
+    },
+    {
+      "id": 3,
+      "name": "İş analizi ve iş tasarımı · s. 58–79"
+    },
+    {
+      "id": 4,
+      "name": "İnsan kaynakları planlaması · s. 80–99"
+    },
+    {
+      "id": 5,
+      "name": "İşgören seçimi · s. 100–118"
+    },
+    {
+      "id": 6,
+      "name": "Eğitim ve geliştirme · s. 119–139"
+    },
+    {
+      "id": 7,
+      "name": "Kariyer geliştirme · s. 140–161"
+    },
+    {
+      "id": 8,
+      "name": "İş değerleme ve ücret yönetimi · s. 162–184"
+    },
+    {
+      "id": 9,
+      "name": "50 Ekstra Soru · Ünite 1–8"
+    }
+  ]
+}

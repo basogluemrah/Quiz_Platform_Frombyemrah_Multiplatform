@@ -1,0 +1,146 @@
+{
+  "unitId": 5,
+  "unitName": "İşgören seçimi · s. 100–118",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Başarılı bir seçim sürecinde hangisi <strong>bulunmamalıdır</strong>?",
+      "options": [
+        "Tutarlılık",
+        "İşle ilgili olma",
+        "Adayın yalnız teknik bilgisine odaklanma",
+        "Performansla bağlantı",
+        "Yasalara uygunluk"
+      ],
+      "correct": 2,
+      "explanation": "Teknik eksik eğitimle kapanır ama değer ve tutum uyumsuzluğunu gidermek çok zordur. Bu yüzden ikisine de bakılır.",
+      "source": "Ünite 5 sonu, soru 1 · Konu: s. 102–103"
+    },
+    {
+      "id": 2,
+      "question": "Hangisi seçme ve yerleştirmenin amaçlarından biri <strong>değildir</strong>?",
+      "options": [
+        "Örgütsel etkinlik ve verimliliği artırmak",
+        "Ödenen ücretin karşılığını garanti altına almak",
+        "Adayı çalışabileceği uygun bir işe yerleştirmek",
+        "Adil davranarak ayrımcılığı önlemek",
+        "Adayı değerlerine bakmadan, yalnız teknik bilgisine uyan işle eşleştirmek"
+      ],
+      "correct": 4,
+      "explanation": "Amaç, adayı hem <strong>değerlerine</strong> hem <strong>özelliklerine</strong> uygun işle eşleştirmektir.",
+      "source": "Ünite 5 sonu, soru 2 · Konu: s. 104"
+    },
+    {
+      "id": 3,
+      "question": "Örgütün yetkilisi ile adayların kısa bir konuşmayla özet bilgi alışverişi yaptığı aşama hangisidir?",
+      "options": [
+        "Ön görüşme",
+        "İş görüşmesi",
+        "Başvuruların kabulü",
+        "Öz geçmişin araştırılması",
+        "İşe yerleştirme"
+      ],
+      "correct": 0,
+      "explanation": "Ön görüşme kısadır ve elemeye yöneliktir. İş görüşmesi uzun, ayrıntılı ve seçmeye yöneliktir.",
+      "source": "Ünite 5 sonu, soru 3 · Konu: s. 105"
+    },
+    {
+      "id": 4,
+      "question": "Psikoteknik ölçme ve değerlendirmede hangisi <strong>yanlış</strong> olur?",
+      "options": [
+        "Heyecanlı adayları rahatlatmak",
+        "Verileri objektif ölçütlerle değerlendirmek",
+        "İK birimi yetersizse uzman kuruluştan yardım almak",
+        "Uygulamayı başlı başına amaç olarak görmek",
+        "Adayları adil koşullarda değerlendirmek"
+      ],
+      "correct": 3,
+      "explanation": "Psikoteknik uygulama amaç değil, <strong>araçtır</strong>.",
+      "source": "Ünite 5 sonu, soru 4 · Konu: s. 107"
+    },
+    {
+      "id": 5,
+      "question": "Bireyin hem zihinsel hem bedensel özelliklerini ölçen test türü hangisidir?",
+      "options": [
+        "Bilgi testleri",
+        "Yetenek testleri",
+        "İlgi testleri",
+        "Algı testleri",
+        "Kişilik testleri"
+      ],
+      "correct": 1,
+      "explanation": "Bedensel özellikler aletlerle, zihinsel özellikler kâğıt kalem testleriyle ölçülür.",
+      "source": "Ünite 5 sonu, soru 5 · Konu: s. 108"
+    },
+    {
+      "id": 6,
+      "question": "Aday çoksa ve görüşmeyi bir komisyon yapıyorsa, karar vermeyi kolaylaştırmak için hangi belge doldurulur?",
+      "options": [
+        "Başvuru formu",
+        "Öz geçmiş belgesi",
+        "İş görüşmesi değerlendirme formu",
+        "İş tanımı belgesi",
+        "İş şartnamesi"
+      ],
+      "correct": 2,
+      "explanation": "Form, adayların aynı ölçütlerle karşılaştırılmasını sağlar. Başvuru formunu ise aday doldurur.",
+      "source": "Ünite 5 sonu, soru 6 · Konu: s. 110"
+    },
+    {
+      "id": 7,
+      "question": "Görüşmecinin önceden hazırlık yapmadan açık uçlu sorular sorduğu görüşme türü hangisidir?",
+      "options": [
+        "Baskılı görüşme",
+        "Kurul görüşmesi",
+        "Dolaylı görüşme",
+        "Grup görüşmesi",
+        "Kalıplı görüşme"
+      ],
+      "correct": 2,
+      "explanation": "Dolaylı görüşmede aday daha özgür cevap verir. Kalıplı görüşmede sorular önceden bellidir.",
+      "source": "Ünite 5 sonu, soru 7 · Konu: s. 111"
+    },
+    {
+      "id": 8,
+      "question": "Değerlendirme merkezi hakkında hangisi <strong>yanlıştır</strong>?",
+      "options": [
+        "Özellikle yönetsel ve üst düzey işler için kullanılır",
+        "Örnek olay ve grup çalışması gibi etkinlikler içerir",
+        "İş yerinin içinde uygun bir ortamda yapılır",
+        "Performansı eğitimli denetmenler ya da yöneticiler değerlendirir",
+        "Kişilik, yeterlilik ve performansla ilgili sorulara bakılır"
+      ],
+      "correct": 2,
+      "explanation": "Değerlendirme merkezi iş yeri <strong>dışında</strong>, 1–3 gün sürer ve 6–10 adayla yapılır.",
+      "source": "Ünite 5 sonu, soru 8 · Konu: s. 111–112"
+    },
+    {
+      "id": 9,
+      "question": "Hangisi seçme ve yerleştirme aşamalarından biri <strong>değildir</strong>?",
+      "options": [
+        "İş ilanı",
+        "Ön görüşme",
+        "Başvuruların kabulü",
+        "İş görüşmesi",
+        "Referansların kontrolü"
+      ],
+      "correct": 0,
+      "explanation": "İlan, aday havuzu oluşturan <strong>tedarik</strong> sürecine aittir. Seçme başvuruların kabulüyle başlar.",
+      "source": "Ünite 5 sonu, soru 9 · Konu: s. 104–105"
+    },
+    {
+      "id": 10,
+      "question": "Adayın iş deneyimi ve eğitimi hakkındaki bilgileri doğrulamak ve gerekirse ayrıntı öğrenmek hangi aşamada yapılır?",
+      "options": [
+        "Ön görüşme",
+        "İş görüşmesi",
+        "Başvuruların kabulü",
+        "Geçmişin incelenmesi ve referans kontrolü",
+        "İşe yerleştirme"
+      ],
+      "correct": 3,
+      "explanation": "Bu aşamanın ikinci amacı, bazı görevler için adayın sakıncalı bir durumu olup olmadığını anlamaktır.",
+      "source": "Ünite 5 sonu, soru 10 · Konu: s. 112"
+    }
+  ]
+}

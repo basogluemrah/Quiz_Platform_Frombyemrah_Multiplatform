@@ -34,6 +34,26 @@ assert all('Özgün ek soru' in q['source'] for q in hr_banks[3])
 assert sum('Özgün ek soru' in q['source'] for bank in hr_banks for q in bank) == 50
 assert all(len(set(q['options'])) == 4 for bank in hr_banks for q in bank)
 
+term_base = root / 'ik_unite_1_8'
+assert any(course['id'] == 'ik_unite_1_8' for course in courses)
+term_units = json.loads((term_base / 'units.json').read_text(encoding='utf-8'))['units']
+assert [unit['id'] for unit in term_units] == list(range(1, 10))
+term_banks = []
+for unit in term_units:
+    data = json.loads((term_base / f"unit{unit['id']}.json").read_text(encoding='utf-8'))
+    assert (data['unitId'], data['unitName']) == (unit['id'], unit['name'])
+    term_banks.append(data['questions'])
+assert [len(bank) for bank in term_banks] == [10] * 8 + [50]
+assert [''.join('ABCDE'[q['correct']] for q in bank) for bank in term_banks[:8]] == [  # Answer keys in the book.
+    'DCAECBBDDE', 'ECAACACACE', 'DDDADCDCCC', 'ADABBAABAE',
+    'CEADBCCCAD', 'ADDADBEABD', 'BCDCDABDBA', 'DDBEAABDDC']
+term_questions = [q for bank in term_banks for q in bank]
+assert len({q['question'] for q in term_questions}) == 130
+assert all(len(set(q['options'])) == 5 and q['explanation'] and q['source'] for q in term_questions)
+assert all(q['source'].startswith('Ekstra soru') == (bank is term_banks[8]) for bank in term_banks for q in bank)
+assert all(sum(q['correct'] == letter for q in term_banks[8]) == 10 for letter in range(5))
+print('İK 1. dönem vize: 8 units, 80 end-of-unit + 50 extra questions')
+
 classics = json.loads((root / 'mesut_nlp_vize/classics.json').read_text(encoding='utf-8'))
 assert len(classics['sections']) == 6
 assert all('Kısa cevap:' in section['content'] for section in classics['sections'])

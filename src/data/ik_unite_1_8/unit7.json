@@ -1,0 +1,146 @@
+{
+  "unitId": 7,
+  "unitName": "Kariyer geliştirme · s. 140–161",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Kişinin örgütte ulaştığı her mevkinin bir öncekinden daha yüksek olduğu kariyer kalıbı hangisidir?",
+      "options": [
+        "Kararlı kariyer kalıbı",
+        "Doğrusal kariyer kalıbı",
+        "Spiral kariyer kalıbı",
+        "Geçiş tipi kariyer kalıbı",
+        "Yatay kariyer kalıbı"
+      ],
+      "correct": 1,
+      "explanation": "Doğrusal kalıpta kişi aynı örgütte ya da başka örgütte sürekli yükselir.",
+      "source": "Ünite 7 sonu, soru 1 · Konu: s. 144"
+    },
+    {
+      "id": 2,
+      "question": "Kişiden harekete geçmesinin beklendiği; başarı, saygınlık ve bağımsızlık için çalıştığı kariyer evresi hangisidir?",
+      "options": [
+        "Keşfetme-arama",
+        "Kurma",
+        "Kariyer ortası",
+        "Azalma",
+        "Kariyer sonu"
+      ],
+      "correct": 2,
+      "explanation": "Kariyer ortası 36–50 yaş arasıdır. Kişi işini öğrenmiştir ve öğrendiğini uygular.",
+      "source": "Ünite 7 sonu, soru 2 · Konu: s. 143"
+    },
+    {
+      "id": 3,
+      "question": "Bireyin iş ve kariyeriyle ilgili davranışlarını hangi kavram ifade eder?",
+      "options": [
+        "Kariyer patikası",
+        "Kariyer yolu",
+        "Kariyer geliştirme",
+        "Kariyer kalıpları",
+        "Kariyer yönetimi"
+      ],
+      "correct": 3,
+      "explanation": "Dört kalıp vardır: kararlı, doğrusal, spiral ve geçiş tipi.",
+      "source": "Ünite 7 sonu, soru 3 · Konu: s. 144"
+    },
+    {
+      "id": 4,
+      "question": "Dışa kapalı olan ve çalışana en alttan en üst kademeye kadar yükselme şansı veren kariyer yönetim modeli hangisidir?",
+      "options": [
+        "Kale modeli",
+        "Kulüp modeli",
+        "Akademik model",
+        "Futbol takımı modeli",
+        "Kültürel model"
+      ],
+      "correct": 2,
+      "explanation": "Kulüp modeli de dışa kapalıdır ama orada kıdem ve şirkette geçen süre esastır.",
+      "source": "Ünite 7 sonu, soru 4 · Konu: s. 147"
+    },
+    {
+      "id": 5,
+      "question": "Hangi kariyer geliştirme aracını birey <strong>kendi kendine</strong> uygular?",
+      "options": [
+        "Kariyer rehberleri",
+        "İş zenginleştirme",
+        "Yetenek yönetimi",
+        "Alıştırma kitapları",
+        "Eğitim ve geliştirme programları"
+      ],
+      "correct": 3,
+      "explanation": "İşletmeler bu kitapları kendi ihtiyaçlarına göre hazırlar.",
+      "source": "Ünite 7 sonu, soru 5 · Konu: s. 150"
+    },
+    {
+      "id": 6,
+      "question": "Kariyer geliştirmeyi başlatan, çalışanın kendini değerlendirmesine yardım eden, eğitim ve danışmanlık veren <strong>örgüt içi kuruluş</strong> hangisidir?",
+      "options": [
+        "Kariyer merkezleri",
+        "Kariyer atölyeleri",
+        "Kariyer şubeleri",
+        "Kariyer departmanları",
+        "Kariyer bölümleri"
+      ],
+      "correct": 0,
+      "explanation": "Atölyede ise bireyler diğer çalışanlardan bilgi alarak kendi planlarını değerlendirir.",
+      "source": "Ünite 7 sonu, soru 6 · Konu: s. 150"
+    },
+    {
+      "id": 7,
+      "question": "Bir grubu belli bir hedefe, süre kısıtı olmadan özel ders, konferans ve seminerle hazırlama tekniği hangisidir?",
+      "options": [
+        "Kariyer danışmanlığı",
+        "Koçluk",
+        "Kariyer haritaları",
+        "Kariyer atölyeleri",
+        "Kariyer merkezleri"
+      ],
+      "correct": 1,
+      "explanation": "İşinde etkin, yetkili ve bilgili biri koçluk yapabilir. Koç dışarıdan da gelebilir.",
+      "source": "Ünite 7 sonu, soru 7 · Konu: s. 151"
+    },
+    {
+      "id": 8,
+      "question": "Kadınların üst yönetime yükselmesini önleyen görünmez engele ne ad verilir?",
+      "options": [
+        "Mobbing sendromu",
+        "Tükenmişlik sendromu",
+        "Şeffaf taban sendromu",
+        "Cam tavan sendromu",
+        "Ayrımcılık sendromu"
+      ],
+      "correct": 3,
+      "explanation": "Kitaptaki araştırmada kadınların yönetimdeki oranı %33, üst düzeydeki oranı yalnız %6'dır.",
+      "source": "Ünite 7 sonu, soru 8 · Konu: s. 153"
+    },
+    {
+      "id": 9,
+      "question": "Terfi ya da zam almak için üst yöneticiye sürekli iltifat etmek ve hiç itiraz etmemek hangi davranıştır?",
+      "options": [
+        "Akraba kayırma",
+        "Dalkavukluk",
+        "Mentörlük",
+        "İzlenim yönetimi",
+        "Nepotizm"
+      ],
+      "correct": 1,
+      "explanation": "İzlenim yönetimi daha geneldir: başkalarında bırakılan izlenimi etkileme çabasıdır.",
+      "source": "Ünite 7 sonu, soru 9 · Konu: s. 149"
+    },
+    {
+      "id": 10,
+      "question": "Kişinin asıl işinin yanında çeşitli nedenlerle başka işlerde de çalışması hangi kavramla anlatılır?",
+      "options": [
+        "Ay ışığı sorunu",
+        "Çift kariyerlilik sorunu",
+        "Kariyer sonu sorunu",
+        "Engellenme sorunu",
+        "Kariyer düzleşmesi sorunu"
+      ],
+      "correct": 0,
+      "explanation": "Gece taksicilik yapan öğretmen buna örnektir. Çift kariyerlilikte ise iki iş de uzmanlık ve statü gerektirir.",
+      "source": "Ünite 7 sonu, soru 10 · Konu: s. 154"
+    }
+  ]
+}

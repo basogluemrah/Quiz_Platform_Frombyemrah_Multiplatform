@@ -1,0 +1,146 @@
+{
+  "unitId": 3,
+  "unitName": "İş analizi ve iş tasarımı · s. 58–79",
+  "questions": [
+    {
+      "id": 1,
+      "question": "İş analizi için hangisi <strong>söylenemez</strong>?",
+      "options": [
+        "Bir işin görev ve sorumluluklarını inceler",
+        "İşin gereklerini belirler, işin şu anki durumuna bakar",
+        "İşi yapmak için gereken hazırlığı dikkate alır",
+        "Her zaman geçmişteki ihtiyaçlardan doğan rutin bir görevdir",
+        "İş tanımı ondan sonra yapılır"
+      ],
+      "correct": 3,
+      "explanation": "İş analizi rutin bir geçmiş kaydı değildir. Değişim oldukça yapılır, stratejik iş analizi geleceğe de bakar.",
+      "source": "Ünite 3 sonu, soru 1 · Konu: s. 60–67"
+    },
+    {
+      "id": 2,
+      "question": "Hangisi iş analizi yapma nedenleri arasında <strong>yoktur</strong>?",
+      "options": [
+        "Bir iş için gerekli yeterliliği belirlemek",
+        "Eğitim ihtiyacını belirlemek",
+        "Geliştirme ihtiyacını belirlemek",
+        "Yönetim Kurulu'nun verimlilik kapasitesini belirlemek",
+        "İşteki risk ve tehlikeleri belirlemek"
+      ],
+      "correct": 3,
+      "explanation": "İş analizi işi inceler, Yönetim Kurulu'nun verimliliğini ölçmez.",
+      "source": "Ünite 3 sonu, soru 2 · Konu: s. 61–63"
+    },
+    {
+      "id": 3,
+      "question": "İş analizinden çıkan bilgiler hangisinde <strong>kullanılmaz</strong>?",
+      "options": [
+        "İşe alma ve seçim",
+        "Ücret sisteminin geliştirilmesi",
+        "İnsan kaynakları planlaması",
+        "Mola ve yemek planlaması",
+        "Performans değerlendirmesi"
+      ],
+      "correct": 3,
+      "explanation": "Kullanım alanları seçim, ücret, planlama, kariyer ve eğitim, performans, risk yönetimi ve iş tasarımıdır.",
+      "source": "Ünite 3 sonu, soru 3 · Konu: s. 62–63"
+    },
+    {
+      "id": 4,
+      "question": "İş analizinde toplanan bilgilerden \"fiziksel iş koşulları\" hangi gruba girer?",
+      "options": [
+        "İş içeriği",
+        "İş performansları",
+        "İş faaliyetleri",
+        "İşgörenle bağlantılı faaliyetler",
+        "İşgören nitelikleri"
+      ],
+      "correct": 0,
+      "explanation": "İş içeriği grubunda iş programları, teşvikler, fiziksel koşullar ve sosyal içerik bulunur.",
+      "source": "Ünite 3 sonu, soru 4 · Konu: s. 64"
+    },
+    {
+      "id": 5,
+      "question": "İş analizi hangi yöntemle yapılır?",
+      "options": [
+        "Kamuoyu yoklaması",
+        "Müşteri tatmini araştırması",
+        "Pazar verisi analizi",
+        "Gözlem ve görüşme",
+        "Sektör analizi"
+      ],
+      "correct": 3,
+      "explanation": "Başlıca veri toplama yöntemleri anket, gözlem, görüşme, işgören kayıtları ve bunların karmasıdır.",
+      "source": "Ünite 3 sonu, soru 5 · Konu: s. 65–66"
+    },
+    {
+      "id": 6,
+      "question": "Bir iş tanımında hangisi bulunmalıdır?",
+      "options": [
+        "Çalışanın evden işe gidiş süresi",
+        "Benzer işlere ödenen ücretlerin karşılaştırması",
+        "İşin sorumlulukları, görevleri ve işlevleri",
+        "Yöneticinin personel hakkındaki değerlendirmesi",
+        "Çalışanın iş dışındaki ihtiyaçları"
+      ],
+      "correct": 2,
+      "explanation": "İş tanımı yapılan işi, nasıl, nerede ve ne zaman yapıldığını açıklayan yazılı ifadedir.",
+      "source": "Ünite 3 sonu, soru 6 · Konu: s. 69"
+    },
+    {
+      "id": 7,
+      "question": "Çalışanın belirli görevleriyle ilgisi olmayan performans yönlerine ne ad verilir?",
+      "options": [
+        "İşlevsel performans",
+        "İnsan kaynağı performansı",
+        "İş performansı",
+        "Bağlamsal performans",
+        "Görev performansı"
+      ],
+      "correct": 3,
+      "explanation": "Başkalarına yardım etmek veya uyuşmazlığı azaltmak buna örnektir. Bunlar sosyal çevreye katkı sağlar.",
+      "source": "Ünite 3 sonu, soru 7 · Konu: s. 68"
+    },
+    {
+      "id": 8,
+      "question": "I. İş analizi bireye, iş tanımı işe yöneliktir.<br>II. İş analizi daha geniştir, iş tanımı özet bilgi verir.<br>III. İş analizi kurum için, iş tanımı çalışanlar için hazırlanır.<br>Bu ifadelerden hangileri doğrudur?",
+      "options": [
+        "I ve II",
+        "I ve III",
+        "II ve III",
+        "Yalnız I",
+        "I, II ve III"
+      ],
+      "correct": 2,
+      "explanation": "I. ifade ters yazılmıştır: iş analizi <strong>işe</strong>, iş tanımı <strong>bireye</strong> yöneliktir.",
+      "source": "Ünite 3 sonu, soru 8 · Konu: s. 69"
+    },
+    {
+      "id": 9,
+      "question": "İş yapılırken harcanan zihinsel ve fiziksel çabayı azaltıp üretkenliği artırmayı amaçlayan iş tasarım tekniği hangisidir?",
+      "options": [
+        "İş zenginleştirme",
+        "İş genişletme",
+        "İş basitleştirme",
+        "İş rotasyonu",
+        "İş bölme"
+      ],
+      "correct": 2,
+      "explanation": "Karmaşık iş kolay görevlere bölünür. Riski, tekdüzelik yüzünden can sıkıntısı ve devamsızlıktır.",
+      "source": "Ünite 3 sonu, soru 9 · Konu: s. 71"
+    },
+    {
+      "id": 10,
+      "question": "Hangisi iş rotasyonunun bir avantajı <strong>değildir</strong>?",
+      "options": [
+        "İşin monotonluğunu azaltması",
+        "Kişinin bilgi ve becerisini genişletmesi",
+        "İşin homojenliğini azaltması",
+        "Kişinin merakını gidermesine yardım etmesi",
+        "Daha geniş deneyim sağlaması"
+      ],
+      "correct": 2,
+      "explanation": "Homojenliğin azalması tabloda <strong>dezavantaj</strong> olarak geçer.",
+      "source": "Ünite 3 sonu, soru 10 · Konu: s. 72"
+    }
+  ]
+}

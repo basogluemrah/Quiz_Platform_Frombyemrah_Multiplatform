@@ -1,0 +1,146 @@
+{
+  "unitId": 2,
+  "unitName": "İnsan kaynakları yönetimi ve çevre · s. 29–57",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Çevre ile işletme arasındaki sistemde <strong>çıktı</strong> hangisidir?",
+      "options": [
+        "Doğal kaynaklar",
+        "Sermaye",
+        "Emek",
+        "Fiziksel dönüşüm",
+        "Mal ve hizmetler"
+      ],
+      "correct": 4,
+      "explanation": "Doğal kaynak, sermaye ve emek girdidir. Fiziksel dönüşümden geçince mal ve hizmet olarak çevreye sunulur.",
+      "source": "Ünite 2 sonu, soru 1 · Konu: s. 31"
+    },
+    {
+      "id": 2,
+      "question": "Hangisi örgütü etkileyen bir dış çevre faktörü <strong>değildir</strong>?",
+      "options": [
+        "Yasal sistem",
+        "Ulusal kültür",
+        "İşgörenler",
+        "Hissedarlar",
+        "Politik ekonomik sistem"
+      ],
+      "correct": 2,
+      "explanation": "İşgörenler iç çevrededir. Hissedarlar ise profesyonel yönetimin dışında kaldığı için dış çevre sayılır.",
+      "source": "Ünite 2 sonu, soru 2 · Konu: s. 30"
+    },
+    {
+      "id": 3,
+      "question": "Hangisi bugünkü iş örgütlerinin çevresini <strong>anlatmaz</strong>?",
+      "options": [
+        "Küçük girişimci sayısının az olması",
+        "Yoğun rekabet",
+        "Hızlı teknolojik gelişme",
+        "Müşterinin düşük fiyata yüksek kalite istemesi",
+        "Değerlerin sürekli değişmesi"
+      ],
+      "correct": 0,
+      "explanation": "Kitaba göre pazarda <strong>çok sayıda</strong> küçük girişimci vardır ve yeni firmalar da pazara girer.",
+      "source": "Ünite 2 sonu, soru 3 · Konu: s. 33"
+    },
+    {
+      "id": 4,
+      "question": "İK yöneticisinin çevreye karşı nasıl olması gerektiğini en iyi hangi kavram anlatır?",
+      "options": [
+        "Proaktif",
+        "Reaktif",
+        "Belirsizlikten kaçınan",
+        "Riskten kaçınan",
+        "Temkinli"
+      ],
+      "correct": 0,
+      "explanation": "Proaktif olmak, çevredeki olası değişimi önceden görüp ona göre davranmaktır.",
+      "source": "Ünite 2 sonu, soru 4 · Konu: s. 33"
+    },
+    {
+      "id": 5,
+      "question": "Güç mesafesinin fazla olduğu bir ülkede insanlar arasındaki güç eşitsizliği için ne söylenir?",
+      "options": [
+        "Yoktur",
+        "Düşüktür",
+        "Yüksektir",
+        "Ölçülmemiştir",
+        "Fark edilmez"
+      ],
+      "correct": 2,
+      "explanation": "Bu kültürlerde güç az sayıda kişidedir ve üste kayıtsız şartsız itaat beklenir.",
+      "source": "Ünite 2 sonu, soru 5 · Konu: s. 35"
+    },
+    {
+      "id": 6,
+      "question": "Çalışana en çok kişisel özgürlük ve otonomi tanıyan kültür hangisidir?",
+      "options": [
+        "Bireyci",
+        "Toplumcu",
+        "Eril",
+        "Güç mesafesi yüksek",
+        "Kısa zaman yönelimli"
+      ],
+      "correct": 0,
+      "explanation": "Bireyci toplumlarda yenilik için bu özgürlüğün gerekli olduğuna inanılır.",
+      "source": "Ünite 2 sonu, soru 6 · Konu: s. 36"
+    },
+    {
+      "id": 7,
+      "question": "Bireyci ve toplumcu kültürler arasındaki fark en açık hangi İK uygulamasında görülür?",
+      "options": [
+        "İşe yerleştirme",
+        "Eğitim",
+        "Performans yönetimi",
+        "İş analizi",
+        "İş tasarımı"
+      ],
+      "correct": 2,
+      "explanation": "Bireyci kültür bireysel başarıyı, toplumcu kültür takım ve grup başarısını değerlendirir.",
+      "source": "Ünite 2 sonu, soru 7 · Konu: s. 36"
+    },
+    {
+      "id": 8,
+      "question": "Klasik anlamda işsizlik ne zaman ortaya çıkar?",
+      "options": [
+        "Emek arzı emek talebini aştığında",
+        "Emek arzı emek talebinin altında kaldığında",
+        "Faizler artırıldığında",
+        "Döviz dalgalandığında",
+        "Emek arzı ile talebi birbirine denk olduğunda"
+      ],
+      "correct": 0,
+      "explanation": "Çalışmak isteyenlerin sayısı işverenlerin aradığından fazlaysa işsizlik doğar.",
+      "source": "Ünite 2 sonu, soru 8 · Konu: s. 40"
+    },
+    {
+      "id": 9,
+      "question": "Bir örgütün ne olduğunu ve ne yapmak istediğini hangi kavram ortaya koyar?",
+      "options": [
+        "Strateji",
+        "Amaç",
+        "Misyon",
+        "Hedef",
+        "Plan"
+      ],
+      "correct": 2,
+      "explanation": "Misyon örgütün var olma nedenidir. Amaç, belirli sürede ulaşılmak istenen sonuçtur; hedef de amacın özel ifadesidir.",
+      "source": "Ünite 2 sonu, soru 9 · Konu: s. 46"
+    },
+    {
+      "id": 10,
+      "question": "Görev ve sorumlulukların kişiler ve departmanlar arasında nasıl dağıldığını gösteren, önceden planlanmış çerçeve hangisidir?",
+      "options": [
+        "Örgüt kültürü",
+        "Örgüt iklimi",
+        "Örgüt politikası",
+        "Amaç ve hedefler",
+        "Örgüt yapısı"
+      ],
+      "correct": 4,
+      "explanation": "Örgüt yapısı iş ile iş, iş ile insan ve insan ile insan arasındaki planlı ilişkilerin iskeletidir.",
+      "source": "Ünite 2 sonu, soru 10 · Konu: s. 49"
+    }
+  ]
+}

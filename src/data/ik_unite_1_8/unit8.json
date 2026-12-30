@@ -1,0 +1,146 @@
+{
+  "unitId": 8,
+  "unitName": "İş değerleme ve ücret yönetimi · s. 162–184",
+  "questions": [
+    {
+      "id": 1,
+      "question": "İş değerlemenin en iyi tanımı hangisidir?",
+      "options": [
+        "İşin ne kadar başarılı yapıldığını belirlemek",
+        "İşin tehlike düzeyini belirlemek",
+        "İşin ücretini belirlemek",
+        "İşlerin birbirine göre değerini belirlemek",
+        "Kişileri iş başarısı açısından karşılaştırmak"
+      ],
+      "correct": 3,
+      "explanation": "Çalışanın değil <strong>işin</strong> değeri belirlenir. Ücret bu değere dayanarak sonradan saptanır.",
+      "source": "Ünite 8 sonu, soru 1 · Konu: s. 169"
+    },
+    {
+      "id": 2,
+      "question": "İş değerleme hangi amaçla yapılır?",
+      "options": [
+        "İş tanımı ve iş gereklerini hazırlamak",
+        "Çalışanların eğitim ihtiyacını belirlemek",
+        "Çalışanların başarı düzeyini belirlemek",
+        "İşlerin göreceli önemine uygun ücret vermek",
+        "Çalışma koşullarını daha güvenli yapmak"
+      ],
+      "correct": 3,
+      "explanation": "Eşit işe eşit ücret anlayışıyla ücretler arasındaki dengesizlik giderilir.",
+      "source": "Ünite 8 sonu, soru 2 · Konu: s. 169"
+    },
+    {
+      "id": 3,
+      "question": "İş değerlemeye başlamadan önce ne yapılmış olmalıdır?",
+      "options": [
+        "Piyasa ücret araştırması",
+        "İş analizi ve iş tanımları",
+        "Performans değerlendirmesi",
+        "İş sıralaması",
+        "İnsan kaynakları planlaması"
+      ],
+      "correct": 1,
+      "explanation": "İşin içeriği bilinmeden değeri belirlenemez. Piyasa araştırması değerlemeden sonra yapılır.",
+      "source": "Ünite 8 sonu, soru 3 · Konu: s. 169"
+    },
+    {
+      "id": 4,
+      "question": "Hangi şıktaki yöntemlerin ikisi de <strong>nicel</strong> iş değerleme yöntemidir?",
+      "options": [
+        "Sıralama ve sınıflandırma",
+        "Sıralama ve puanlama",
+        "Sınıflandırma ve faktör karşılaştırma",
+        "Sıralama ve faktör karşılaştırma",
+        "Puanlama ve faktör karşılaştırma"
+      ],
+      "correct": 4,
+      "explanation": "Sıralama ve sınıflandırma nitel yöntemlerdir; işi bir bütün olarak ele alırlar.",
+      "source": "Ünite 8 sonu, soru 4 · Konu: s. 170"
+    },
+    {
+      "id": 5,
+      "question": "Faktör karşılaştırma yönteminde iş gereklerini hangi faktör temsil eder?",
+      "options": [
+        "Bilgi-beceri",
+        "Sorumluluk",
+        "Çaba",
+        "Çalışma koşulları",
+        "Ücret"
+      ],
+      "correct": 0,
+      "explanation": "Bilgi-beceri, işi yapabilmek için gereken asgari nitelikleri gösterir: öğrenim, tecrübe, yabancı dil gibi.",
+      "source": "Ünite 8 sonu, soru 5 · Konu: s. 172"
+    },
+    {
+      "id": 6,
+      "question": "Bir işe diğer işlere göre ne kadar ücret ödeneceğini gösteren kavram hangisidir?",
+      "options": [
+        "Ücret yapısı",
+        "Ücret haddi",
+        "Ücret sistemi",
+        "Ücret yönetimi",
+        "Ücret düzeyi"
+      ],
+      "correct": 0,
+      "explanation": "Ücret yapısı işletme içindeki işler arası ücret ilişkisini gösterir.",
+      "source": "Ünite 8 sonu, soru 6 · Konu: s. 174"
+    },
+    {
+      "id": 7,
+      "question": "Her işe parayla ifade edilen bir taban fiyat belirlemek ve bunu artırmak için sistemli bir prosedür kurmak, hangisini geliştirmenin amacıdır?",
+      "options": [
+        "Ücret yapısı",
+        "Ücret sistemi",
+        "Ücret geliri",
+        "Ücret haddi",
+        "Ücret yönetimi"
+      ],
+      "correct": 1,
+      "explanation": "Kitabın cevap anahtarı <strong>ücret sistemi</strong> der (s. 168). Dikkat: kitap s. 174'te aynı cümleyi \"ücret yapısı\" için de yazar.",
+      "source": "Ünite 8 sonu, soru 7 · Konu: s. 168"
+    },
+    {
+      "id": 8,
+      "question": "Hangisi ücreti etkileyen <strong>örgütsel</strong> faktörlerden biri değildir?",
+      "options": [
+        "Örgütün yaşı",
+        "Örgütün ölçeği",
+        "Örgütün ücret ödeyebilme gücü",
+        "Örgütün bulunduğu konum",
+        "Ücretlere ayrılan bütçe"
+      ],
+      "correct": 3,
+      "explanation": "Örgütsel faktörler: ölçek, yaş, bütçe, ödeyebilme gücü ve ücret stratejileri.",
+      "source": "Ünite 8 sonu, soru 8 · Konu: s. 168"
+    },
+    {
+      "id": 9,
+      "question": "Hangisi ücret politikasının etkinlik ölçütlerinden biri <strong>değildir</strong>?",
+      "options": [
+        "Yeterlilik",
+        "Eşitlik",
+        "Teşvik edicilik",
+        "Asgarilik",
+        "Güven vericilik"
+      ],
+      "correct": 3,
+      "explanation": "Yedi ölçüt: yeterlilik, eşitlik, dengelilik, maliyet etkisi, güven vericilik, teşvik edicilik ve işgörenin benimsemesi.",
+      "source": "Ünite 8 sonu, soru 9 · Konu: s. 166"
+    },
+    {
+      "id": 10,
+      "question": "Ödeme, faydalar ve diğer ödüllerin birlikte makul bir paket oluşturması hangi ölçüttür?",
+      "options": [
+        "Eşitlik",
+        "Maliyet etkisi",
+        "Dengelilik",
+        "Yeterlilik",
+        "İşgörenin benimsemesi"
+      ],
+      "correct": 2,
+      "explanation": "Eşitlik, kazancın yetenek, eğitim ve çabayla orantılı olmasıdır. Yeterlilik ise asgari ücret düzeyine bakar.",
+      "source": "Ünite 8 sonu, soru 10 · Konu: s. 166"
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "unitId": 4,
+  "unitName": "İnsan kaynakları planlaması · s. 80–99",
+  "questions": [
+    {
+      "id": 1,
+      "question": "İnsan kaynakları planlamasında ilk aşama hangisidir?",
+      "options": [
+        "İKY ile stratejik planlamanın etkileşimi",
+        "Çevre analizi",
+        "İnsan kaynağı ihtiyacını öngörme",
+        "Mevcut işgören arzının analizi",
+        "Gelecekteki işgören arzının analizi"
+      ],
+      "correct": 0,
+      "explanation": "Önce stratejik plan ile İKY buluşur. Ardından ihtiyaç öngörülür, sonra mevcut arz analiz edilir.",
+      "source": "Ünite 4 sonu, soru 1 · Konu: s. 83"
+    },
+    {
+      "id": 2,
+      "question": "Yönetimin doğru yerde, doğru zamanda, doğru sayı ve nitelikte insana sahip olmaya çalışması hangi kavramdır?",
+      "options": [
+        "İnsan kaynağı öngörüsü",
+        "İnsan kaynakları yönetimi",
+        "İnsan kaynakları sistemi",
+        "İnsan kaynakları planlaması",
+        "İnsan kaynakları örgütlemesi"
+      ],
+      "correct": 3,
+      "explanation": "Dört \"doğru\" (yer, zaman, sayı, nitelik) insan kaynakları planlamasının tanımıdır.",
+      "source": "Ünite 4 sonu, soru 2 · Konu: s. 85"
+    },
+    {
+      "id": 3,
+      "question": "İşletmenin amaçları için gereken işi <strong>fiilen</strong> yapan iş gücüne ne denir?",
+      "options": [
+        "Gerçek iş gücü",
+        "Yedek iş gücü",
+        "Ek iş gücü",
+        "Bireysel iş gücü",
+        "Genel iş gücü"
+      ],
+      "correct": 0,
+      "explanation": "Yedek iş gücü devamsızlık, ek iş gücü ise işten ayrılmalar için gerekir.",
+      "source": "Ünite 4 sonu, soru 3 · Konu: s. 93"
+    },
+    {
+      "id": 4,
+      "question": "Belirli zamanda ve kalitede bir çalışanın, birimin ya da örgütün yapması gereken iş miktarı hangi kavramdır?",
+      "options": [
+        "İş gücü",
+        "İş yükü",
+        "İş rolü",
+        "İş sistemi",
+        "İş stratejisi"
+      ],
+      "correct": 1,
+      "explanation": "Toplam iş yükü bireysel iş yüküne bölünürse gerekli işgören sayısı bulunur.",
+      "source": "Ünite 4 sonu, soru 4 · Konu: s. 92"
+    },
+    {
+      "id": 5,
+      "question": "Belirli bir dönemde işletmede çalışanların özelliklerini bir araya toplayan çalışma hangisidir?",
+      "options": [
+        "Beceri envanteri",
+        "İş gücü genel envanteri",
+        "İş yükü analizi",
+        "İş gücü analizi",
+        "İş gücü ihtiyaç analizi"
+      ],
+      "correct": 1,
+      "explanation": "Yaş, cinsiyet, ücret, eğitim ve kıdem gibi sayımları içerir. Beceri envanteri ise kişilerin becerilerini listeler.",
+      "source": "Ünite 4 sonu, soru 5 · Konu: s. 92"
+    },
+    {
+      "id": 6,
+      "question": "Yedek iş gücü ihtiyacı nasıl hesaplanır?",
+      "options": [
+        "Gerçek ihtiyaç × devamsızlık oranı",
+        "Gerçek ihtiyaç × yedek ihtiyaç",
+        "Gerçek ihtiyaç × işgören devir oranı",
+        "Gerçek ihtiyaç × mevcut personel sayısı",
+        "Gerçek ihtiyaç × olması gereken personel sayısı"
+      ],
+      "correct": 0,
+      "explanation": "Yedek ihtiyaç devamsızlıktan doğar. Devir (dönüşüm) oranı ile çarpılırsa <strong>ek</strong> ihtiyaç bulunur.",
+      "source": "Ünite 4 sonu, soru 6 · Konu: s. 93"
+    },
+    {
+      "id": 7,
+      "question": "Birkaç uzmandan gelen tahminlerin tekrar tekrar toplanıp düzeltildiği teknik hangisidir?",
+      "options": [
+        "Delphi tekniği",
+        "Faktör karşılaştırma tekniği",
+        "Nominal grup tekniği",
+        "Regresyon analizi",
+        "Rasyo tekniği"
+      ],
+      "correct": 0,
+      "explanation": "Uzmanlar bir araya gelmeden anket doldurur. Görüş birliği oluşana kadar anket yenilenir.",
+      "source": "Ünite 4 sonu, soru 7 · Konu: s. 88"
+    },
+    {
+      "id": 8,
+      "question": "İstihdam düzeyini geçmiş yıllara bakarak tahmin eden yöntem hangisidir?",
+      "options": [
+        "Simülasyon (benzetim)",
+        "Trend projeksiyonu",
+        "Dağılım alanları analizi",
+        "İş standartları yöntemi",
+        "Regresyon analizi"
+      ],
+      "correct": 1,
+      "explanation": "Geçerli olması için sosyal ve ekonomik ortamın istikrarlı olması gerekir.",
+      "source": "Ünite 4 sonu, soru 8 · Konu: s. 89"
+    },
+    {
+      "id": 9,
+      "question": "Delphi ve nominal grup teknikleri hangi tahmin türünde kullanılır?",
+      "options": [
+        "Uzman tahmini",
+        "Trend projeksiyonu",
+        "Modelleme",
+        "Çoklu tahmin tekniği",
+        "Birim-talep tahmini"
+      ],
+      "correct": 0,
+      "explanation": "İkisi de uzman görüşüne dayanır. Uzman tahmini matematiksel olarak en az gelişmiş yaklaşımdır.",
+      "source": "Ünite 4 sonu, soru 9 · Konu: s. 88–89"
+    },
+    {
+      "id": 10,
+      "question": "Hangisi personel ihtiyacı türlerinden biri <strong>değildir</strong>?",
+      "options": [
+        "Gerçek personel ihtiyacı",
+        "Yedek personel ihtiyacı",
+        "Ek personel ihtiyacı",
+        "Yeni personel ihtiyacı",
+        "Geçici personel ihtiyacı"
+      ],
+      "correct": 4,
+      "explanation": "Kitapta dört tür vardır: gerçek, yedek, ek ve yeni.",
+      "source": "Ünite 4 sonu, soru 10 · Konu: s. 93–94"
+    }
+  ]
+}

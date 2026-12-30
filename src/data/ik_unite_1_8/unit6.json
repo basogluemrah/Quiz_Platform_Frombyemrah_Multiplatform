@@ -1,0 +1,146 @@
+{
+  "unitId": 6,
+  "unitName": "Eğitim ve geliştirme · s. 119–139",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Bireyin davranışlarını değiştirme süreci hangi kavramla adlandırılır?",
+      "options": [
+        "Eğitim",
+        "Tolerans",
+        "Gelişim",
+        "Öğretim",
+        "Tecrübe"
+      ],
+      "correct": 0,
+      "explanation": "Bu, Ertürk'ün (1974) eğitim tanımıdır.",
+      "source": "Ünite 6 sonu, soru 1 · Konu: s. 122"
+    },
+    {
+      "id": 2,
+      "question": "Gerçek hayattaki bir durumu yapay ve risksiz bir ortamda canlandırarak öğreten yöntem hangisidir?",
+      "options": [
+        "Vaka çalışması",
+        "Davranış modelleme",
+        "Grup kurma yöntemleri",
+        "Simülasyon",
+        "Konferans veya tartışma"
+      ],
+      "correct": 3,
+      "explanation": "Simülatörde iş ortamındaki unsurların aynısı bulunmalıdır.",
+      "source": "Ünite 6 sonu, soru 2 · Konu: s. 130"
+    },
+    {
+      "id": 3,
+      "question": "Hangisi <strong>iş başında</strong> eğitim yöntemidir?",
+      "options": [
+        "Seminer",
+        "Simülasyon",
+        "Duyarlılık eğitimi",
+        "Staj yoluyla eğitim",
+        "İşletme oyunları"
+      ],
+      "correct": 3,
+      "explanation": "Staj, çıraklık, iş rotasyonu ve yönetici gözetiminde eğitim iş başındadır. Diğer şıklar iş dışındadır.",
+      "source": "Ünite 6 sonu, soru 3 · Konu: s. 129–130"
+    },
+    {
+      "id": 4,
+      "question": "Yeni başlayan çalışanı işe alıştırma, yönlendirme ve uyumlandırma sürecine ne ad verilir?",
+      "options": [
+        "Oryantasyon",
+        "Tolerasyon",
+        "Asimilasyon",
+        "Manipülasyon",
+        "Adaptasyon"
+      ],
+      "correct": 0,
+      "explanation": "Oryantasyon, eğitim ve geliştirmeden önce uygulanan işe alıştırma programıdır.",
+      "source": "Ünite 6 sonu, soru 4 · Konu: s. 125"
+    },
+    {
+      "id": 5,
+      "question": "Oryantasyon programının başarılı olması için hangisi <strong>yapılmamalıdır</strong>?",
+      "options": [
+        "Eğitimi devam eden bir süreç saymak",
+        "Çalışanın yeni bilgileri ne kadar öğrendiğini ölçmek",
+        "Oryantasyonu işe almanın devamı olarak görmek",
+        "Eğitimi yalnız başarılı personele vermek",
+        "Sonunda başarı belgesi vermek"
+      ],
+      "correct": 3,
+      "explanation": "Oryantasyon, ayrım yapılmadan yeni personelin <strong>tümüne</strong> uygulanır.",
+      "source": "Ünite 6 sonu, soru 5 · Konu: s. 126"
+    },
+    {
+      "id": 6,
+      "question": "I. Eğitim programını geliştirme<br>II. Eğitimi değerlendirme<br>III. Eğitim ihtiyacını belirleme<br>IV. Eğitim yöntemini belirleme<br>Eğitim ve geliştirme süreci hangi sırayla ilerler?",
+      "options": [
+        "I-II-IV-III",
+        "III-I-IV-II",
+        "III-II-I-IV",
+        "I-II-III-IV",
+        "IV-II-III-I"
+      ],
+      "correct": 1,
+      "explanation": "Süreç ihtiyacı belirlemekle başlar, değerlendirmeyle biter.",
+      "source": "Ünite 6 sonu, soru 6 · Konu: s. 127–133"
+    },
+    {
+      "id": 7,
+      "question": "Eğitimin stratejiye uygunluğuna, ayrılan kaynağa ve üst yönetim desteğine bakan analiz hangisidir?",
+      "options": [
+        "Görev analizi",
+        "Kişi analizi",
+        "İş analizi",
+        "Yol analizi",
+        "Organizasyonel analiz"
+      ],
+      "correct": 4,
+      "explanation": "Üç analiz vardır: organizasyonel (örgüte), kişi (çalışana) ve görev (işe) bakar.",
+      "source": "Ünite 6 sonu, soru 7 · Konu: s. 128"
+    },
+    {
+      "id": 8,
+      "question": "12–18 yaş arasındakiler için kullanılan, hem iş başında hem sınıfta yapılan eğitim hangisidir?",
+      "options": [
+        "Çıraklık",
+        "Öz yönetimli öğrenim",
+        "Staj",
+        "İş rotasyonu",
+        "Formen aracılığıyla eğitim"
+      ],
+      "correct": 0,
+      "explanation": "Öğrenciler öğrenirken ücret de alır.",
+      "source": "Ünite 6 sonu, soru 8 · Konu: s. 129"
+    },
+    {
+      "id": 9,
+      "question": "Katılımcıya hem kendi davranışı hem karşısındakinin davranışı hakkında içgörü kazandırmayı amaçlayan yöntem hangisidir?",
+      "options": [
+        "İşletme oyunları",
+        "Duyarlılık eğitimi",
+        "Simülasyon",
+        "Tartışma",
+        "Seminer"
+      ],
+      "correct": 1,
+      "explanation": "T Grup da denir. Çalışanların birbirinin duygularını anlaması hedeflenir.",
+      "source": "Ünite 6 sonu, soru 9 · Konu: s. 130"
+    },
+    {
+      "id": 10,
+      "question": "Hangisi Kirkpatrick'in eğitim değerlendirme ölçütlerinden biri <strong>değildir</strong>?",
+      "options": [
+        "Davranış",
+        "Tepki",
+        "Sonuç",
+        "Neden",
+        "Öğrenme"
+      ],
+      "correct": 3,
+      "explanation": "Dört düzey sırasıyla tepki, öğrenme, davranış ve sonuçlardır.",
+      "source": "Ünite 6 sonu, soru 10 · Konu: s. 133"
+    }
+  ]
+}

@@ -83,6 +83,13 @@
       "icon": "🔌",
       "color": "#0891b2",
       "description": "Mantık Devreleri I çalışma soruları: 10 konu, 35 şekilli toplam 100 soru, açıklamalı cevaplar"
+    },
+    {
+      "id": "ik_unite_1_8",
+      "name": "insan kaynakları 1. dönem vize",
+      "icon": "👥",
+      "color": "#be185d",
+      "description": "Kitap s. 1–184: 80 ünite sonu sorusu ve ayrı bölümde 50 ekstra soru, açıklamalı cevaplar"
     }
   ]
 }
