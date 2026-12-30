@@ -6,7 +6,7 @@ from generate_nlp_final import ROOT, html, write
 from hr_unit_questions import BOOK_UNITS, EXTRA_ROWS
 
 COURSE_ID = "ik_unite_1_8"
-COURSE_NAME = "insan kaynakları 1. dönem vize"
+COURSE_NAME = "insan kaynakları 1. dönem final"
 EXTRA_UNIT = 9
 EXTRA_NAME = "50 Ekstra Soru · Ünite 1–8"
 

@@ -52,7 +52,7 @@ assert len({q['question'] for q in term_questions}) == 130
 assert all(len(set(q['options'])) == 5 and q['explanation'] and q['source'] for q in term_questions)
 assert all(q['source'].startswith('Ekstra soru') == (bank is term_banks[8]) for bank in term_banks for q in bank)
 assert all(sum(q['correct'] == letter for q in term_banks[8]) == 10 for letter in range(5))
-print('İK 1. dönem vize: 8 units, 80 end-of-unit + 50 extra questions')
+print('İK 1. dönem final: 8 units, 80 end-of-unit + 50 extra questions')
 
 classics = json.loads((root / 'mesut_nlp_vize/classics.json').read_text(encoding='utf-8'))
 assert len(classics['sections']) == 6
