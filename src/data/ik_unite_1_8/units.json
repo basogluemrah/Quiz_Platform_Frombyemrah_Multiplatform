@@ -10,9 +10,9 @@
     },
     {
       "id": "all",
-      "name": "📚 Tüm Sorular (130)",
+      "name": "📚 Tüm Sorular (140)",
       "icon": "📚",
-      "description": "80 ünite sonu sorusu ve 50 ekstra soru"
+      "description": "90 ünite sonu sorusu ve 50 ekstra soru"
     }
   ],
   "units": [
@@ -50,6 +50,10 @@
     },
     {
       "id": 9,
+      "name": "Performans değerlendirme · s. 186–211"
+    },
+    {
+      "id": 10,
       "name": "50 Ekstra Soru · Ünite 1–8"
     }
   ]

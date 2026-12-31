@@ -1,9 +1,9 @@
-"""Questions for the HR course that covers units 1-8 (PDF pages 1-184).
+"""Questions for the HR course that covers units 1-9 (PDF pages 1-211).
 
-BOOK_UNITS: the 80 end-of-unit questions, restated in our own words. Option order and
+BOOK_UNITS: the 90 end-of-unit questions, restated in our own words. Option order and
 answer letters follow the book's answer key.
   (PDF page, question, [five options], answer letter, explanation)
-EXTRA_ROWS: 50 original questions written for this site, not taken from the book.
+EXTRA_ROWS: 50 original questions on units 1-8, written for this site, not taken from the book.
   (unit, PDF page, question, correct answer, [four distractors], explanation)
 Text markup: **bold** and newlines.
 """
@@ -264,6 +264,38 @@ BOOK_UNITS = [
         ("166", "Ödeme, faydalar ve diğer ödüllerin birlikte makul bir paket oluşturması hangi ölçüttür?",
          ["Eşitlik", "Maliyet etkisi", "Dengelilik", "Yeterlilik", "İşgörenin benimsemesi"], "C",
          "Eşitlik, kazancın yetenek, eğitim ve çabayla orantılı olmasıdır. Yeterlilik ise asgari ücret düzeyine bakar."),
+    ]),
+    (9, "Performans değerlendirme", "186–211", [
+        ("188", "Performansı örgüt, işlev, birim ve birey düzeyinde iyileştirmeyi hangi kavram ifade eder?",
+         ["Örgüt geliştirme", "Performans değerlendirme", "Performans yönetimi", "Geri bildirim", "Amaçlara göre yönetim"], "C",
+         "Karıştırma: performans değerlendirme, performans yönetiminin yalnız bir **unsurudur**."),
+        ("189", "Performans değerlendirmede hangisi bir **davranış** unsuru değildir?",
+         ["Görevi nasıl yerine getirdiği", "Örgütsel değerlere bağlılığı", "Yetkinlikleri", "Bilgi ve becerileri", "Fiili iş çıktıları"], "E",
+         "Fiili iş çıktıları **sonuç** unsurudur. Sonuç neyin başarıldığını, davranış ise nasıl yapıldığını gösterir."),
+        ("192", "Hangisi performans değerlendirme sürecinin bir aşaması **değildir**?",
+         ["Performansı planlama", "Performansı uygulama", "Performansı değerlendirme", "Performansı sonlandırma", "Performansı gözden geçirme"], "D",
+         "Dört aşama sırasıyla planlama, uygulama, değerlendirme ve gözden geçirmedir."),
+        ("192", "Hangisi performans değerlendirmenin amaçları arasında **yer almaz**?",
+         ["Çalışana performansı hakkında geri bildirim vermek", "Kimin terfi edeceğini belirlemek", "İşten çıkarma ve küçülme kararını kolaylaştırmak", "Performansın iyileştirilmesini teşvik etmek", "Örgütteki departman sayısını artırmak"], "E",
+         "Departman sayısı örgüt yapısının konusudur, performans değerlendirmenin değil."),
+        ("190", "Hangisi performans yönetiminin **bireyler** açısından temel amaçlarından biri değildir?",
+         ["Bireyin amaçlarını örgütün amaçlarıyla uyumlu kılmak", "Örgütün temel değerlerini benimsetmek", "Bireyin kendi amaçlarını tanımasına fırsat vermek", "Beceri ve yetenekleri geliştirmeye fırsat vermek", "Bireyin devamsızlığını azaltmak"], "E",
+         "Devamsızlığı azaltmak bu amaçlar arasında sayılmaz. Amaçlar uyum, beklentilerde anlaşma ve gelişimle ilgilidir."),
+        ("198", "360 derece geri bildirim için hangisi **yanlıştır**?",
+         ["Çok kaynaklı performans değerlendirme de denir", "Çalışanı amiriyle birlikte iç ve dış müşteriler de değerlendirir", "Genellikle yönetici ve liderler için kullanılır", "İç ve dış müşterilerin tümünden geri bildirim almak zorunludur", "Temel amacı iyileştirme gereken performans alanlarını bulmaktır"], "D",
+         "Tümünden almak gerekmez. Kişinin pozisyonuna göre birkaç kaynak yeterlidir."),
+        ("199", "Yöneticinin her ölçüt için beş dereceden birini seçtiği değerlendirme yöntemi hangisidir?",
+         ["Adam-adama karşılaştırma", "Grafik skalaları", "Sıralama yöntemi", "Zorunlu seçim yöntemi", "Kritik olay yöntemi"], "B",
+         "Dereceler genelde üstün, iyi, tatminkâr, marjinal ve tatmin edici olmayan şeklindedir."),
+        ("205", "Yöneticinin, astının birbirinden bağımsız özellikleri arasındaki farkı göremeyip yanlış değerlendirme yapması hangi hatadır?",
+         ["Tam nesnel olamama", "Hale etkisi", "Tolerans-katılık", "Tek yönlü ölçüm hatası", "Ortalama eğilimi"], "B",
+         "Bir konudaki başarı ya da başarısızlık bütün konulara yansıtılır. Ortalama eğiliminde ise herkese orta puan verilir."),
+        ("204", "Çalışanlar arasında grup dayanışması sağlamasıyla bilinen değerlendirme yöntemi hangisidir?",
+         ["Takıma dayalı performans değerlendirme", "Kritik olay yöntemi", "Davranışsal temellere dayalı değerlendirme", "Zorunlu seçim yöntemi", "Grafik skalası yöntemi"], "A",
+         "Rekabeti değil iş birliğini ve yardımlaşmayı teşvik eder."),
+        ("196–197", "Performans değerlendirici seçilirken hangisi **aranmaz**?",
+         ["Değerlendireceği personelin işini bilmesi", "İşletmeyi tanıması", "Duygusal eğilimlere kapılmaması", "Tarafsız ve nesnel değerlendirebilmesi", "Değerlendireceği çalışanla arkadaş olması"], "E",
+         "Arkadaşlık tarafsızlığı bozabilir. Değerlendirici ölçütlere göre nesnel davranmalıdır."),
     ]),
 ]
 

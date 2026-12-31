@@ -1,4 +1,4 @@
-"""Build the HR course for units 1-8 from hr_unit_questions.py."""
+"""Build the HR course for units 1-9 from hr_unit_questions.py."""
 import json
 import random
 
@@ -7,7 +7,7 @@ from hr_unit_questions import BOOK_UNITS, EXTRA_ROWS
 
 COURSE_ID = "ik_unite_1_8"
 COURSE_NAME = "insan kaynakları 1. dönem final"
-EXTRA_UNIT = 9
+EXTRA_UNIT = 10
 EXTRA_NAME = "50 Ekstra Soru · Ünite 1–8"
 
 
@@ -40,12 +40,12 @@ def main():
 
     write(base / "units.json", dict(courseId=COURSE_ID, courseName=COURSE_NAME, specialModes=[
         dict(id="mixed", name="🎲 Karışık Quiz", icon="🎲", description="Bütün bölümlerden rastgele 20 soru"),
-        dict(id="all", name="📚 Tüm Sorular (130)", icon="📚", description="80 ünite sonu sorusu ve 50 ekstra soru"),
+        dict(id="all", name="📚 Tüm Sorular (140)", icon="📚", description="90 ünite sonu sorusu ve 50 ekstra soru"),
     ], units=units))
 
     # Replace the entry in place so the order of the home page does not change.
     entry = dict(id=COURSE_ID, name=COURSE_NAME, icon="👥", color="#be185d",
-                 description="Kitap s. 1–184: 80 ünite sonu sorusu ve ayrı bölümde 50 ekstra soru, açıklamalı cevaplar")
+                 description="Ünite 1–9: 90 ünite sonu sorusu ve ayrı bölümde 50 ekstra soru, açıklamalı cevaplar")
     registry = json.loads((ROOT / "courses.json").read_text(encoding="utf-8"))
     ids = [course["id"] for course in registry["courses"]]
     if COURSE_ID in ids:

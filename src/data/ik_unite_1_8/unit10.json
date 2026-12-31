@@ -1,0 +1,706 @@
+{
+  "unitId": 10,
+  "unitName": "50 Ekstra Soru · Ünite 1–8",
+  "questions": [
+    {
+      "id": 1,
+      "question": "İKY anlayışı ne zaman ortaya konmuş ve kavram olarak kullanılmaya başlanmıştır?",
+      "options": [
+        "1870'lerin başlarında",
+        "1920'lerin ortalarında",
+        "1950'lerin başlarında",
+        "1990'ların sonlarında",
+        "1980'lerin başlarında"
+      ],
+      "correct": 4,
+      "explanation": "1950'lerde personel yöneticiliği meslek olarak tanınmaya başladı. İKY anlayışı ise 1980'lerin başındadır.",
+      "source": "Ekstra soru (yapay zekâ yazdı) · Ünite 1, s. 11"
+    },
+    {
+      "id": 2,
+      "question": "Çalışanlar arasındaki güvenin, iş birliğinin ve biçimsel olmayan iletişimin değerini hangi kavram anlatır?",
+      "options": [
+        "İnsan sermayesi",
+        "Finansal sermaye",
+        "Sosyal sermaye",
+        "Örgütsel misyon",
+        "Yetkinlik modeli"
+      ],
+      "correct": 2,
+      "explanation": "İnsan sermayesi çalışanların bilgi ve becerisinin toplam değeridir. Sosyal sermaye <strong>ilişkilerin</strong> değeridir.",
+      "source": "Ekstra soru (yapay zekâ yazdı) · Ünite 1, s. 9"
+    },
+    {
+      "id": 3,
+      "question": "1920'lerin ortasındaki Hawthorne araştırmaları neyi ortaya çıkarmıştır?",
+      "options": [
+        "Parça başı ücretin sendikaları güçlendirdiğini",
+        "Uzun mesainin verimi her durumda artırdığını",
+        "Personel ofislerinin gereksiz maliyet yarattığını",
+        "İş gruplarının işçiler üzerinde etkili olduğunu",
+        "Makineleşmenin iş kazalarını bitirdiğini"
+      ],
+      "correct": 3,
+      "explanation": "Bu çalışmalar endüstride işçi danışmanlığının ve testlerin kullanılmasının önünü açmıştır.",
+      "source": "Ekstra soru (yapay zekâ yazdı) · Ünite 1, s. 10"
+    },
+    {
+      "id": 4,
+      "question": "Kitaba göre ABD'de 1890'larda ilk personel ofisini açan işletme hangisidir?",
+      "options": [
+        "Ford Motor Company",
+        "General Electric Company",
+        "United States Steel Corporation",
+        "Delta Hava Yolları",
+        "National Cash Register Company"
+      ],
+      "correct": 4,
+      "explanation": "Ofis işçi şikâyetlerini cevaplıyor, çalışma koşullarını ve ücret politikalarını izliyordu.",
+      "source": "Ekstra soru (yapay zekâ yazdı) · Ünite 1, s. 10"
+    },
+    {
+      "id": 5,
+      "question": "İşgören dosyalarını ve İK veri tabanını güncelleyen, yeni girenlerin oryantasyonunu sağlayan İK birimi hangi rolü yerine getirir?",
+      "options": [
+        "Operasyonel rol",
+        "Stratejik rol",
+        "Yönetsel rol",
+        "Savunuculuk rolü",
+        "Yenilikçilik rolü"
+      ],
+      "correct": 2,
+      "explanation": "Kayıt ve dosya işleri yönetsel roldür. Tedarik planı yapmak ve ücret programlarını yönetmek operasyonel roldür.",
+      "source": "Ekstra soru (yapay zekâ yazdı) · Ünite 1, s. 20"
+    },
+    {
+      "id": 6,
+      "question": "İK departmanı örgüt yapısında hangi tür yetkiye sahiptir ve diğer birimlerle nasıl ilişki kurar?",
+      "options": [
+        "Kurmay yetki, yalnız dikey ilişki",
+        "Komuta yetkisi, dikey ve hiyerarşik ilişki",
+        "Kurmay yetki, yatay ve işlevsel ilişki",
+        "Komuta yetkisi, yatay ve işlevsel ilişki",
+        "Yetkisiz birim, yalnız yazışma ilişkisi"
+      ],
+      "correct": 2,
+      "explanation": "İK birimi diğer departmanlara emir vermez, onlara uzmanlık desteği sağlar.",
+      "source": "Ekstra soru (yapay zekâ yazdı) · Ünite 1, s. 16"
+    },
+    {
+      "id": 7,
+      "question": "Hangisi Hofstede'nin kültür boyutlarından biri <strong>değildir</strong>?",
+      "options": [
+        "Güç mesafesi",
+        "Yenilikçilik-gelenekçilik",
+        "Belirsizlikten kaçınma",
+        "Erillik-dişillik",
+        "Zaman yönelimi"
+      ],
+      "correct": 1,
+      "explanation": "Beş boyut: güç mesafesi, belirsizlikten kaçınma, bireycilik-toplumculuk, erillik-dişillik ve zaman yönelimi.",
+      "source": "Ekstra soru (yapay zekâ yazdı) · Ünite 2, s. 35"
+    },
+    {
+      "id": 8,
+      "question": "Uluslararası Çalışma Örgütü (ILO) üçlü yapısında kimler temsil edilir?",
+      "options": [
+        "Hükümet, sendika ve üniversite",
+        "İşçi, işveren ve müşteri",
+        "Hükümet, banka ve işveren",
+        "İşçi, hissedar ve yönetici",
+        "Hükümet, işçi ve işveren"
+      ],
+      "correct": 4,
+      "explanation": "ILO'nun sözleşme kararları üye ülkelerin çalışma mevzuatına kaynak olur.",
+      "source": "Ekstra soru (yapay zekâ yazdı) · Ünite 2, s. 39"
+    },
+    {
+      "id": 9,
+      "question": "Yenilikçilik stratejisi izleyen bir işletme nasıl adaylar seçmelidir?",
+      "options": [
+        "Risk alan ve belirsizlikten az kaçınan",
+        "Risk almayan ve kurallara sıkı bağlı",
+        "Yalnız kısa vadeli sonuç düşünen",
+        "Belirsizlikten yüksek düzeyde kaçınan",
+        "Sadece en düşük ücreti kabul eden"
+      ],
+      "correct": 0,
+      "explanation": "Yenilik risk ister. Bu yüzden başarısızlığa yaptırım yerine tolerans gösterilmelidir.",
+      "source": "Ekstra soru (yapay zekâ yazdı) · Ünite 2, s. 47"
+    },
+    {
+      "id": 10,
+      "question": "İşsizlik arttığında devamsızlık ve personel devir oranı genellikle nasıl değişir?",
+      "options": [
+        "İkisi de düşer",
+        "İkisi de artar",
+        "Devamsızlık artar, devir düşer",
+        "Devamsızlık düşer, devir artar",
+        "İkisi de değişmez"
+      ],
+      "correct": 0,
+      "explanation": "İşsizlik yüksekken güç işverene geçer, çalışan işini kaybetmekten çekinir.",
+      "source": "Ekstra soru (yapay zekâ yazdı) · Ünite 2, s. 40"
+    },
+    {
+      "id": 11,
+      "question": "Kitaba göre örgüt kültürünün oluşumunda hangi üç faktör etkilidir?",
+      "options": [
+        "Kurucular, çalışanlar ve dış çevre",
+        "Kurucular, rakipler ve sendikalar",
+        "Müşteriler, bütçe ve teknoloji",
+        "Çalışanlar, hissedarlar ve yasalar",
+        "Üst yönetim, ücret ve dış çevre"
+      ],
+      "correct": 0,
+      "explanation": "Kurucular temeli atar, çalışanlar kendi değerlerini getirir, dış çevre kültürü biçimlendirir.",
+      "source": "Ekstra soru (yapay zekâ yazdı) · Ünite 2, s. 47"
+    },
+    {
+      "id": 12,
+      "question": "Hangisi İKY'yi etkileyen bir <strong>iç</strong> çevre faktörüdür?",
+      "options": [
+        "Sendikalar",
+        "Hissedarların beklentisi",
+        "Rakiplerin durumu",
+        "Müşteri istekleri",
+        "Toplu iş sözleşmesi"
+      ],
+      "correct": 4,
+      "explanation": "Karıştırılır: sendika dış çevrede, onunla imzalanan toplu iş sözleşmesi iç çevrede sayılır.",
+      "source": "Ekstra soru (yapay zekâ yazdı) · Ünite 2, s. 30"
+    },
+    {
+      "id": 13,
+      "question": "İş analizinde geçen BBYDÖ kısaltması neyi ifade eder?",
+      "options": [
+        "Bilgi, beceri, yetenek ve diğer özellikler",
+        "Bütçe, birim, yönetim ve denetim ölçütleri",
+        "Bilgi, belge, yetki ve değerleme ölçüsü",
+        "Beceri, başarı, yükselme ve dönem ödülü",
+        "Bölüm, birey, yapı ve davranış örnekleri"
+      ],
+      "correct": 0,
+      "explanation": "Bir işte başarılı olmak için gerekenler bu dört başlıkta toplanır.",
+      "source": "Ekstra soru (yapay zekâ yazdı) · Ünite 3, s. 60"
+    },
+    {
+      "id": 14,
+      "question": "Standart hâle getirilmesi zor olduğu için <strong>en az</strong> tercih edilen iş analizi yöntemi hangisidir?",
+      "options": [
+        "Yüz yüze görüşme",
+        "İşgörenin günlük tutması",
+        "Yapılandırılmış anket",
+        "Doğrudan gözlem",
+        "Karma yöntem"
+      ],
+      "correct": 1,
+      "explanation": "Herkesin günlük tutma tarzı farklıdır. En çok tercih edilen yöntem ise görüşmedir.",
+      "source": "Ekstra soru (yapay zekâ yazdı) · Ünite 3, s. 66"
+    },
+    {
+      "id": 15,
+      "question": "\"Dikey iş genişletme\" adı da verilen iş tasarım tekniği hangisidir?",
+      "options": [
+        "İş genişletme",
+        "İş rotasyonu",
+        "İş basitleştirme",
+        "İş ölçümü",
+        "İş zenginleştirme"
+      ],
+      "correct": 4,
+      "explanation": "Zenginleştirmede planlama ve denetim yetkisi eklenir (dikey). İş genişletmede aynı düzeyde görev eklenir (yatay).",
+      "source": "Ekstra soru (yapay zekâ yazdı) · Ünite 3, s. 72"
+    },
+    {
+      "id": 16,
+      "question": "Görev bağımlılığı, hedef bağımlılığı ve karşılıklı geri bildirim hangi iş analizi türünde incelenir?",
+      "options": [
+        "Kişilik tabanlı iş analizi",
+        "Ekip tabanlı iş analizi",
+        "Stratejik iş analizi",
+        "Geleneksel iş analizi",
+        "Zaman-hareket etüdü"
+      ],
+      "correct": 1,
+      "explanation": "Bu ölçütler bir işin takım hâlinde başarıyla yapılması için gerekenleri gösterir.",
+      "source": "Ekstra soru (yapay zekâ yazdı) · Ünite 3, s. 69"
+    },
+    {
+      "id": 17,
+      "question": "Çalışanın tek alanda uzmanlaştığı, eğitim ihtiyacının azaldığı ama devamsızlığın artabildiği teknik hangisidir?",
+      "options": [
+        "İş rotasyonu",
+        "İş zenginleştirme",
+        "İş genişletme",
+        "İş basitleştirme",
+        "İş paylaşımı"
+      ],
+      "correct": 3,
+      "explanation": "Montaj hattı ve toplu üretimde kullanılır. Tekdüzelik can sıkıntısına yol açabilir.",
+      "source": "Ekstra soru (yapay zekâ yazdı) · Ünite 3, s. 74"
+    },
+    {
+      "id": 18,
+      "question": "İşgören niteliklerini geniş yetkinliklere dönüştüren iş bilgisi toplama ve düzenleme yöntemi hangisidir?",
+      "options": [
+        "Bağlamsal performans",
+        "Yetkinlik modellemesi",
+        "İş ölçümü",
+        "Süreç tanımlama",
+        "İşaretleme listesi"
+      ],
+      "correct": 1,
+      "explanation": "Yetkinlik modeli, verimli performans için gereken yetkinlikler setidir ve geleneksel iş analizinden daha geniştir.",
+      "source": "Ekstra soru (yapay zekâ yazdı) · Ünite 3, s. 68"
+    },
+    {
+      "id": 19,
+      "question": "Bir işletmede toplam iş yükü 12.000 saat, bir çalışanın yapabileceği iş yükü 150 saattir. Gerekli işgören sayısı kaçtır?",
+      "options": [
+        "80",
+        "8",
+        "60",
+        "90",
+        "120"
+      ],
+      "correct": 0,
+      "explanation": "Gerekli işgören sayısı = toplam iş yükü ÷ bireysel iş yükü = 12.000 ÷ 150 = 80.",
+      "source": "Ekstra soru (yapay zekâ yazdı) · Ünite 4, s. 93"
+    },
+    {
+      "id": 20,
+      "question": "Gerçek iş gücü ihtiyacı 200 kişi, devamsızlık oranı %5 ise yedek iş gücü ihtiyacı kaç kişidir?",
+      "options": [
+        "5",
+        "10",
+        "20",
+        "40",
+        "100"
+      ],
+      "correct": 1,
+      "explanation": "Yedek ihtiyaç = gerçek ihtiyaç × devamsızlık oranı = 200 × 0,05 = 10.",
+      "source": "Ekstra soru (yapay zekâ yazdı) · Ünite 4, s. 93"
+    },
+    {
+      "id": 21,
+      "question": "Delphi tekniğini nominal grup tekniğinden ayıran özellik hangisidir?",
+      "options": [
+        "Uzmanların aynı oturumda beyin fırtınası yapması",
+        "Tahminin yalnız geçmiş yılların verisine dayanması",
+        "Tahminin yalnız birim yöneticilerince yapılması",
+        "Uzmanların bir araya gelmeden anketle görüş bildirmesi",
+        "Sonucun tek bir uzmanın sezgisiyle belirlenmesi"
+      ],
+      "correct": 3,
+      "explanation": "Nominal grupta uzmanlar toplanır. Delphi'de anketler görüş birliği sağlanana dek tekrar gönderilir.",
+      "source": "Ekstra soru (yapay zekâ yazdı) · Ünite 4, s. 88–89"
+    },
+    {
+      "id": 22,
+      "question": "Bir çalışanın başka pozisyona geçme ya da örgütten ayrılma olasılığını matrisle gösteren yöntem hangisidir?",
+      "options": [
+        "Regresyon analizi",
+        "Trend projeksiyonu",
+        "Beceri envanteri",
+        "Markov analizi",
+        "Rasyo analizi"
+      ],
+      "correct": 3,
+      "explanation": "Durumlar arasındaki geçiş olasılıkları bir matriste toplanır ve gelecekteki durum buna göre hesaplanır.",
+      "source": "Ekstra soru (yapay zekâ yazdı) · Ünite 4, s. 90"
+    },
+    {
+      "id": 23,
+      "question": "Birim yöneticilerinin tahminlerinin merkezde toplanmasıyla oluşan, aşağıdan yukarıya yaklaşım hangisidir?",
+      "options": [
+        "Uzman tahmini",
+        "Trend projeksiyonu",
+        "Çoklu regresyon",
+        "Birim-talep tahmini",
+        "Markov zinciri"
+      ],
+      "correct": 3,
+      "explanation": "Aşağıdan yukarıya yaklaşım tümevarımdır. Merkezin tahminiyle çelişirse yönetici iki sonucu uzlaştırır.",
+      "source": "Ekstra soru (yapay zekâ yazdı) · Ünite 4, s. 91"
+    },
+    {
+      "id": 24,
+      "question": "Hangisi insan kaynakları planlamasını etkileyen örgüt <strong>içi</strong> bir faktördür?",
+      "options": [
+        "Demografik yapı",
+        "Örgüt stratejisi",
+        "Rekabet koşulları",
+        "Yasal düzenlemeler",
+        "Teknolojik gelişmeler"
+      ],
+      "correct": 1,
+      "explanation": "İç faktörler örgüt stratejisi, coğrafi farklılaşma ve mevcut işgörenin özellikleridir.",
+      "source": "Ekstra soru (yapay zekâ yazdı) · Ünite 4, s. 86"
+    },
+    {
+      "id": 25,
+      "question": "Stratejik plan ile İK planı bağlantısında <strong>orta vadeli</strong> planlama hangi süreyi kapsar?",
+      "options": [
+        "Günlük ve haftalık",
+        "12 ay",
+        "5 yıl ve üzeri",
+        "10 yıl ve üzeri",
+        "3–5 yıl"
+      ],
+      "correct": 4,
+      "explanation": "Stratejik planlama 5 yıl ve üzeri, operasyonel planlama 12 ay, eylem planlaması günlük ve haftalıktır.",
+      "source": "Ekstra soru (yapay zekâ yazdı) · Ünite 4, s. 84"
+    },
+    {
+      "id": 26,
+      "question": "Aynı gruba farklı zamanlarda uygulanan bir testin birbirine yakın sonuç vermesi hangi özelliktir?",
+      "options": [
+        "Güvenirlik",
+        "Geçerlilik",
+        "Duyarlılık",
+        "Standardizasyon",
+        "Ekonomiklik"
+      ],
+      "correct": 0,
+      "explanation": "Güvenirlik sonuçların <strong>tutarlı</strong> olmasıdır. Geçerlilik testin hedeflenen niteliği ölçmesidir.",
+      "source": "Ekstra soru (yapay zekâ yazdı) · Ünite 5, s. 107–108"
+    },
+    {
+      "id": 27,
+      "question": "Testten yüksek puan alan adaylar işe girince de yüksek performans gösteriyorsa bu testin hangi özelliği güçlüdür?",
+      "options": [
+        "Geçerlilik",
+        "Ekonomiklik",
+        "Güvenirlik",
+        "Standardizasyon",
+        "Duyarlılık"
+      ],
+      "correct": 0,
+      "explanation": "İşgören seçiminde geçerlilik, test sonucunun sonraki performansı yansıtma derecesidir.",
+      "source": "Ekstra soru (yapay zekâ yazdı) · Ünite 5, s. 108"
+    },
+    {
+      "id": 28,
+      "question": "Birden fazla görüşmeciden oluşan bir komisyon adaylarla <strong>tek tek</strong> görüşüp ortak karar veriyorsa bu hangi görüşmedir?",
+      "options": [
+        "Grup görüşmesi",
+        "Kalıplı görüşme",
+        "Kurul görüşmesi",
+        "Baskılı görüşme",
+        "Dolaylı görüşme"
+      ],
+      "correct": 2,
+      "explanation": "Grup görüşmesinde aynı anda birden fazla <strong>aday</strong> bulunur. Kurulda ise görüşmeci çoktur, aday tektir.",
+      "source": "Ekstra soru (yapay zekâ yazdı) · Ünite 5, s. 111"
+    },
+    {
+      "id": 29,
+      "question": "Adayın değer ve ilgilerinin örgütün ihtiyaçlarına uygun olması hangi uyum türüdür?",
+      "options": [
+        "Kişi-iş uyumu",
+        "Kişi-grup uyumu",
+        "Kişi-örgüt uyumu",
+        "İş-ücret uyumu",
+        "Grup-örgüt uyumu"
+      ],
+      "correct": 2,
+      "explanation": "Kişi-iş uyumu işin gerektirdiği özelliklere, kişi-grup uyumu takımla çalışabilmeye bakar.",
+      "source": "Ekstra soru (yapay zekâ yazdı) · Ünite 5, s. 103"
+    },
+    {
+      "id": 30,
+      "question": "Olası iş sorunlarının kâğıtlara yazılıp sepete atıldığı ve adaydan bunları süre içinde önem sırasına koymasının istendiği teknik hangisidir?",
+      "options": [
+        "İş oyunları tekniği",
+        "Lider grup tartışması",
+        "Kutu-egzersiz tekniği",
+        "Algı testi",
+        "Rol oynama"
+      ],
+      "correct": 2,
+      "explanation": "Telefon çaldırmak gibi yollarla gerilim yaratılır. İş oyunlarında sorun yazılı değildir, canlandırılır.",
+      "source": "Ekstra soru (yapay zekâ yazdı) · Ünite 5, s. 112"
+    },
+    {
+      "id": 31,
+      "question": "Sağlık kontrolünün seçim sürecinin sonuna bırakılmasının nedeni nedir?",
+      "options": [
+        "Sonuçlarının işe alımı hiç etkilememesi",
+        "Zaman alması ve maliyetinin yüksek olması",
+        "Yalnız yönetici adaylarına uygulanması",
+        "Yasaların ön görüşmeden önce yasaklaması",
+        "Adayların çoğunun bunu kabul etmemesi"
+      ],
+      "correct": 1,
+      "explanation": "Önce diğer aşamalarda eleme yapılır, böylece pahalı testler az sayıda adaya uygulanır.",
+      "source": "Ekstra soru (yapay zekâ yazdı) · Ünite 5, s. 113"
+    },
+    {
+      "id": 32,
+      "question": "Geliştirmeyi eğitimden ayıran özellik hangisidir?",
+      "options": [
+        "Kısa vadeli olması ve belirli sürede bitmesi",
+        "Uzun vadeli olması ve süreklilik içermesi",
+        "Yalnız teknik bilgi ve beceri kazandırması",
+        "Yalnız işe yeni başlayanlara uygulanması",
+        "Amaç değil, araç olarak görülmesi"
+      ],
+      "correct": 1,
+      "explanation": "Tabloda eğitim araç ve kısa vadeli, geliştirme ise amaç ve uzun vadeli olarak geçer.",
+      "source": "Ekstra soru (yapay zekâ yazdı) · Ünite 6, s. 123"
+    },
+    {
+      "id": 33,
+      "question": "Hangisi <strong>temel</strong> oryantasyonun konusudur?",
+      "options": [
+        "İş başında öğrenme uygulaması yaptırılması",
+        "İşin diğer işlerle ilişkisinin gösterilmesi",
+        "Ücret, servis ve disiplin kurallarının anlatılması",
+        "Deneyimli bir çalışanla birlikte çalıştırılması",
+        "İşin özelliklerinin uygulamayla öğretilmesi"
+      ],
+      "correct": 2,
+      "explanation": "Temel oryantasyon işletmeyi ve özlük haklarını tanıtır. Diğer şıklar mesleki oryantasyondur.",
+      "source": "Ekstra soru (yapay zekâ yazdı) · Ünite 6, s. 126"
+    },
+    {
+      "id": 34,
+      "question": "Eğitimden sonra çalışanın iş başındaki hareketlerinin değişip değişmediğine bakmak Kirkpatrick'in hangi düzeyidir?",
+      "options": [
+        "1. düzey: tepki",
+        "2. düzey: öğrenme",
+        "4. düzey: sonuçlar",
+        "Hiçbir düzeye girmez",
+        "3. düzey: davranış"
+      ],
+      "correct": 4,
+      "explanation": "İlk iki düzey katılımcı işine dönmeden ölçülür. Davranış ise işe döndükten sonra görülür.",
+      "source": "Ekstra soru (yapay zekâ yazdı) · Ünite 6, s. 133"
+    },
+    {
+      "id": 35,
+      "question": "Performansı düşen bir çalışanın eksikleri tek tek inceleniyorsa hangi eğitim ihtiyacı analizi yapılıyordur?",
+      "options": [
+        "Görev analizi",
+        "Organizasyonel analiz",
+        "Kişi analizi",
+        "Piyasa analizi",
+        "İş yükü analizi"
+      ],
+      "correct": 2,
+      "explanation": "Kişi analizi işten çok bireye odaklanır ve performans düşüklüğünün nedenini arar.",
+      "source": "Ekstra soru (yapay zekâ yazdı) · Ünite 6, s. 128"
+    },
+    {
+      "id": 36,
+      "question": "Ön test-son test ile deney-kontrol grubu yöntemlerini birleştiren eğitim değerleme yöntemi hangisidir?",
+      "options": [
+        "Zaman serileri yöntemi",
+        "Test-tekrar test yöntemi",
+        "Performans karşılaştırma yöntemi",
+        "Solomon dört grup yöntemi",
+        "Kirkpatrick tepki ölçümü"
+      ],
+      "correct": 3,
+      "explanation": "Zaman serilerinde ise sonuçlar belirli aralıklarla tekrar tekrar ölçülür.",
+      "source": "Ekstra soru (yapay zekâ yazdı) · Ünite 6, s. 134"
+    },
+    {
+      "id": 37,
+      "question": "Takıma gerçek bir sorun verilip çözmesi ve eylem planı hazırlaması istenen yöntem hangisidir?",
+      "options": [
+        "Macera öğrenimi",
+        "Rol oynama",
+        "Davranış modelleme",
+        "Eylem öğrenimi",
+        "Duyarlılık eğitimi"
+      ],
+      "correct": 3,
+      "explanation": "Grup kurma yöntemlerinden biridir. Macera öğrenimi öz farkındalık ve risk alma gibi becerileri geliştirir.",
+      "source": "Ekstra soru (yapay zekâ yazdı) · Ünite 6, s. 131"
+    },
+    {
+      "id": 38,
+      "question": "Çalışanların ikame edilebilir sayıldığı, dışa açık ve sadakatin zayıf olduğu kariyer yönetim modeli hangisidir?",
+      "options": [
+        "Akademik model",
+        "Kulüp modeli",
+        "Futbol takımı modeli",
+        "Kale modeli",
+        "Geleneksel model"
+      ],
+      "correct": 2,
+      "explanation": "Bu modelin sorunları personel devrinin artması ve işletmeye sadakat eksikliğidir.",
+      "source": "Ekstra soru (yapay zekâ yazdı) · Ünite 7, s. 147"
+    },
+    {
+      "id": 39,
+      "question": "Çok yönlü kariyer anlayışında terfinin yönü ve hedef nedir?",
+      "options": [
+        "Dikey terfi, psikolojik tatmin",
+        "Yatay terfi, zam ve statü",
+        "Dikey terfi, zam ve statü",
+        "Yatay terfi, psikolojik tatmin",
+        "Terfi yok, iş güvencesi"
+      ],
+      "correct": 3,
+      "explanation": "Geleneksel kariyerde ise terfi dikeydir ve hedef terfi ile zamdır.",
+      "source": "Ekstra soru (yapay zekâ yazdı) · Ünite 7, s. 142–143"
+    },
+    {
+      "id": 40,
+      "question": "İlk işini arayıp bulan, işe yerleşen ve işini öğrenen 28 yaşındaki biri hangi kariyer evresindedir?",
+      "options": [
+        "Keşfetme-arama",
+        "Kariyer ortası",
+        "Kariyer sonu",
+        "Kurma",
+        "Azalma"
+      ],
+      "correct": 3,
+      "explanation": "Kurma evresi 26–35 yaş arasıdır. Keşfetme-arama 0–25 yaş arasında yaşanır.",
+      "source": "Ekstra soru (yapay zekâ yazdı) · Ünite 7, s. 143"
+    },
+    {
+      "id": 41,
+      "question": "Dikey terfi olasılığının çok düşük olduğu kariyer noktasına ne ad verilir?",
+      "options": [
+        "Kariyer patikası",
+        "Kariyer transferi",
+        "Kariyer atölyesi",
+        "Kariyer yolu",
+        "Kariyer platosu"
+      ],
+      "correct": 4,
+      "explanation": "Kariyer düzleşmesi de denir. Stres, yorgunluk ve verim kaybı görülebilir.",
+      "source": "Ekstra soru (yapay zekâ yazdı) · Ünite 7, s. 153"
+    },
+    {
+      "id": 42,
+      "question": "Bir işte sürekli çalışamayan, eğitimi zayıf ve sık sık farklı alanlarda işe giren birinin kariyer kalıbı hangisidir?",
+      "options": [
+        "Kararlı",
+        "Doğrusal",
+        "Spiral",
+        "Akademik",
+        "Geçiş tipi"
+      ],
+      "correct": 4,
+      "explanation": "Bu kişilerin terfi ve transfer gibi haklardan yararlanma ihtimali düşüktür.",
+      "source": "Ekstra soru (yapay zekâ yazdı) · Ünite 7, s. 144–145"
+    },
+    {
+      "id": 43,
+      "question": "İşe almada ya da yükseltmede aile bireylerine öncelik verilmesi hangi kavramdır?",
+      "options": [
+        "Mentörlük",
+        "Koçluk",
+        "Dalkavukluk",
+        "Nepotizm",
+        "Gözden düşme"
+      ],
+      "correct": 3,
+      "explanation": "Nepotizm akraba kayırmadır. Mentör ise çalışana deneyimiyle yol gösteren rehberdir.",
+      "source": "Ekstra soru (yapay zekâ yazdı) · Ünite 7, s. 149"
+    },
+    {
+      "id": 44,
+      "question": "Kariyer planını oluşturmak ve gelişim fırsatlarını takip etmek öncelikle kimin görevidir?",
+      "options": [
+        "Doğrudan yöneticisinin",
+        "Çalışanın kendisinin",
+        "Örgütün İK biriminin",
+        "Bağlı olduğu sendikanın",
+        "Örgüt dışındaki koçun"
+      ],
+      "correct": 1,
+      "explanation": "Yönetici geri bildirim ve destek verir, örgüt bilgi ve eğitim imkânı sağlar. Plan çalışana aittir.",
+      "source": "Ekstra soru (yapay zekâ yazdı) · Ünite 7, s. 148"
+    },
+    {
+      "id": 45,
+      "question": "En basit ve kesinliği en az olan iş değerleme yöntemi hangisidir?",
+      "options": [
+        "Sıralama yöntemi",
+        "Sınıflandırma yöntemi",
+        "Puanlama yöntemi",
+        "Faktör karşılaştırma yöntemi",
+        "Standart saat yöntemi"
+      ],
+      "correct": 0,
+      "explanation": "Komite işleri ikişer ikişer karşılaştırıp dizer. İşler arasındaki farkın ne kadar olduğu görülmez.",
+      "source": "Ekstra soru (yapay zekâ yazdı) · Ünite 8, s. 170"
+    },
+    {
+      "id": 46,
+      "question": "En çok kullanılan <strong>nicel</strong> iş değerleme yöntemi hangisidir?",
+      "options": [
+        "Sınıflandırma yöntemi",
+        "Puanlama yöntemi",
+        "Sıralama yöntemi",
+        "Kâr paylaşımı yöntemi",
+        "Faktör karşılaştırma yöntemi"
+      ],
+      "correct": 1,
+      "explanation": "Kurması karmaşıktır ama kullanımı kolaydır. İş, ücretlendirilebilir faktörlere ayrılıp puanlanır.",
+      "source": "Ekstra soru (yapay zekâ yazdı) · Ünite 8, s. 174"
+    },
+    {
+      "id": 47,
+      "question": "Standardın altında ve üstünde üretenler için iki ayrı parça başı oranı kullanan, Taylor'un geliştirdiği yöntem hangisidir?",
+      "options": [
+        "Standart saat planı",
+        "Üretim ikramiye sistemi",
+        "Düz parça başı ücret",
+        "Kazanç paylaşımı",
+        "Fark gösteren parça oranı"
+      ],
+      "correct": 4,
+      "explanation": "Verimi yüksek olan ödüllendirilir, düşük olan düşük oranla cezalandırılmış olur.",
+      "source": "Ekstra soru (yapay zekâ yazdı) · Ünite 8, s. 179"
+    },
+    {
+      "id": 48,
+      "question": "Kazanç paylaşımını kâr paylaşımından ayıran özellik hangisidir?",
+      "options": [
+        "Üretkenlik ölçüsüne dayanması",
+        "Kârlılık ölçüsüne dayanması",
+        "Yılda yalnız bir kez ölçülmesi",
+        "Ödemenin emekliliğe ertelenmesi",
+        "Yalnız yöneticilere ödenmesi"
+      ],
+      "correct": 0,
+      "explanation": "Kazanç paylaşımı aylık ya da üç ayda bir ölçülür ve ertelenmez. Bu yüzden çalışanı daha doğrudan motive eder.",
+      "source": "Ekstra soru (yapay zekâ yazdı) · Ünite 8, s. 181"
+    },
+    {
+      "id": 49,
+      "question": "Hangisi <strong>dolaylı</strong> finansal ödemedir?",
+      "options": [
+        "Ücretli izin",
+        "Maaş",
+        "Komisyon",
+        "İkramiye",
+        "Takdir görme"
+      ],
+      "correct": 0,
+      "explanation": "Maaş, komisyon ve ikramiye dolaysız ödemedir. Takdir görmek ise finansal olmayan ödüldür.",
+      "source": "Ekstra soru (yapay zekâ yazdı) · Ünite 8, s. 165"
+    },
+    {
+      "id": 50,
+      "question": "Bilgiye veya niteliğe dayalı ücret sisteminde ücreti ne belirler?",
+      "options": [
+        "Çalışanın o an yaptığı iş",
+        "Çalışanın işyerindeki kıdemi",
+        "Çalışanın yapabildiği işlerin sayısı",
+        "İşletmenin yıllık kâr oranı",
+        "Çalışanın sattığı ürün miktarı"
+      ],
+      "correct": 2,
+      "explanation": "Yeni bilgi ve beceri kazanan çalışan, kıdemine bakılmadan daha çok ücret alır.",
+      "source": "Ekstra soru (yapay zekâ yazdı) · Ünite 8, s. 181"
+    }
+  ]
+}
